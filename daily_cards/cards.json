@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:47:13.264621+00:00",
+  "updated": "2026-11-28T22:54:58.719872+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -11066,16 +11066,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 28/11/2026",
-      "generated_at": "2026-11-28T19:46:59.096359+01:00",
-      "source_fingerprint": "2b39e7d607e83f38ef92a47bde42afb4d331b68ef252513b91352ea4847cda6a",
+      "generated_at": "2026-11-28T23:54:43.868191+01:00",
+      "source_fingerprint": "9395046dcce0055cfbb3f5c01833fd58f698b2ce979819ac4a756ce5346f96e0",
       "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-11-28",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "2b39e7d607e83f38ef92a47bde42afb4d331b68ef252513b91352ea4847cda6a",
+      "candidate_audit_fingerprint": "9395046dcce0055cfbb3f5c01833fd58f698b2ce979819ac4a756ce5346f96e0",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "2b39e7d607e83f38ef92a47bde42afb4d331b68ef252513b91352ea4847cda6a",
+      "event_enrichment_fingerprint": "9395046dcce0055cfbb3f5c01833fd58f698b2ce979819ac4a756ce5346f96e0",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -11102,6 +11102,10 @@
             {
               "country": "ليبيا",
               "text": "استقبل المغرب، بتعليمات ملكية سامية، رئيس الأركان العامة للجيش الليبي بقاعدة بن جرير الجوية وعرض عليه قدرات الطائرات المقاتلة من طراز F-16."
+            },
+            {
+              "country": "ليبيا",
+              "text": "علّقت رئيسة الوزراء الإيطالية على استهداف سفينة روسية قبالة سواحل ليبيا مؤكدة دعم بلادها لأوكرانيا دون تعريض أمن المنطقة للخطر."
             }
           ]
         },
@@ -11212,6 +11216,10 @@
             {
               "country": "اليمن",
               "text": "أعلن تحالف دعم الشرعية في اليمن اعتراض وتدمير صاروخ كروز أطلقته مليشيا الحوثي باتجاه منطقة الرياض وصاروخ باليستي باتجاه المنطقة الجنوبية في السعودية، بينما أفاد الحوثيون بتعرض محافظات يمنية لغارات جوية وسقوط إصابات."
+            },
+            {
+              "country": "سوريا",
+              "text": "أفادت تقارير بمقتل عنصرين من قوى الأمن الداخلي في دير الزور ومقتل جنديين في ريف درعا."
             }
           ]
         },
