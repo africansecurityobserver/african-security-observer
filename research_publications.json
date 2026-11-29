@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:20+01:00",
+  "updated": "2026-11-29T11:29+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 60,
+  "count": 59,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -832,6 +832,20 @@
       "title_ar": "المياه المزدحمة: هل يمكن لجنوب أفريقيا توجيه أمن قناة موزمبيق؟ - معهد دراسات الأمن في أفريقيا"
     },
     {
+      "center": "مركز الجزيرة للدراسات",
+      "center_short": "Al Jazeera Centre for Studies",
+      "title": "The US-Israeli War on Iran and Its Impacts on Energy Security and Import Dependency in Sub-Saharan Africa",
+      "url": "https://studies.aljazeera.net/en/analyses/us-israeli-war-iran-and-its-impacts-energy-security-and-import-dependency-sub-saharan",
+      "published": "2026-11-26T13:25+01:00",
+      "date": "2026-11-26",
+      "source": "Al Jazeera Centre for Studies",
+      "description": "The war on Iran exposed Africa’s vulnerability to energy shocks, highlighting its dependence on imported refined fuels, fragile supply chains and limited domestic refining capacity. The crisis underlines the need to strengthen regional energy integration, diversify energy sources and build greater energy resilience. <img loading=\"eager\" src=\"https://studies.aljazeera.net/sites/default/files/articles/2026-11/web-%283%29_0.jpg\" width=\"2500\" height=\"1405\" alt class=\"img-responsive\">",
+      "center_site": "https://studies.aljazeera.net/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "الحرب الأمريكية الإسرائيلية على إيران وآثارها على أمن الطاقة والاعتماد على الواردات في أفريقيا جنوب الصحراء الكبرى"
+    },
+    {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
       "center_short": "ACLED",
       "title": "Russian missiles in Poland: Where does NATO draw the line? - ACLED",
@@ -844,20 +858,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الصواريخ الروسية في بولندا: أين يرسم حلف شمال الأطلسي الخط الفاصل؟ - ACLED"
-    },
-    {
-      "center": "مركز الجزيرة للدراسات",
-      "center_short": "Al Jazeera Centre for Studies",
-      "title": "The US-Israeli War on Iran and Its Impacts on Energy Security and Import Dependency in Sub-Saharan Africa - Al Jazeera Centre for Studies",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEU2YnZnWnpyWGQtTHpMNGxFVW9McnIwajl4VE5BcVZUbXF0eTdQRmFocDhsZm5xNFVPWDdlZ01oejJiSEtQZ3g1TzVyejZGZ1MwUlYxb2YyNWd1NFpxLVFuWTZuRng5ZDNBTTdlWDFaLWtjMWU3aDEtdXVQSERmbm4xWnplOGYwejVpa1ZwY3BIWjBTTzZrVm1ZdEQ0RUJRemdHZjZ5ODUwX25RYW90YlQxaFRZRmF6bU9UNWxyR2piRkNGMUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-26T09:00+01:00",
-      "date": "2026-11-26",
-      "source": "Al Jazeera Centre for Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNOEU2YnZnWnpyWGQtTHpMNGxFVW9McnIwajl4VE5BcVZUbXF0eTdQRmFocDhsZm5xNFVPWDdlZ01oejJiSEtQZ3g1TzVyejZGZ1MwUlYxb2YyNWd1NFpxLVFuWTZuRng5ZDNBTTdlWDFaLWtjMWU3aDEtdXVQSERmbm4xWnplOGYwejVpa1ZwY3BIWjBTTzZrVm1ZdEQ0RUJRemdHZjZ5ODUwX25RYW90YlQxaFRZRmF6bU9UNWxyR2piRkNGMUE?oc=5\" target=\"_blank\">The US-Israeli War on Iran and Its Impacts on Energy Security and Import Dependency in Sub-Saharan Africa</a> <font color=\"#6f6f6f\">Al Jazeera Centre for Studie",
-      "center_site": "https://studies.aljazeera.net/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الحرب الأمريكية الإسرائيلية على إيران وتأثيراتها على أمن الطاقة والاعتماد على الواردات في أفريقيا جنوب الصحراء - مركز الجزيرة للدراسات"
     },
     {
       "center": "مؤسسة كارنيغي للسلام الدولي",
@@ -888,6 +888,20 @@
       "title_ar": "مجلس الأمن الأوروبي: من يحدد أوروبا؟ • المنشورات - المعهد النمساوي للسياسة الدولية"
     },
     {
+      "center": "مركز الجزيرة للدراسات",
+      "center_short": "Al Jazeera Centre for Studies",
+      "title": "The War in Ukraine Returns to Its Starting Point: A New European Security Order",
+      "url": "https://studies.aljazeera.net/en/policy-briefs/war-ukraine-returns-its-starting-point-new-european-security-order",
+      "published": "2026-11-24T13:34+01:00",
+      "date": "2026-11-24",
+      "source": "Al Jazeera Centre for Studies",
+      "description": "There is no imminent end to the Russia-Ukraine war. Despite multiple rounds of talks, most recently in Abu Dhabi, Russia, Europe and the United States remain divided over Russia’s security demands, guarantees for Ukraine and a new European security order. <img loading=\"eager\" src=\"https://studies.aljazeera.net/sites/default/files/articles/2026-11/web-%281%29_0_0.jpg\" width=\"2500\" height=\"1405\" alt class=\"img-responsive\">",
+      "center_site": "https://studies.aljazeera.net/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "تعود الحرب في أوكرانيا إلى نقطة انطلاقها: نظام أمن أوروبي جديد"
+    },
+    {
       "center": "معهد العلاقات الدولية والاستراتيجية (IRIS)",
       "center_short": "IRIS",
       "title": "Extending Supply Chain Security in EU Defence Funding: From Components to Raw Materials - IRIS - Institut de relations internationales et stratégiques",
@@ -900,20 +914,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "توسيع نطاق أمن سلسلة التوريد في تمويل الدفاع في الاتحاد الأوروبي: من المكونات إلى المواد الخام - معهد العلاقات الدولية والاستراتيجية (IRIS)"
-    },
-    {
-      "center": "مركز الجزيرة للدراسات",
-      "center_short": "Al Jazeera Centre for Studies",
-      "title": "The War in Ukraine Returns to Its Starting Point: A New European Security Order - Al Jazeera Centre for Studies",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWk9McDdVZ1AyLWNYTFRITjB3VXFCV2U4YzdRQ1puRzg0ZnpUNC1jZWZmWlVfTDhMRTYtdjZQb3F0ZzlYaHAyN19BcXR3bUxxdmVCeEFodEpYZnNjaEJmLXZHejA0VmZPeTQzWXVwNENmTXpraDhrWHlHd0YwT0V3cFYwR28ta3dRaDh4R2Q0cnNyWDR6WmZUVXV1YkdBMW1MLV8xc3l5eDNsdXEyRHlKaEliYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-24T09:00+01:00",
-      "date": "2026-11-24",
-      "source": "Al Jazeera Centre for Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNWk9McDdVZ1AyLWNYTFRITjB3VXFCV2U4YzdRQ1puRzg0ZnpUNC1jZWZmWlVfTDhMRTYtdjZQb3F0ZzlYaHAyN19BcXR3bUxxdmVCeEFodEpYZnNjaEJmLXZHejA0VmZPeTQzWXVwNENmTXpraDhrWHlHd0YwT0V3cFYwR28ta3dRaDh4R2Q0cnNyWDR6WmZUVXV1YkdBMW1MLV8xc3l5eDNsdXEyRHlKaEliYw?oc=5\" target=\"_blank\">The War in Ukraine Returns to Its Starting Point: A New European Security Order</a> <font color=\"#6f6f6f\">Al Jazeera Centre for Studies</font>",
-      "center_site": "https://studies.aljazeera.net/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الحرب في أوكرانيا تعود إلى نقطة انطلاقها: نظام أمني أوروبي جديد - مركز الجزيرة للدراسات"
     },
     {
       "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
@@ -1432,20 +1432,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "لا ازدهار بدون استقرار: أجندة النمو لمجموعة العشرين تمر عبر مناطق النزاع في أفريقيا - شبكة ابتكار الحوكمة العالمية"
-    },
-    {
-      "center": "مجلس العلاقات الخارجية",
-      "center_short": "CFR",
-      "title": "An Economic Shield of the Americas: How Washington Can Counter China and Build a More Prosperous Hemisphere",
-      "url": "https://www.cfr.org/articles/an-economic-shield-of-the-americas-how-washington-can-counter-china-and-build-a-more-prosperous-hemisphere",
-      "published": "2026-10-30T02:59+01:00",
-      "date": "2026-10-30",
-      "source": "CFR",
-      "description": "EXECUTIVE SUMMARY No region matters more to the future prosperity and security of the United States than the Western Hemisphere. Deeply integrated supply chains connect the United States with Canada and Mexico, while the wider region possesses the energy, critical minerals, agricultural capacity, and technological and industrial bases that the U.S. economy will require over […]",
-      "center_site": "https://cfr.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "درع اقتصادي للأمريكتين: كيف يمكن لواشنطن مواجهة الصين وبناء نصف كرة أرضية أكثر ازدهاراً"
     }
   ]
 }
