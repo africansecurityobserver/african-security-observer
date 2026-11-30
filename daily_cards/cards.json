@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T13:06:42.322488+00:00",
+  "updated": "2026-11-30T14:52:25.230168+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -11490,16 +11490,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 30/11/2026",
-      "generated_at": "2026-11-30T14:06:19.812473+01:00",
-      "source_fingerprint": "7db6e89bb7cb6b5038f6fcd36cdffb4e57e372cd0928553451adb0628d02e15d",
-      "source_news_count": 139,
+      "generated_at": "2026-11-30T15:52:11.159894+01:00",
+      "source_fingerprint": "b6e04b7cf9476ab6190dadf5fac02d5f0561d3b191bc8b30eb339ff4d15f4c4e",
+      "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-11-30",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "7db6e89bb7cb6b5038f6fcd36cdffb4e57e372cd0928553451adb0628d02e15d",
+      "candidate_audit_fingerprint": "b6e04b7cf9476ab6190dadf5fac02d5f0561d3b191bc8b30eb339ff4d15f4c4e",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "7db6e89bb7cb6b5038f6fcd36cdffb4e57e372cd0928553451adb0628d02e15d",
+      "event_enrichment_fingerprint": "b6e04b7cf9476ab6190dadf5fac02d5f0561d3b191bc8b30eb339ff4d15f4c4e",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -11534,6 +11534,10 @@
             {
               "country": "المغرب",
               "text": "غادر 39 مراقباً عسكرياً تابعاً لبعثة الأمم المتحدة في الصحراء المغربية (المينورسو) مدينة العيون، في إطار إجلاء أفراد المكون العسكري عقب انتهاء الولاية الانتدابية للبعثة."
+            },
+            {
+              "country": "المغرب",
+              "text": "أغلقت بعثة الأمم المتحدة في الصحراء المغربية (المينورسو) ثكنتين عسكريتين تابعتين لها بمنطقتي ميجك وأغوينيت ضمن عملية إخلاء منشآتها وتقليص حضورها الميداني."
             }
           ]
         },
@@ -11548,6 +11552,10 @@
             {
               "country": "السودان",
               "text": "أعلنت منظمة الهجرة الدولية نزوح أكثر من 250 ألف شخص من إقليم النيل الأزرق منذ يناير بسبب انعدام الأمن، وسط معارك محتدمة."
+            },
+            {
+              "country": "السودان",
+              "text": "اتهم الجيش السوداني دول إثيوبيا وتشاد وليبيا وجنوب السودان بتسهيل هجمات قوات الدعم السريع."
             }
           ]
         },
@@ -11576,6 +11584,10 @@
             {
               "country": "اليمن",
               "text": "أعلنت القوات الحكومية اليمنية صد هجمات لجماعة الحوثي بإسناد جوي في محافظتي تعز ولحج."
+            },
+            {
+              "country": "إيران",
+              "text": "وصف المتحدث باسم وزارة الخارجية الإيرانية الهجوم بالمسيرات على مركز عسكري في الكويت ومقتل مواطنين إيطاليين بأنه أمر غامض يشبه عمليات الراية الزائفة."
             },
             {
               "country": "إسرائيل",
