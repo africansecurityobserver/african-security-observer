@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T02:56+01:00",
+  "updated": "2026-11-30T12:41+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 59,
+  "count": 60,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -662,6 +662,20 @@
       "relevance_tier": 2,
       "relevance_label": "ليبيا والجزائر",
       "title_ar": "الجزائر والحرب الأمريكية الإسرائيلية ضد إيران - مبادرة الإصلاح العربي"
+    },
+    {
+      "center": "المعهد الدولي لمكافحة الإرهاب (ICT)",
+      "center_short": "ICT",
+      "title": "The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview - International Institute for Counter-Terrorism",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXYwMVEzV2dEYnUzUnRwREc2VzhoUEZSVVZGaTFKU0E3QWotbUpHdXdMV05sZmN0MmJNR19rRm5BV1lkT0FKbzFXdkUyczlHSkZsUzVta2ZlTzM4RFdCMmZBLUxWdEN1ZWZNSGdudW1vRHk3bUdnckw0VW1ZRGk5ek1KZm16Y1VFbEx6djZDWkc5QWtsRTJuOUJ0R2NhLWJpQ2RnZEYzaG8wYTVrdU1jbjkxS21uWTJUR1RQbTY4WnJBRDVv?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-11-30T08:51+01:00",
+      "date": "2026-11-30",
+      "source": "International Institute for Counter-Terrorism",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXYwMVEzV2dEYnUzUnRwREc2VzhoUEZSVVZGaTFKU0E3QWotbUpHdXdMV05sZmN0MmJNR19rRm5BV1lkT0FKbzFXdkUyczlHSkZsUzVta2ZlTzM4RFdCMmZBLUxWdEN1ZWZNSGdudW1vRHk3bUdnckw0VW1ZRGk5ek1KZm16Y1VFbEx6djZDWkc5QWtsRTJuOUJ0R2NhLWJpQ2RnZEYzaG8wYTVrdU1jbjkxS21uWTJUR1RQbTY4WnJBRDVv?oc=5\" target=\"_blank\">The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview</a> <font color=\"#6f6f6f\">International Institute for ",
+      "center_site": "https://ict.org.il/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "ديناميكيات مكافحة انتشار المنظمات الإسلامية المتطرفة في منطقة الساحل – لمحة عامة عن الوضع - المعهد الدولي لمكافحة الإرهاب"
     },
     {
       "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
