@@ -13,9 +13,10 @@ on:
         type: boolean
         default: false
 
-  # Hourly backstop: refresh the card even if the news workflow_run trigger is missed.
+  # 30-minute backstop: workflow_run normally refreshes after each successful news ingestion.
+  # The generator compares source fingerprints and skips Gemini when nothing changed.
   schedule:
-    - cron: "25 * * * *"
+    - cron: "15,45 * * * *"
 
   # Run a forced verification refresh when the generator changes.
   # Generated card-data commits do not match this path, preventing a self-triggering loop.
