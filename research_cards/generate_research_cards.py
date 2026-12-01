@@ -797,7 +797,11 @@ def main():
             sections.append({"heading":f"{index}. "+clean(g["heading"]), "text":"\n".join("- "+x for x in points)})
         conclusion=clean(out.get("strategic_conclusion"))
         if len(sections)!=4 or len(intro)<100 or len(conclusion)<180 or "تونس" not in conclusion:
-            print("Card failed structure or conclusion validation; will retry later:",title[:100])
+            point_lengths = [len(point) for group in groups if isinstance(group, dict) for point in (group.get("points") or []) if isinstance(point, str)]
+            print("Card failed structure/conclusion validation:", title[:100],
+                  "intro_chars=", len(intro), "point_lengths=", point_lengths,
+                  "conclusion_chars=", len(conclusion), "has_tunisia=", "تونس" in conclusion,
+                  "valid_sections=", len(sections), "/4")
             failed_count+=1
             continue
         sections.append({"heading":"5. خلاصة استراتيجية لها علاقة بتونس","text":conclusion})
