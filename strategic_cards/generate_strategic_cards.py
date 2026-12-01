@@ -307,7 +307,7 @@ def get_article_text(url):
 def title_tokens(value):
     """Normalize article headlines into informative tokens for related-story matching."""
     value = clean_text(value).lower()
-    value = re.sub(r"[^\\w\\s]", " ", value, flags=re.UNICODE)
+    value = re.sub(r"[^\w\s]", " ", value, flags=re.UNICODE)
     stop = {
         "the", "and", "for", "with", "from", "into", "after", "amid", "over",
         "how", "why", "what", "new", "says", "said", "will", "its", "their",
