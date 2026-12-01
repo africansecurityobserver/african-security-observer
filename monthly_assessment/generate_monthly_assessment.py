@@ -107,6 +107,7 @@ def fetch_month_news(first, last):
                 ("Bing News RSS", "https://www.bing.com/news/search?q=" + encoded + "&format=rss"),
             ]
             for feed_name, url in feeds:
+                before_feed_count = len(regional)
                 try:
                     response = requests.get(url, headers=HEADERS, timeout=18)
                     response.raise_for_status()
@@ -132,8 +133,9 @@ def fetch_month_news(first, last):
                             "url": link, "source": source,
                             "published": published_dt.isoformat(timespec="minutes") if published_dt else published_raw
                         })
-                    # A successful provider response is enough for this query; retain fallback for failures.
-                    break
+                    # Continue to Bing when a provider returns HTTP 200 but no usable items.
+                    if len(regional) > before_feed_count:
+                        break
                 except Exception as exc:
                     print(f"Monthly RSS query failed ({feed_name}; {region}): {type(exc).__name__}: {exc}")
         regional.sort(key=lambda x: x.get("published", ""), reverse=True)
