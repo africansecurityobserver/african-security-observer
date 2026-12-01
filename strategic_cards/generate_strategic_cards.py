@@ -601,7 +601,7 @@ def select_candidates(items, checked):
         # a full-text article, while leaving most slots for concrete current
         # strategic developments. The article-text and quality gates below
         # reject thin search snippets and unrelated results.
-        if len(chosen) >= min(8, MAX_CANDIDATES):
+        if len(chosen) >= min(4, MAX_CANDIDATES):
             break
 
     # Fill remaining slots with a balanced mix of strategic topics.
@@ -883,6 +883,11 @@ def main():
     # Duplicate prevention is source-URL based (checked_urls) and subject based;
     # several independent cards may be published on the same day.
     candidates = select_candidates(items, checked)
+    coverage = {
+        kind: sum(1 for candidate in candidates if candidate.get("_type_scores", {}).get(kind, 0) >= 2)
+        for kind in TYPE_ORDER
+    }
+    print("Strategic candidate coverage by type: " + json.dumps(coverage, ensure_ascii=False))
 
     # Defer sources that recently failed extraction or generation. Without a
     # cooldown, the same first 12 candidates can monopolise every scheduled run.
