@@ -256,7 +256,8 @@ def is_listing_page(url):
             or any(part in path for part in ("/search", "/category/", "/tag/", "/page/")))
 
 def title_match_score(title, body):
-    expected = {t for t in re.findall(r"[a-z0-9À-ÿ]{3,}", clean(title).casefold())}
+    stop = {"the", "and", "for", "with", "from", "into", "after", "amid", "over", "how", "why", "what", "new", "says", "said", "will", "its", "their", "latest", "news", "global", "tracker", "council", "foreign", "relations", "institute", "center", "centre", "report", "reports", "publication", "publications", "research", "analysis", "acled"}
+    expected = {t for t in re.findall(r"[a-z0-9À-ÿ]{3,}", clean(title).casefold()) if t not in stop}
     if not expected:
         return 0.0
     actual = set(re.findall(r"[a-z0-9À-ÿ]{3,}", clean(body).casefold()))
@@ -265,9 +266,13 @@ def title_match_score(title, body):
 def is_matching_publication(title, url, body):
     if not body or is_listing_page(url):
         return False
+    stop = {"the", "and", "for", "with", "from", "into", "after", "amid", "over", "how", "why", "what", "new", "says", "said", "will", "its", "their", "latest", "news", "global", "tracker", "council", "foreign", "relations", "institute", "center", "centre", "report", "reports", "publication", "publications", "research", "analysis", "acled"}
+    expected = {t for t in re.findall(r"[a-z0-9À-ÿ]{3,}", clean(title).casefold()) if t not in stop}
     score = title_match_score(title, body)
-    if score < 0.22:
-        print(f"Rejected non-matching or generic source page (title_match={score:.2f}): {url}")
+    required = min(len(expected), max(2, int(len(expected) * 0.55 + 0.999)))
+    matched = int(score * len(expected))
+    if not expected or score < 0.55 or matched < required:
+        print(f"Rejected non-matching or generic source page (title_match={score:.2f}, required={required}/{len(expected)}): {url}")
         return False
     return True
 
@@ -752,7 +757,7 @@ def main():
 كل نقطة من النقاط الأربع تحت كل محور يجب أن تكون محددة وغنية بالمعلومات، وتغطي معلومة أو حجة مختلفة. لا تكرر الفكرة ولا تحوّل النقطة الواحدة إلى كلام إنشائي. يجب أن يحتوي كل محور من المحاور الأربعة على أربع نقاط بالضبط.
 استخدم أسماء المحاور التي تعكس فعلاً مضمون النشرية، لا عناوين عامة ثابتة. اكتب النقاط في المصفوفة points، وعنوان المحور في heading.
 اجعل الخلاصة التونسية دقيقة ومتصلة بموضوع النشرية، وميّز بين الوقائع واستنتاجات الكاتب واستنتاجك. لا تفرض توصية عامة لا يسندها المحتوى.
-لا تخترع حقائق أو أرقاماً أو دوافع أو اقتباسات. اشرح الاختصارات عند أول ذكر. إذا كانت النشرية سطحية أو لا تسمح بأربع نقاط مستقلة في كل محور، أعد publish=false.
+لا تخترع حقائق أو أرقاماً أو دوافع أو اقتباسات. اشرح الاختصارات عند أول ذكر. اجعل introduction لا يقل عن 100 حرف، وكل نقطة تحليلية لا تقل عن 100 حرف، والخلاصة الاستراتيجية لا تقل عن 180 حرفاً. لا تختصر هذه العناصر إلى جمل عامة. إذا كانت النشرية سطحية أو لا تسمح بأربع نقاط مستقلة في كل محور، أعد publish=false.
 أعد JSON فقط وفق المخطط المحدد.
 
 وصف المصدر: {desc[:2200]}
