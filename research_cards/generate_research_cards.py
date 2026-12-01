@@ -249,6 +249,28 @@ def fetch_reader_text(url):
         return ""
 
 
+
+def is_listing_page(url):
+    path = urlparse(str(url or "")).path.lower().rstrip("/")
+    return (not path or path in ("/publications", "/reports", "/research", "/explore-our-research/publications")
+            or any(part in path for part in ("/search", "/category/", "/tag/", "/page/")))
+
+def title_match_score(title, body):
+    expected = {t for t in re.findall(r"[a-z0-9À-ÿ]{3,}", clean(title).casefold())}
+    if not expected:
+        return 0.0
+    actual = set(re.findall(r"[a-z0-9À-ÿ]{3,}", clean(body).casefold()))
+    return len(expected & actual) / len(expected)
+
+def is_matching_publication(title, url, body):
+    if not body or is_listing_page(url):
+        return False
+    score = title_match_score(title, body)
+    if score < 0.22:
+        print(f"Rejected non-matching or generic source page (title_match={score:.2f}): {url}")
+        return False
+    return True
+
 def get_text(url, center_site="", title=""):
     """
     Prefer the full report/PDF linked from the official publication page.
@@ -275,7 +297,10 @@ def get_text(url, center_site="", title=""):
         response = fetch_url(url)
         content_type = response.headers.get("content-type", "").lower()
         if "pdf" in content_type or response.url.lower().split("?")[0].endswith(".pdf"):
-            return response.url, extract_pdf_text(response)
+            pdf_body = extract_pdf_text(response)
+            if is_matching_publication(title, response.url, pdf_body):
+                return response.url, pdf_body
+            return response.url, ""
 
         page_url = response.url
         html = response.text
@@ -308,7 +333,7 @@ def get_text(url, center_site="", title=""):
                                 reader_body = fetch_reader_text(direct.url)
                                 if len(reader_body) > len(body):
                                     body = reader_body
-                            if len(body) >= 1200:
+                            if len(body) >= 1200 and is_matching_publication(title, direct.url, body):
                                 return direct.url, body
                         page_url, html = direct.url, direct.text
                         page_text = html_main_text(html)
@@ -368,7 +393,7 @@ def get_text(url, center_site="", title=""):
                     reader_body = fetch_reader_text(linked.url)
                     if len(reader_body) > len(body):
                         body = reader_body
-                if len(body) >= 1200:
+                if len(body) >= 1200 and is_matching_publication(title, linked.url, body):
                     print(
                         f"Found linked report/full text: {label[:80]} -> {linked.url} "
                         f"({len(body)} chars)"
@@ -380,7 +405,7 @@ def get_text(url, center_site="", title=""):
         # If the official page already exposes a substantial article, the
         # official download links have been checked above; avoid wasting several
         # minutes searching the whole web for a duplicate copy of the same text.
-        if len(page_text.strip()) >= 5000:
+        if len(page_text.strip()) >= 5000 and is_matching_publication(title, page_url, page_text):
             print(f"Using substantial official publication text ({len(page_text.strip())} chars): {page_url}")
             return page_url, page_text
 
@@ -487,7 +512,7 @@ def get_text(url, center_site="", title=""):
                     reader_body = fetch_reader_text(final_url)
                     if len(reader_body) > len(body):
                         body = reader_body
-                if len(body.strip()) >= 1200:
+                if len(body.strip()) >= 1200 and is_matching_publication(title, final_url, body):
                     print(
                         f"Deep search found accessible full text ({len(body.strip())} chars): "
                         f"{final_url}"
@@ -499,7 +524,7 @@ def get_text(url, center_site="", title=""):
 
         # Only fall back to the publication page after attempting its linked
         # full report. The card generator still rejects pages under 1,800 chars.
-        if len(page_text.strip()) >= 1200:
+        if len(page_text.strip()) >= 1200 and is_matching_publication(title, page_url, page_text):
             print(
                 f"No longer linked report found; using substantial source-page text: "
                 f"{page_url} ({len(page_text)} chars)"
@@ -695,7 +720,7 @@ def main():
         # description is not enough evidence for a multi-section analytical card.
         # Leave incomplete items unprocessed so a later six-hour run can retry.
         MIN_FULL_TEXT_CHARS = 1200
-        if len(body.strip()) < MIN_FULL_TEXT_CHARS:
+        if len(body.strip()) < MIN_FULL_TEXT_CHARS or not is_matching_publication(title, resolved, body):
             print(
                 "Full publication text unavailable after checking the source page "
                 "and linked official full-text/PDF downloads; skipping card and "
