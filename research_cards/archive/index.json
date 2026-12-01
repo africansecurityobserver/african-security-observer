@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:08:43+01:00",
+  "updated": "2026-12-01T15:09:30+01:00",
   "years": [
     {
       "year": "2026",
@@ -14,6 +14,16 @@
               "path": "2026-11/20261130_5a1eaa772ea3.json",
               "center": "معهد هدسون",
               "source_title": "Stronger Defense Ties Will Benefit Both NATO and Gulf",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-11-28",
+              "title": "عملية السلام من منظور موسكو",
+              "subject": "عملية السلام من منظور موسكو",
+              "path": "2026-11/20261128_a1f768009bb3.json",
+              "center": "معهد كوينسي للحكم المسؤول",
+              "source_title": "The Peace Process as Seen from Moscow",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
