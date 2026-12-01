@@ -13,7 +13,6 @@ on:
   schedule:
     # Every six hours; process a small batch to prevent publication backlog.
     - cron: "37 1,7,13,19 * * *"
-      timezone: "Africa/Tunis"
   workflow_dispatch:
 
 permissions:
