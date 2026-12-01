@@ -307,7 +307,7 @@ def get_article_text(url):
 def title_tokens(value):
     """Normalize article headlines into informative tokens for related-story matching."""
     value = clean_text(value).lower()
-    value = re.sub(r"[^w\s]", " ", value, flags=re.UNICODE)
+    value = re.sub(r"[^\\w\\s]", " ", value, flags=re.UNICODE)
     stop = {
         "the", "and", "for", "with", "from", "into", "after", "amid", "over",
         "how", "why", "what", "new", "says", "said", "will", "its", "their",
@@ -720,7 +720,7 @@ def build_prompt(source_material, slot_label, window_label, date_label):
 3. العنصر الخامس عنوانه حرفياً «5. خلاصة استراتيجية لها علاقة بتونس». اكتب تحته فقرة تحليلية مترابطة تشرح الصلة الفعلية بين الموضوع وأمن تونس أو مصالحها أو جوارها أو خياراتها الاستراتيجية. إذا كانت الصلة محدودة أو غير مباشرة، قل ذلك بوضوح ولا تفتعل تهديداً أو توصية.
 
 قواعد المحتوى والتحليل:
-- استهدف نحو 600 إلى 800 كلمة للبطاقة كاملة، مع الحفاظ على النقاط الست عشرة والخلاصة التونسية دون حشو. اجعل كل نقطة محددة ومكتملة، ووزّع الكلمات على المحاور بحسب أهمية ما تسنده المصادر.، دون حشو، واجعل كل نقطة من النقاط الست عشرة مفيدة ومحددة.
+- يجب أن يتراوح طول البطاقة بين 600 و800 كلمة فعلية، بما في ذلك المقدمة والخلاصة. اكتب ما لا يقل عن 25 كلمة مفيدة في كل نقطة من النقاط الست عشرة، مع الحفاظ على اختلاف مضمون النقاط وعدم تكرارها. لا تكتفِ بعناوين أو جمل مقتضبة. إذا كانت المصادر لا تسند هذا القدر من التفصيل، أعد publish=false ولا تحاول بلوغ العدد بالحشو.
 - فسّر الخلفية والدوافع والمصالح ومضمون التطور وآليات تنفيذه، ثم التداعيات والقيود والسيناريوهات عندما يوجد أساس مصدري.
 - في صفقات السلاح والمنظومات، احتفظ بالتفاصيل التقنية والتعاقدية المهمة، وميّز بين مواصفات الشركة والأداء المثبت ميدانياً، وبين الإعلان والعقد والتنفيذ والتسليم.
 - في الأزمات، انسب الاتهامات والادعاءات إلى أصحابها، ولا تعرضها كحقائق مستقلة دون أدلة.
@@ -1018,7 +1018,7 @@ def main():
                 model=MODEL,
                 input=base_prompt,
                 response_format={"type": "text", "mime_type": "application/json", "schema": schema},
-                generation_config={"temperature": 0.2, "thinking_level": "low"}
+                generation_config={"temperature": 0.2, "thinking_level": "low", "max_output_tokens": 12000}
             )
             output = json.loads(result.output_text or "{}")
         except Exception as exc:
@@ -1066,7 +1066,7 @@ def main():
                     model=MODEL,
                     input=repair_prompt,
                     response_format={"type": "text", "mime_type": "application/json", "schema": schema},
-                    generation_config={"temperature": 0.2, "thinking_level": "low"}
+                    generation_config={"temperature": 0.2, "thinking_level": "low", "max_output_tokens": 12000}
                 )
                 output = json.loads(repaired.output_text or "{}")
                 kind, subject, sections, summary_text, word_count, has_conclusion, valid = unpack_generated_card(output)
