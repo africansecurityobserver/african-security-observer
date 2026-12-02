@@ -1,3 +1,4 @@
+# Recovery trigger: regenerate the missing daily card for 2026-12-02.
 import hashlib
 import json
 import os
