@@ -17,7 +17,8 @@ on:
       - '.github/workflows/update-news.yml'
 
   schedule:
-    # Refresh every 20 minutes; staggered runs leave time for feed collection and publishing.
+    # Refresh every 20 minutes; watchdog recovers missed cycles.
+    # Recovery commit forces one immediate ingestion cycle.
     - cron: '*/20 * * * *'
 
   workflow_dispatch:
