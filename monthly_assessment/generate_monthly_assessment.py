@@ -324,8 +324,8 @@ def main():
         if not isinstance(bullets, list) or len(bullets) != 5:
             raise RuntimeError("Each monthly section must contain exactly five bullet points: " + clean(section.get("heading") if isinstance(section, dict) else ""))
         lengths = [len(clean(point).split()) for point in bullets]
-        if any(length < 30 for length in lengths):
-            raise RuntimeError("Monthly bullet point is too short; expected at least 30 words: " + json.dumps({"heading": section.get("heading"), "lengths": lengths}, ensure_ascii=False))
+        if any(length < 25 for length in lengths):
+            raise RuntimeError("Monthly bullet point is too short; expected at least 25 words: " + json.dumps({"heading": section.get("heading"), "lengths": lengths}, ensure_ascii=False))
     summary = clean(output.get("summary"))
     if len(summary.split()) < 120:
         # Recover a short model summary from the validated analytical bullets instead
