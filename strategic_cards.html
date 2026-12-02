@@ -44,6 +44,7 @@ header p{margin:0;color:#d3dfeb}
 .event:last-child{border-bottom:0}
 .country{font-weight:bold;color:#374151;margin-bottom:4px}
 .event-text{line-height:1.9;font-size:15px}
+.monthly-bullets{margin:8px 0 0;padding:0 24px 0 0;list-style-type:disc}.monthly-bullets li{padding:8px 3px 10px;line-height:2;font-size:15px;border-bottom:1px solid #e7ebef}.monthly-bullets li:last-child{border-bottom:0}
 .empty,.loading,.error{background:#fff;border:1px dashed var(--line);border-radius:8px;text-align:center;padding:30px;color:var(--muted)}
 .error{color:#b91c1c}
 .back-button{border:1px solid var(--line);background:#fff;color:var(--blue);border-radius:6px;padding:9px 14px;font:inherit;font-size:13px;cursor:pointer;margin-bottom:16px}
@@ -218,7 +219,7 @@ html+='<div class="card-view">';
 html+='<div class="card-head"><h2>'+esc(card.title||'تقدير استراتيجي')+'</h2>'+(card.subject?'<h3 style="margin:8px 0;color:var(--blue);font-size:19px">'+esc(card.subject)+'</h3>':'')+'<div class="period">'+esc(dateLabel(card.date))+(card.region?' — '+esc(card.region):'')+'</div></div>';
 if(card.summary)html+='<p style="font-weight:bold;margin-bottom:22px">'+esc(card.summary)+'</p>';
 if(isMonthly&&card.coverage_note)html+='<p style="background:#f7f9fb;border-right:4px solid var(--gold);padding:10px 13px;margin:0 0 22px"><strong>ملاحظة حول التغطية:</strong> '+esc(card.coverage_note)+'</p>';
-(card.sections||[]).forEach(section=>{html+='<section class="section"><div class="section-title">'+esc(section.heading||'')+'</div><div class="event-text" style="white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</div></section>';});
+(card.sections||[]).forEach(section=>{html+='<section class="section"><div class="section-title">'+esc(section.heading||'')+'</div>';if(Array.isArray(section.bullets)){html+='<ol class="monthly-bullets">'+section.bullets.map(point=>'<li>'+esc(String(point||'').replace(/\s*\[\d+\]/g,''))+'</li>').join('')+'</ol>';}else{html+='<div class="event-text" style="white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</div>';}html+='</section>';});
 html+='</div>';
 html+='<button class="back-button" onclick="showMonthCards(\''+esc(selectedYear)+'\',\''+esc(selectedMonth)+'\')">← العودة إلى بطاقات الشهر</button>';
 content.innerHTML=html;
@@ -231,7 +232,7 @@ function saveCardWord(){
 if(!currentCardData)return;
 const card=currentCardData;
 const isMonthly=archiveType==='monthly'||card.kind==='monthly_assessment';
-const sections=(card.sections||[]).map(section=>'<h2 style="color:#102b46;border-right:4px solid #d7a849;padding:4px 10px">'+esc(section.heading||'')+'</h2><p style="line-height:2;white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</p>').join('');
+const sections=(card.sections||[]).map(section=>'<h2 style="color:#102b46;border-right:4px solid #d7a849;padding:4px 10px">'+esc(section.heading||'')+'</h2>'+(Array.isArray(section.bullets)?'<ol>'+section.bullets.map(point=>'<li style="line-height:2;margin:0 0 10px">'+esc(String(point||'').replace(/\s*\[\d+\]/g,''))+'</li>').join('')+'</ol>':'<p style="line-height:2;white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</p>')).join('');
 const sources=(card.sources||[]).length?'<h2>المصادر</h2><ul>'+(card.sources||[]).map(s=>'<li>'+esc(s.title||s.url)+'<br>'+esc(s.url)+'</li>').join('')+'</ul>':'';
 const coverage=isMonthly&&card.coverage_note?'<p><b>ملاحظة حول التغطية:</b> '+esc(card.coverage_note)+'</p>':'';
 const header='<h1 style="color:#102b46">'+esc(card.title||'البطاقة الاستراتيجية')+'</h1>'+(card.subject?'<h2>'+esc(card.subject)+'</h2>':'')+'<p style="color:#687887">'+esc(dateLabel(card.date))+(card.region?' — '+esc(card.region):'')+'</p><p><b>'+esc(card.summary||'')+'</b></p>';
