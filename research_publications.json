@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T05:44+01:00",
+  "updated": "2026-12-02T00:56+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 61,
+  "count": 58,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -806,20 +806,6 @@
     {
       "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
       "center_short": "SWP",
-      "title": "How the Military Is Restructuring Egypt’s Gold Sector Through Force - Stiftung Wissenschaft und Politik (SWP)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWI2d1F5emZ3ZUk1WEhPcnkxSUVZLTBvdEpIQ1BIWVJESF91M2d0Wmk0LWFHM2NqRWxuWThwbXFRZHl1eS1tVHhaSldRb3MyNkFidWV0X05aZXV4aktSSnl4TjZMeWRROGJOeC1IdkZQcjZhbXpNeGl1TW42SEt1WkFnS19tN0lpbWl5QnNxdUR0aXdVX09LSEVZTkdPQUdsUS1ZOHJ2NHBHSF9IUnc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-09T20:59+01:00",
-      "date": "2026-11-09",
-      "source": "Stiftung Wissenschaft und Politik (SWP)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWI2d1F5emZ3ZUk1WEhPcnkxSUVZLTBvdEpIQ1BIWVJESF91M2d0Wmk0LWFHM2NqRWxuWThwbXFRZHl1eS1tVHhaSldRb3MyNkFidWV0X05aZXV4aktSSnl4TjZMeWRROGJOeC1IdkZQcjZhbXpNeGl1TW42SEt1WkFnS19tN0lpbWl5QnNxdUR0aXdVX09LSEVZTkdPQUdsUS1ZOHJ2NHBHSF9IUnc?oc=5\" target=\"_blank\">How the Military Is Restructuring Egypt’s Gold Sector Through Force</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik (SWP)</font>",
-      "center_site": "https://swp-berlin.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "كيف يعيد الجيش هيكلة قطاع الذهب في مصر من خلال القوة - Stiftung Wissenschaft und Politik (SWP)"
-    },
-    {
-      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
-      "center_short": "SWP",
       "title": "How the Military Is Restructuring Egypt’s Gold Sector Through Force - Stiftung Wissenschaft und Politik",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWI2d1F5emZ3ZUk1WEhPcnkxSUVZLTBvdEpIQ1BIWVJESF91M2d0Wmk0LWFHM2NqRWxuWThwbXFRZHl1eS1tVHhaSldRb3MyNkFidWV0X05aZXV4aktSSnl4TjZMeWRROGJOeC1IdkZQcjZhbXpNeGl1TW42SEt1WkFnS19tN0lpbWl5QnNxdUR0aXdVX09LSEVZTkdPQUdsUS1ZOHJ2NHBHSF9IUnc?oc=5",
       "published": "2026-11-09T20:59+01:00",
@@ -830,6 +816,34 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "كيف يعيد الجيش هيكلة قطاع الذهب في مصر بالقوة - مؤسسة العلوم والسياسة"
+    },
+    {
+      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
+      "center_short": "SWP",
+      "title": "South Africa’s Local Elections: Bending Towards the Centre - Stiftung Wissenschaft und Politik (SWP)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDBMdU10T2hkbXkzU1VUNlJZTE5NeUVLZXBNTWlkeDY1cmlSUjl2TGQ0dS1lRUtpby1qcTRYUDlneTRYbXBabGlUcDBoZzhubGNZdFFYMXBFWXdKdGN6Q1JjdkZscGhVdC1UTm1XSWNrSzVDOTk4dUR4blVUYXlMTFZiVldJZU4wS2I0bG9R?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-01T20:33+01:00",
+      "date": "2026-12-01",
+      "source": "Stiftung Wissenschaft und Politik (SWP)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDBMdU10T2hkbXkzU1VUNlJZTE5NeUVLZXBNTWlkeDY1cmlSUjl2TGQ0dS1lRUtpby1qcTRYUDlneTRYbXBabGlUcDBoZzhubGNZdFFYMXBFWXdKdGN6Q1JjdkZscGhVdC1UTm1XSWNrSzVDOTk4dUR4blVUYXlMTFZiVldJZU4wS2I0bG9R?oc=5\" target=\"_blank\">South Africa’s Local Elections: Bending Towards the Centre</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik (SWP)</font>",
+      "center_site": "https://swp-berlin.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "الانتخابات المحلية في جنوب أفريقيا: الميل نحو الوسط - مؤسسة العلوم والسياسة (SWP)"
+    },
+    {
+      "center": "معهد العلاقات الدولية والاستراتيجية (IRIS)",
+      "center_short": "IRIS",
+      "title": "Readiness 2030: Are We Heading in the Right Direction?",
+      "url": "https://www.iris-france.org/readiness-2030-are-we-heading-in-the-right-direction-2/",
+      "published": "2026-12-01T09:54+01:00",
+      "date": "2026-12-01",
+      "source": "IRIS",
+      "description": "<p>On October 27, 2026, the Armament Industry European Research Group (ARES Group) hosted a seminar in Brussels on European defence funding to address a pivotal question: Are we heading in the right direction with Readiness 2030? Defence has become a priority as the EU must prepare for the possibility, however remote, of war. One year after the publication of Readiness 2030, the White Paper for European Defence and the ReArm Europe Plan, the key question is whether Member States are willing to d",
+      "center_site": "https://iris-france.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "الاستعداد لعام 2030: هل نسير في الاتجاه الصحيح؟"
     },
     {
       "center": "معهد هدسون",
@@ -970,20 +984,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "تعود الحرب في أوكرانيا إلى نقطة انطلاقها: نظام أمن أوروبي جديد"
-    },
-    {
-      "center": "معهد العلاقات الدولية والاستراتيجية (IRIS)",
-      "center_short": "IRIS",
-      "title": "Extending Supply Chain Security in EU Defence Funding: From Components to Raw Materials - IRIS - Institut de relations internationales et stratégiques",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ09rVVpIdTJ5enpUYUFCOWRKa1JuMWR2S2xhUGNDMXhMTnZFU1ZhSjJHWEplYlZVeENBWHNLYXdWZ1hFLXFqd3RFV2FCNGgybEpDb1NFVzN0VlZjck55Ylg3VHJDXzk5WU9qbjQ2ZnU0cm9vaTVGbUVIdEMtRTM4Z2JET09kVUZGVUFRdDJlOFFsWmVIdDR0OVhaZzk5UTEwdzcwdkpXY3pmMXBrR0puQjhUcHhMRlc1ckE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-24T12:26+01:00",
-      "date": "2026-11-24",
-      "source": "IRIS - Institut de relations internationales et stratégiques",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ09rVVpIdTJ5enpUYUFCOWRKa1JuMWR2S2xhUGNDMXhMTnZFU1ZhSjJHWEplYlZVeENBWHNLYXdWZ1hFLXFqd3RFV2FCNGgybEpDb1NFVzN0VlZjck55Ylg3VHJDXzk5WU9qbjQ2ZnU0cm9vaTVGbUVIdEMtRTM4Z2JET09kVUZGVUFRdDJlOFFsWmVIdDR0OVhaZzk5UTEwdzcwdkpXY3pmMXBrR0puQjhUcHhMRlc1ckE?oc=5\" target=\"_blank\">Extending Supply Chain Security in EU Defence Funding: From Components to Raw Materials</a> <font color=\"#6f6f6f\">IRIS - Institut de relations internationales et stratégiques</",
-      "center_site": "https://iris-france.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "توسيع نطاق أمن سلسلة التوريد في تمويل الدفاع في الاتحاد الأوروبي: من المكونات إلى المواد الخام - معهد العلاقات الدولية والاستراتيجية (IRIS)"
     },
     {
       "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
@@ -1418,48 +1418,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "سوء تقدير الصحراء الغربية: كيف يمكن لأوروبا وقف الحرب في شمال أفريقيا - المجلس الأوروبي للعلاقات الخارجية"
-    },
-    {
-      "center": "المعهد الجنوب إفريقي للشؤون الدولية (SAIIA)",
-      "center_short": "SAIIA",
-      "title": "Russia-Africa Summit: What Does Moscow Want, and What Does Africa Stand to Gain?",
-      "url": "https://saiia.org.za/in-the-news/russia-africa-summit-what-does-moscow-want-what-does-africa/",
-      "published": "2026-11-01T16:05+01:00",
-      "date": "2026-11-01",
-      "source": "SAIIA",
-      "description": "Acting Head of SAIIA’s African Governance and Diplomacy Programme, Gustavo de Carvalho, examines Russia’s growing interest in Africa and what the continent stands to gain from closer political, economic and security ties with Moscow in this interview with Power FM.",
-      "center_site": "https://saiia.org.za/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "قمة روسيا وأفريقيا: ماذا تريد موسكو، وما الذي ستكسبه أفريقيا؟"
-    },
-    {
-      "center": "المعهد الدولي للدراسات الاستراتيجية (IISS)",
-      "center_short": "IISS",
-      "title": "Resilience Under Fire: The Gulf’s Food Security, Water Security and Business Continuity in Wartime - The International Institute for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNMHFfRjBqYVE0eXlQZ2RqQlVIckZXb1MzNkhyTzFfbTZyVVlmWDc4VWw2YTg4UjZEZzdVQlEwX1Q0Tjkwa1kwZFk3UXBqWTFOaExVTWIxS1duMXY4V2wyMXFXSVdMQmh3V1pmdjd2d3R2RFg3dnc3MURFOG1BQVlodWJUbzg2WDg2ZE5mTXNLVUpUYXdEUE9qWDBHRElISUYtb0F6YS1sZlFCZUtHc2tJN0lsNmdmTVVMcGIxUm9TQkYtQVRTQTJvbk5qRGQyVlZOcHdUZGEteXk0Wnp1QW5PWkhNWlFMa19YUjFLMU5oZTRsVVlvUEdyV0VWSXkzdUlLM0s3cUlsVVdEUlRxWW9NN05TdnZxalJ4aURZVWVuT1VPd091ZGQ0LW0xaHNNWFZFMEVSYXdBdVpoQWw3N1NCa3JNODBaYXc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-01T08:00+01:00",
-      "date": "2026-11-01",
-      "source": "The International Institute for Strategic Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMixwJBVV95cUxNMHFfRjBqYVE0eXlQZ2RqQlVIckZXb1MzNkhyTzFfbTZyVVlmWDc4VWw2YTg4UjZEZzdVQlEwX1Q0Tjkwa1kwZFk3UXBqWTFOaExVTWIxS1duMXY4V2wyMXFXSVdMQmh3V1pmdjd2d3R2RFg3dnc3MURFOG1BQVlodWJUbzg2WDg2ZE5mTXNLVUpUYXdEUE9qWDBHRElISUYtb0F6YS1sZlFCZUtHc2tJN0lsNmdmTVVMcGIxUm9TQkYtQVRTQTJvbk5qRGQyVlZOcHdUZGEteXk0Wnp1QW5PWkhNWlFMa19YUjFLMU5oZTRsVVlvUEdyV0VWSXkzdUlLM0s3cUlsVVdEUlRxWW9NN05TdnZxalJ4aURZVWVuT1VPd091ZGQ0LW0xaHNNWFZFMEVSYXdBdVpoQWw3N1NCa3JNODBaYXc?oc=5\" targ",
-      "center_site": "https://iiss.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الصمود تحت النار: الأمن الغذائي والأمن المائي واستمرارية الأعمال في الخليج في زمن الحرب - المعهد الدولي للدراسات الاستراتيجية"
-    },
-    {
-      "center": "معهد ستيمسون",
-      "center_short": "Stimson Center",
-      "title": "NO PROSPERITY WITHOUT STABILITY: THE G20'S GROWTH AGENDA RUNS THROUGH AFRICA’S CONFLICT ZONES - Global Governance Innovation Network",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CMVc5UEdlVlJ1Z3RZX2ZWb3B3LW1NZXN1QVlLVlNodTQ0dXhIMkZyblBLVTV3TUFkMFV2amd5LWZFang3a1loQjV4QVRvQTdtTlhtNlBRUXlRbWxReTExQTFKZ1BLNUxHTnM0NlVlWDNJbm42OWlZ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-01T08:00+01:00",
-      "date": "2026-11-01",
-      "source": "Global Governance Innovation Network",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5CMVc5UEdlVlJ1Z3RZX2ZWb3B3LW1NZXN1QVlLVlNodTQ0dXhIMkZyblBLVTV3TUFkMFV2amd5LWZFang3a1loQjV4QVRvQTdtTlhtNlBRUXlRbWxReTExQTFKZ1BLNUxHTnM0NlVlWDNJbm42OWlZ?oc=5\" target=\"_blank\">NO PROSPERITY WITHOUT STABILITY: THE G20'S GROWTH AGENDA RUNS THROUGH AFRICA’S CONFLICT ZONES</a> <font color=\"#6f6f6f\">Global Governance Innovation Network</font>",
-      "center_site": "https://stimson.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "لا ازدهار بدون استقرار: أجندة النمو لمجموعة العشرين تمر عبر مناطق النزاع في أفريقيا - شبكة ابتكار الحوكمة العالمية"
     }
   ]
 }
