@@ -23,21 +23,20 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; AfricanSecurityObserver/1.0)"
 MAX_ITEMS_PER_REGION = 22
 
 EXPECTED = [
-    "المقدمة", "تونس وشمال إفريقيا", "بقية إفريقيا",
+    "المقدمة", "شمال إفريقيا", "بقية دول إفريقيا",
     "أوروبا والفضاء الأطلسي", "الشرق الأوسط",
-    "الولايات المتحدة والقوى الدولية الأخرى",
-    "بقية دول العالم",
-    "الاتجاهات الاستراتيجية العابرة للأقاليم",
-    "الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس",
+    "الولايات المتحدة", "بقية دول العالم",
+    "الاتجاهات الاستراتيجية والسيناريوهات الممكنة",
+    "حوصلة استراتيجية وربط بتونس",
 ]
 MONTHS = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو",
           "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]
 REGIONS = [
-    ("تونس وشمال إفريقيا", '"Tunisia" OR "Libya" OR "Algeria" OR "Morocco" OR "Egypt" OR "North Africa"'),
-    ("بقية إفريقيا", 'Africa OR Sahel OR Sudan OR Somalia OR Ethiopia OR Congo OR Nigeria OR "West Africa"'),
+    ("شمال إفريقيا", '"Tunisia" OR "Libya" OR "Algeria" OR "Morocco" OR "Egypt" OR "North Africa"'),
+    ("بقية دول إفريقيا", 'Africa OR Sahel OR Sudan OR Somalia OR Ethiopia OR Congo OR Nigeria OR "West Africa"'),
     ("أوروبا والفضاء الأطلسي", 'Europe OR NATO OR Ukraine OR Russia OR France OR Germany OR Britain OR "European Union"'),
     ("الشرق الأوسط", '"Middle East" OR Israel OR Iran OR Lebanon OR Syria OR Iraq OR Yemen OR Gulf'),
-    ("الولايات المتحدة والقوى الدولية الأخرى", '"United States" OR Pentagon OR "US defense" OR "American foreign policy"'),
+    ("الولايات المتحدة", '"United States" OR Pentagon OR "US defense" OR "American foreign policy"'),
     ("بقية دول العالم", 'Asia OR China OR Taiwan OR Japan OR India OR Pakistan OR "South Korea" OR "North Korea" OR Australia OR Indonesia OR Philippines OR Vietnam OR "South China Sea" OR Brazil OR Argentina OR Chile OR Colombia OR "South America" OR "Latin America"'),
     ("الأمن والتحالفات الدولية", 'NATO OR "United Nations" OR "African Union" OR "arms control" OR "defense industry" OR "military technology"'),
 ]
@@ -198,7 +197,7 @@ def add_to_index(card):
 
 
 def build_prompt(first, last, news):
-    news_block = "\n".join(
+    news_block = "\\n".join(
         f"- [{item.get('published')}] [{item.get('region')}] {item.get('title')} — "
         f"{item.get('summary', '')[:650]} (المصدر: {item.get('source')}; الرابط: {item.get('url')})"
         for item in news
@@ -207,35 +206,31 @@ def build_prompt(first, last, news):
 أنت رئيس تحرير قسم التقديرات الاستراتيجية في «المرصد الإفريقي للأمن والدفاع».
 أنجز تقديراً استراتيجياً شهرياً شاملاً باللغة العربية للفترة {first.isoformat()} إلى {last.isoformat()}.
 
-قاعدة إلزامية: يجب إعداد التقرير وإكمال أقسامه التسعة حتى إذا كانت المواد الإخبارية المتاحة محدودة. لا تعتبر محدودية الأخبار سبباً للإلغاء أو التأجيل. استند مباشرة إلى الأخبار الإقليمية والدولية المرفقة، واستكمل الفجوات بالبحث الإخباري المتاح لا بالاختلاق. إذا لم تتوفر معطيات كافية في محور أو فترة، اذكر حدود المعلومات بوضوح وقدّم تحليلاً متحفظاً بدلاً من اختراع وقائع. لا تدّعِ أن التغطية كاملة إذا لم تكن كذلك.
+أعد تركيب أحداث الشهر واستخرج الاتجاهات والتحولات وروابطها الاستراتيجية. ميّز بين الوقائع الموثقة والاستنتاجات والسيناريوهات. لا تختلق أرقاماً أو صفقات أو نوايا أو أحداثاً، ولا تعتبر عنوان الخبر وحده دليلاً على تفاصيل غير واردة. إذا كانت المعلومات محدودة، صرّح بذلك وقدّم تقديراً متحفظاً.
 
-هذا ليس تجميعاً زمنياً لعناوين الأخبار. أعد تركيب الأحداث عبر الشهر، واستخرج الاتجاهات والتحولات وروابطها الاستراتيجية. ميّز بين الوقائع الواردة في المواد والاستنتاجات التحليلية والسيناريوهات الاحتمالية. لا تكرر الأحداث، ولا تضف أرقاماً أو صفقات أو نوايا غير مسندة إلى المواد. لا تعامل عنوان الخبر وحده كدليل على كل تفاصيله.
-
-يجب أن يتضمن التقدير تسعة أقسام بالضبط وبالترتيب والعناوين الحرفية التالية:
+اكتب تسعة أقسام بالضبط وبالعناوين الحرفية التالية:
 1. المقدمة
-2. تونس وشمال إفريقيا
-3. بقية إفريقيا
+2. شمال إفريقيا
+3. بقية دول إفريقيا
 4. أوروبا والفضاء الأطلسي
 5. الشرق الأوسط
-6. الولايات المتحدة والقوى الدولية الأخرى
+6. الولايات المتحدة
 7. بقية دول العالم
-8. الاتجاهات الاستراتيجية العابرة للأقاليم
-9. الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس
+8. الاتجاهات الاستراتيجية والسيناريوهات الممكنة
+9. حوصلة استراتيجية وربط بتونس
 
-توجيهات الأقسام:
-- المقدمة: صورة تركيبية للمشهد الاستراتيجي خلال الشهر.
-- تونس وشمال إفريقيا: تونس وليبيا والجزائر والمغرب والساحل والمتوسط والحدود والتعاون الدفاعي والهجرة والأمن البحري.
-- بقية إفريقيا: النزاعات والتحولات السياسية والأمنية والتنافس الدولي.
-- أوروبا والفضاء الأطلسي: الدفاع الأوروبي والناتو وأوكرانيا وروسيا والعلاقات عبر الأطلسي.
-- الشرق الأوسط: توازنات القوى والنزاعات والممرات البحرية والطاقة.
-- الولايات المتحدة والقوى الدولية الأخرى: خيارات الولايات المتحدة وسياساتها الدفاعية والخارجية وأثرها على النظام الدولي.
-- بقية دول العالم: آسيا وأستراليا وأمريكا الجنوبية، مع التركيز على الصين واليابان والهند والكوريتين وباكستان وجنوب شرق آسيا وأستراليا والبرازيل والأرجنتين وتشيلي وكولومبيا؛ تحليل التوازنات العسكرية والتحالفات والتسلح والنزاعات والتنافس على النفوذ والموارد والممرات البحرية، وعدم إعادة تناول الولايات المتحدة إلا عند الضرورة التفسيرية.
-- الاتجاهات العابرة للأقاليم: التحالفات والتسلح والتنافس على النفوذ وأمن الطاقة والملاحة.
-- الخلاصة: النتائج الأساسية، وثلاثة سيناريوهات على الأقل للمرحلة التالية مع شروط تحققها ومؤشرات الإنذار المبكر ونتائجها المحتملة، وانعكاساتها العملية على الأمن القومي التونسي.
+القسم الأول: المقدمة نص استرسالي متصل في حقل text، بلا مطات. عرّف بالشهر والسنة والفترة الزمنية والغاية من البطاقة ومنهجها ونطاقها. اختم حرفياً: «وفي ما يلي أهم ما تم تسجيله».
 
-شرط بنيوي إلزامي: يجب أن يحتوي كل قسم من الأقسام التسعة على خمسة عناصر نقطية بالضبط. كل عنصر نقطة مستقلة تبدأ بفكرة تحليلية واضحة، ثم تقدم الوقائع أو المؤشرات الداعمة، ثم تشرح الدلالة الاستراتيجية والنتيجة أو الأثر. اجعل كل نقطة مفصلة بنحو 45-75 كلمة عربية، ولا تكتف بجملة واحدة أو إعادة صياغة عنوان خبر. تجنب التكرار، واذكر أسماء الدول والفاعلين والأطر الزمنية والقدرات والآليات متى كانت موثقة. افصل بين الوقائع المؤكدة والتقدير والاستنتاج والسيناريو، وصرّح بنقص المعلومات بدلاً من اختراعها. الملخص التنفيذي 120-160 كلمة ويلخص الاستنتاجات الأهم. يجب أن يتضمن القسم التاسع ثلاثة سيناريوهات على الأقل، ولكل سيناريو شروط التحقق ومؤشرات الإنذار المبكر والنتائج المحتملة وما ينبغي أن تراقبه تونس أو تفعله. لا تضع خمسة عناوين قصيرة؛ اكتب خمس نقاط تحليلية مكتملة داخل كل قسم.
+الأقسام 2 إلى 8: خمسة bullets بالضبط في كل قسم، مرتبة على التوالي: (1) المستجدات الأمنية والعسكرية والعمليات والقدرات والتسلح؛ (2) الشأن السياسي والتحالفات والعلاقات والتفاهمات والتنافس على النفوذ؛ (3) أنشطة الجماعات المسلحة والإرهابية وشبكات الجريمة والتهديدات غير النظامية حيث تتوفر معطيات؛ (4) الأوضاع الاجتماعية والإنسانية والصحية والاقتصادية ذات الأثر الأمني؛ (5) مطة ختامية تلخص الدلالات الاستراتيجية للقسم في 3 إلى 4 أسطر.
 
-أعد JSON فقط بالحقول title وsubject وsummary وsections وcoverage_note. يجب أن تحتوي sections على تسعة عناصر بالضبط، وكل عنصر heading وbullets. يجب أن تكون bullets مصفوفة من خمسة نصوص بالضبط لكل قسم، ولا تستخدم text بديلاً عنها. اجعل coverage_note تشرح عدد المواد الإخبارية المتاحة وتوزيعها الجغرافي وحدود التغطية الفعلية.
+كل مطة شمولية تحليلية، لا تختزل في دولة واحدة، ويمكن ذكر دول وأطراف وأرقام وتواريخ كأمثلة موثقة. اجمع الوقائع والمؤشرات ذات الصلة واشرح أثرها ودلالتها، ولا تكتف بعناوين أخبار. اجعل كل نقطة مفصلة (نحو 45-75 كلمة) وتجنب التكرار.
+
+نطاق الأقسام: شمال إفريقيا يشمل تونس وليبيا والجزائر والمغرب ومصر والفضاء المغاربي والساحلي والمتوسطي والحدود والهجرة والأمن البحري. بقية إفريقيا تشمل الساحل والقرن الإفريقي والوسط والغرب والجنوب. أوروبا تشمل الدفاع الأوروبي والناتو وأوكرانيا وروسيا والعلاقات عبر الأطلسي. الشرق الأوسط يشمل توازنات القوى والنزاعات والممرات البحرية والطاقة. الولايات المتحدة تغطي سياستها الخارجية والدفاعية والتحولات المؤسسية والعسكرية وأثرها العالمي. بقية دول العالم تشمل آسيا وأستراليا وأمريكا الجنوبية، مع الصين واليابان والهند والكوريتين وباكستان وجنوب شرق آسيا وأستراليا والبرازيل والأرجنتين وتشيلي وكولومبيا، ولا تكرر الولايات المتحدة إلا للضرورة. القسم الثامن يستخرج الاتجاهات العابرة للأقاليم، مثل التحالفات والتسلح والتكنولوجيا العسكرية والطاقة والغذاء والملاحة والتنافس على الموارد، ويعرض سيناريوهات وشروط تحققها ومؤشرات الإنذار المبكر.
+
+القسم التاسع: حقل text فقط، فقرتان لا غير يفصل بينهما سطر فارغ. الفقرة الأولى حوصلة عامة للتحولات والاتجاهات وموازين القوى والتهديدات والفرص، في أربعة أسطر تقريباً. الفقرة الثانية تربط النتائج كلها بتونس، بما يشمل الأمن القومي والحدود وليبيا والجزائر والمتوسط والهجرة والطاقة والاقتصاد والشراكات والجاهزية، مع أولويات عملية للمراقبة والاستجابة، في أربعة أسطر تقريباً. اربط تونس أيضاً بالتطورات العالمية ذات الأثر الفعلي عليها.
+
+اكتب summary من 120 إلى 160 كلمة عربية، يعرض أهم الاستنتاجات ولا يكرر المقدمة.
+أعد JSON فقط بالحقول title وsubject وsummary وsections وcoverage_note. sections تسعة عناصر. القسم الأول والتاسع يحتويان heading وtext فقط. الأقسام 2 إلى 8 تحتوي heading وbullets (خمسة نصوص بالضبط). coverage_note تشرح عدد المواد وتوزيعها الجغرافي وحدود التغطية الفعلية.
 
 الأخبار المجمعة للفترة ({len(news)} مادة):
 {news_block}
@@ -252,8 +247,13 @@ def main():
         existing_sections = existing.get("sections", []) if isinstance(existing, dict) else []
         already_detailed = (
             len(existing_sections) == 9
-            and all(isinstance(section, dict) and isinstance(section.get("bullets"), list)
-                    and len(section["bullets"]) == 5 for section in existing_sections)
+            and isinstance(existing_sections[0].get("text"), str)
+            and existing_sections[0].get("text", "").rstrip().endswith("وفي ما يلي أهم ما تم تسجيله")
+            and all(isinstance(existing_sections[i], dict)
+                    and isinstance(existing_sections[i].get("bullets"), list)
+                    and len(existing_sections[i]["bullets"]) == 5 for i in range(1, 8))
+            and isinstance(existing_sections[8].get("text"), str)
+            and len([p for p in existing_sections[8].get("text", "").split("\n\n") if p.strip()]) == 2
         )
         if already_detailed:
             print(f"Monthly assessment already has nine sections and five bullets per section for {first:%Y-%m}; skipping duplicate run.")
@@ -274,9 +274,10 @@ def main():
             "sections": {"type": "array", "items": {"type": "object",
                 "properties": {
                     "heading": {"type": "string"},
+                    "text": {"type": "string"},
                     "bullets": {"type": "array", "items": {"type": "string"}, "minItems": 5, "maxItems": 5}
                 },
-                "required": ["heading", "bullets"]}}
+                "required": ["heading"]}}
         },
         "required": ["title", "subject", "summary", "coverage_note", "sections"]
     }
@@ -319,19 +320,36 @@ def main():
     )
     if not headings_valid:
         raise RuntimeError("Monthly assessment failed the nine-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
-    for section in sections:
+    intro = sections[0].get("text", "") if isinstance(sections[0], dict) else ""
+    if not isinstance(intro, str) or not intro.strip().endswith("وفي ما يلي أهم ما تم تسجيله"):
+        raise RuntimeError("The introduction must be continuous prose and end with the exact required phrase.")
+    if sections[0].get("bullets") is not None:
+        raise RuntimeError("The introduction must not contain bullet points.")
+    for section in sections[1:8]:
         bullets = section.get("bullets") if isinstance(section, dict) else None
         if not isinstance(bullets, list) or len(bullets) != 5:
-            raise RuntimeError("Each monthly section must contain exactly five bullet points: " + clean(section.get("heading") if isinstance(section, dict) else ""))
+            raise RuntimeError("Sections 2-8 must each contain exactly five bullet points: " + clean(section.get("heading") if isinstance(section, dict) else ""))
         lengths = [len(clean(point).split()) for point in bullets]
         if any(length < 25 for length in lengths):
             raise RuntimeError("Monthly bullet point is too short; expected at least 25 words: " + json.dumps({"heading": section.get("heading"), "lengths": lengths}, ensure_ascii=False))
+        if section.get("text") is not None:
+            raise RuntimeError("Sections 2-8 must use bullets, not text.")
+    conclusion = sections[8].get("text", "") if isinstance(sections[8], dict) else ""
+    paragraphs = [part.strip() for part in conclusion.split("\n\n") if part.strip()]
+    if not isinstance(conclusion, str) or len(paragraphs) != 2:
+        raise RuntimeError("The final section must contain exactly two prose paragraphs.")
+    if sections[8].get("bullets") is not None:
+        raise RuntimeError("The final section must use two prose paragraphs, not bullets.")
+    for paragraph in paragraphs:
+        sentence_count = len([x for x in re.split(r"(?<=[.!؟])\s+", paragraph) if x.strip()])
+        if sentence_count < 3:
+            raise RuntimeError("Each final paragraph must contain a developed analytical conclusion.")
     summary = clean(output.get("summary"))
     if len(summary.split()) < 120:
         # Recover a short model summary from the validated analytical bullets instead
         # of aborting an otherwise complete nine-section assessment.
         sentence_groups = []
-        for section in sections:
+        for section in sections[1:8]:
             bullet_text = clean(section["bullets"][0])
             sentences = [s.strip() for s in re.split(r"(?<=[.!؟])\s+|؛\s+", bullet_text) if s.strip()]
             sentence_groups.append(sentences or [bullet_text])
