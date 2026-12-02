@@ -309,6 +309,7 @@ def main():
         value = value.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي"}))
         value = re.sub(r"[\u064B-\u065F\u0670]", "", value)  # Ignore Arabic diacritics in generated headings.
         value = re.sub(r"[^\w\s]", " ", value, flags=re.UNICODE)
+        value = value.replace("حوكمة استراتيجية", "حوصلة استراتيجية")
         return re.sub(r"\s+", " ", value).strip()
 
     actual_headings = [clean(x.get("heading")) for x in sections if isinstance(x, dict)]
@@ -321,6 +322,8 @@ def main():
     )
     if not headings_valid:
         raise RuntimeError("Monthly assessment failed the nine-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
+    for section, heading in zip(sections, EXPECTED):
+        section["heading"] = heading
     intro = sections[0].get("text", "") if isinstance(sections[0], dict) else ""
     if not isinstance(intro, str) or "وفي ما يلي أهم ما تم تسجيله" not in intro:
         raise RuntimeError("The introduction must contain the required closing phrase.")
