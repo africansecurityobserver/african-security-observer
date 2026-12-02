@@ -285,8 +285,24 @@ def main():
         raise RuntimeError(f"Monthly report generation failed after 3 attempts: {last_error}")
 
     sections = output.get("sections", [])
-    if len(sections) != 8 or [clean(x.get("heading")) for x in sections] != EXPECTED:
-        raise RuntimeError("Monthly assessment failed the exact eight-section structure check.")
+
+    def normalize_heading(value):
+        value = clean(value)
+        value = re.sub(r"^\\s*[0-9٠-٩۰-۹]+\\s*[.\\-):：]*\\s*", "", value)
+        value = value.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي"}))
+        value = re.sub(r"[^\\w\\s]", " ", value, flags=re.UNICODE)
+        return re.sub(r"\\s+", " ", value).strip()
+
+    actual_headings = [clean(x.get("heading")) for x in sections if isinstance(x, dict)]
+    print("Monthly generated section headings:", json.dumps(actual_headings, ensure_ascii=False))
+    normalized_expected = [normalize_heading(x) for x in EXPECTED]
+    normalized_actual = [normalize_heading(x) for x in actual_headings]
+    headings_valid = (
+        len(normalized_actual) == 8
+        and all(actual.startswith(expected) for actual, expected in zip(normalized_actual, normalized_expected))
+    )
+    if not headings_valid:
+        raise RuntimeError("Monthly assessment failed the eight-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
     if any(len(clean(x.get("text")).split()) < 35 for x in sections):
         raise RuntimeError("Monthly section validation failed: one or more sections are empty or too short.")
     summary = clean(output.get("summary"))
