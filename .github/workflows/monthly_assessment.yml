@@ -1,4 +1,5 @@
 name: Generate Monthly Strategic Assessment
+# Retry after heading-normalization fix; generator still targets November 2026.
 
 on:
   # Recovery trigger: run the overdue previous-month assessment now.
