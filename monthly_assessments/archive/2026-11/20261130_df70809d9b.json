@@ -3,51 +3,109 @@
   "kind": "monthly_assessment",
   "kind_label": "التقديرات الشهرية الشاملة",
   "title": "التقدير الاستراتيجي الشهري - نوفمبر 2026",
-  "subject": "المشهد الأمني والعسكري في إفريقيا والعالم خلال شهر نوفمبر 2026 وتداعياته الإقليمية والدولية",
+  "subject": "الرصد الشامل للتحولات الأمنية والسياسية الإقليمية والدولية وتداعياتها على الأمن القومي التونسي",
   "date": "2026-11-30",
   "period_start": "2026-11-01",
   "period_end": "2026-11-30",
   "region": "تقدير استراتيجي شامل — تونس وشمال إفريقيا وإفريقيا والعالم",
-  "summary": "يقدم هذا التقرير الاستراتيجي قراءة شاملة لأحداث شهر نوفمبر 2026، مستنداً إلى البيانات الإخبارية المتاحة إقليمياً ودولياً. يتناول التقرير التحولات السياسية والأمنية في شمال إفريقيا والساحل، وتطورات النزاعات في القارة الإفريقية ومنطقة الشرق الأوسط، إضافة إلى ديناميكيات الفضاء الأطلسي والحرب في أوكرانيا، وسياسات القوى الكبرى كاليونايتد ستيتس والصين. كما يحلل التقرير التداعيات المحتملة لهذه الملفات على الأمن القومي التونسي، مع تقديم سيناريوهات مستقبلية مؤطرة بحدود المعلومات المتاحة.",
-  "coverage_note": "استند هذا التقرير إلى قاعدة بيانات مجمعة تضم نحو 180 مادة إخبارية تغطي الفترة من 1 إلى 30 نوفمبر 2026. توزعت التغطية بين الشؤون الإفريقية، وشمال إفريقيا، والشرق الأوسط، وأوروبا، والأطلسي، والقوى الدولية. تعاني بعض المحاور من محدودية المعطيات التفصيلية، مما استدعى اعتماد تحليل متحفظ وحدود واضحة للمعلومات دون اختلاق وقائع غير مسندة.",
+  "summary": "تمثل هذه المقدمة صورة تركيبية شاملة للمشهد الاستراتيجي العالمي والإقليمي خلال شهر نوفمبر 2026، حيث تتداخل الأزمات التقليدية والحروب الهجينة لتعيد رسم ملامح النظام الدولي وسط تصاعد التنافس بين القوى الكبرى وصعود النزعة القومية والأمنية في السياسات الخارجية. شهدت الساحة التونسية خلال شهر نوفمبر 2026 نقاشات وتفاعلات حادة حول بعض التحركات الدبلوماسية الأجنبية غير الرسمية، مثل زيارة شخصيات دينية مثيرة للجدل، مما أثار تنديداً واسعاً وأعاد تسليط الضوء على ضرورة حماية السيادة الوطنية ومراقبة الوافدين بدقة. تفاقمت الأزمات الصحية والإنسانية في إفريقيا جنوب الصحراء بشكل ملحوظ خلال نوفمبر 2026، حيث تجاوزت وفيات مرض إيبولا في جمهورية الكونغو الديمقراطية عتبة 6000 حالة وسط بدء اختبار مراحل جديدة من اللقاحات وتصاعد الهجمات على الفرق الطبية. شهدت الجبهة الأوكرانية تصعيداً مكثفاً خلال نوفمبر 2026 تمثل في استهداف روسيا لمواقع الطاقة الأوكرانية في ست مقاطعات، بالتزامن مع زيارة رفيعة المستوى لمسؤولي الاتحاد الأوروبي وحلف الناتو إلى كييف لمناقشة آفاق تسوية النزاع وتوفير ضمانات أمنية موثوقة. شهد الملف الفلسطيني وغزة خلال نوفمبر 2026 تحركات دبلوماسية",
+  "coverage_note": "استند هذا التقدير الاستراتيجي إلى تحليل 180 مادة إخبارية ورصدية موثقة تم جمعها خلال الفترة الممتدة من 1 إلى 30 نوفمبر 2026. غطت المواد مختلف الأقاليم الجيوسياسية بنسب متفاوتة تركزت بشكل مكثف على أوروبا الشرقية، الشرق الأوسط، وشمال إفريقيا، مع وجود تغطية محدودة ولكن كافية لبعض مناطق إفريقيا جنوب الصحراء وبقية دول العالم. جرى التعامل مع حدود المعلومات بالاعتماد على التحليل المتحفظ وتجنب أي اختلاق للوقائع غير المسندة.",
   "sections": [
     {
       "heading": "1. المقدمة",
-      "text": "يشهد المشهد الاستراتيجي الدولي والإقليمي خلال شهر نوفمبر 2026 حالة من السيولة الأمنية والتشابك بين الأزمات التقليدية والحديثة. تتداخل ساحات الصراع في الشرق الأوسط وإفريقيا وأوروبا الشرقية في شبكة واحدة من التأثيرات المتبادلة، حيث تتقاطع خطوط الطاقة والملاحة الدولية والتنافس بين القوى الكبرى. في إفريقيا، تبرز تحديات الإرهاب والهجرة والنزاعات البينية، بينما تواجه منطقة شمال إفريقيا ضغوطاً جيوستراتيجية متزايدة تتعلق بالسيادة والأمن البحري. وفي ظل هذه المعطيات، تسعى الدول الإقليمية، ومنها تونس، إلى إعادة ترتيب أولوياتها لمواجهة المخاطر العابرة للحدود، وسط حالة من الحذر الاستراتيجي المستند إلى قراءة دقيقة للمؤشرات المتاحة دون مبالغة أو افتراضات غير موثقة."
+      "bullets": [
+        "تمثل هذه المقدمة صورة تركيبية شاملة للمشهد الاستراتيجي العالمي والإقليمي خلال شهر نوفمبر 2026، حيث تتداخل الأزمات التقليدية والحروب الهجينة لتعيد رسم ملامح النظام الدولي وسط تصاعد التنافس بين القوى الكبرى وصعود النزعة القومية والأمنية في السياسات الخارجية.",
+        "استند هذا التقييم إلى معطيات ومؤشرات موثقة من 180 مادة إخبارية رصدت التحولات العسكرية والدبلوماسية خلال الشهر المذكور، مما يتيح فهماً دقيقاً للروابط الاستراتيجية بين الأزمات المشتعلة في أوروبا الشرقية والشرق الأوسط والفضاء الإفريقي.",
+        "تُظهر الدلالات الاستراتيجية لهذا الشهر تحولاً نوعياً نحو عسكرة الحدود والبنى التحتية الحيوية، مثل إغلاق بعض دول الأعضاء في حلت الناتو لحدودها مع روسيا وتكثيف الهجمات السيبرانية والبحريّة، مما ينذر بمرحلة جديدة من المواجهة المباشرة وغير المباشرة.",
+        "النتيجة الأساسية المستخلصة من رصد الأحداث هي هشاشة التهدئة في عدة بؤر توتر إقليمية، لا سيما في ليبيا ومنطقة الساحل الإفريقي وغزة، حيث تعجز آليات التسوية التقليدية عن منع الانفجارات المتكررة وتفاقم الأزمات الإنسانية والاقتصادية.",
+        "تنعكس هذه التحولات الكبرى بشكل مباشر على الاستقرار الإقليمي والأمن القومي التونسي، مما يحتم تبني استراتيجيات دفاعية واستباقية قوية للتعامل مع أي تداعيات محتملة لعدم الاستقرار المحيط بالحدود الإقليمية والمتوسطية."
+      ]
     },
     {
       "heading": "2. تونس وشمال إفريقيا",
-      "text": "شهدت منطقة شمال إفريقيا توترات ومحطات دبلوماسية وأمنية بارزة خلال نوفمبر 2026. في ليبيا، استمرت التجاذبات السياسية والانقسامات الأمنية، لا سيما في الزاوية، مع تفاعلات إقليمية ودولية حول الاتفاقات التركية وملفات حماية الموانئ والمياه الإقليمية، وتقارير عن حوادث بحرية وتنامي نفوذ الميليشيات. أما في الجزائر، فبرزت مؤشرات الحراك الدبلوماسي عبر احتضان فعاليات إفريقية وتوطيد الشراكات الثنائية مثل العلاقات مع بنين، وسط تأكيدات على دورها المحوري في مكافحة الإرهاب. وعلى الصعيد المغربي، برزت نقاشات الأمن الغذائي والعسكري، بما في ذلك مراجعة خطط التعاون الدفاعي. وفي تونس، أثارت بعض الزيارات والتحركات الداخلية تساؤلات ونقاشات عامة حول السيادة والأمن القومي، مما يعكس حساسية الوضع الإقليمي وتأثيراته المباشرة على الاستقرار الداخلي وحدود السيطرة على الحدود والمتوسط."
+      "bullets": [
+        "شهدت الساحة التونسية خلال شهر نوفمبر 2026 نقاشات وتفاعلات حادة حول بعض التحركات الدبلوماسية الأجنبية غير الرسمية، مثل زيارة شخصيات دينية مثيرة للجدل، مما أثار تنديداً واسعاً وأعاد تسليط الضوء على ضرورة حماية السيادة الوطنية ومراقبة الوافدين بدقة.",
+        "على الصعيد الليبي، تصاعدت التوترات الأمنية في مدينة الزاوية وسائر مناطق غرب وجنوب البلاد نتيجة اشتباكات الميليشيات وفوضى التسلح وتجنيد القاصرين، بينما عززت قوات شرق ليبيا من قدراتها البحرية بتكليف سفن دورية من نوع OPV 76 في بنغازي وسط مساعٍ دولية لتنظيم الملاحة وحماية الموانئ.",
+        "في الجزائر، احتضنت العاصمة أشغال الدورة السابعة للجنة المشتركة الجزائرية-البنينية في 30 نوفمبر 2026 وتوقيع تسع اتفاقيات لتعزيز التعاون، بالتزامن مع التحضير لاستضافة الطبعة الـ13 لمسار وهران حول السلم والأمن في إفريقيا مطلع ديسمبر لتعزيز الدبلوماسية الإفريقية.",
+        "على الجانب المغربي، كشف وزير الفلاحة والصيد البحري عن خطط لبناء مخزون استراتيجي غذائي يكفي لثلاثة أشهر، بالتزامن مع مراجعة خطة العمل العسكرية المشتركة لعام 2027 مع إسرائيل في إطار الاتفاقيات الإبراهيمية، فضلاً عن طرح احتمال مشاركة قوات مغربية في جهود الاستقرار بغزة.",
+        "تمثل الدلالة الاستراتيجية لهذه التطورات المغاربية تصاعد الاستقطاب العسكري والأمني على الحدود التونسية، مما يفرض على المؤسسة الأمنية والعسكرية التونسية أقصى درجات اليقظة لحماية الأمن القومي ومواجهة شبكات الهجرة غير النظامية والجريمة المنظمة العابرة للحدود."
+      ]
     },
     {
       "heading": "3. بقية إفريقيا",
-      "text": "سجلت بقية القارة الإفريقية توترات أمنية وإنسانية حادة خلال الشهر. ففي الصومال، مدّد مجلس الأمن الدولي نظام العقوبات والحظر البحري والقيود على حركة الشباب، بينما تواصل المحاكم العسكرية إصدار أحكام بحق عناصر إرهابية. وفي جمهورية الكونغو الديمقراطية، تصاعدت حدة القتال بسيطرة المتمردين على بلدات رئيسية في الشرق، بالتزامن مع تجاوز وفيات مرض الإيبولا حاجز الستة آلاف حالة وسط جهود لاختبار اللقاحات. وفي منطقة الساحل ونيجيريا، استمرت العمليات العسكرية وجهود مكافحة الإرهاب لمواجهة التصاعد المسلح واستخدام الطائرات المسيّرة، واقترنت ببرامج جديدة لمواجهة الأيديولوجيات المتطرفة وتأمين الحدود المشتركة، مع استمرار التحديات الاقتصادية والاجتماعية في السودان ومناطق أخرى."
+      "bullets": [
+        "تفاقمت الأزمات الصحية والإنسانية في إفريقيا جنوب الصحراء بشكل ملحوظ خلال نوفمبر 2026، حيث تجاوزت وفيات مرض إيبولا في جمهورية الكونغو الديمقراطية عتبة 6000 حالة وسط بدء اختبار مراحل جديدة من اللقاحات وتصاعد الهجمات على الفرق الطبية.",
+        "على الصعيد الأمني، واجهت نيجيريا تصاعداً هائلاً في العمليات الإرهابية عبر أربع مناطق شمالية، واستخدمت جماعات مسلحة طائرات بدون طيار محلية الصنع لشن هجمات على الجيش، مما دفع أبوجا لإطلاق برنامج جديد لمكافحة الإرهاب يهدف لتجفيف منابع التمويل وتفكيك الأيديولوجيات المتطرفة.",
+        "شهد شرق الكونغو الديمقراطية تقدماً ميدانياً للمتمردين وسيطرتهم على بلدة رئيسية في هجوم متجدد ضد الجيش النظامي، مما أثار موجات نزوح واسعة وسط تحذيرات برنامج الأغذية العالمي ومنظمة الفاو من تفاقم بؤر الجوع المدفوعة بتغير المناخ وظاهرة إل نينيو والنزاعات المستمرة.",
+        "في السودان، واصلت قوات الأمن تفريق احتجاجات شعبية غاضبة في بورتسودان تطالب بتحسين الظروف المعيشية ووضع حد لأزمة الوقود الخانقة، بالتزامن مع تقارير أممية وإعلامية عن أزمة صامتة تتعلق بالصدمات النفسية ومعدلات الانتحار في مناطق الحرب.",
+        "الدلالة الاستراتيجية لهذه التطورات تؤكد أن إفريقيا جنوب الصحراء تظل ساحة رخوة أمنياً وعرضة للتدخلات الخارجية وشبكات الجريمة المنظمة، مما يضع أعباء إضافية على الاستقرار القاري العام ويؤثر سلباً على أمن الطاقة وحركة الملاحة وسلاسل الإمداد الإقليمية."
+      ]
     },
     {
       "heading": "4. أوروبا والفضاء الأطلسي",
-      "text": "تركزت الاهتمامات في أوروبا والفضاء الأطلسي خلال نوفمبر 2026 حول تداعيات الحرب في أوكرانيا وملفات الضمانات الأمنية. شهدت كييف زيارات رفيعة المستوى لممثلي الاتحاد الأوروبي وحلف شمال الأطلسي (الناتو) لمناقشة آفاق إنهاء الصراع وتوفير ضمانات أمنية موثوقة لأوكرانيا. وفي ذات السياق، صعدت أوكرانيا من هجماتها الصاروخية ضد منصات الإطلاق الروسية، بالتوازي مع تحذيرات أوروبية وأطلسية من الهجمات الهجينة والتوترات على الحدود الشرقية والبلطيق. كما استمرت النقاشات داخل المؤسسات الأوروبية بشأن تعزيز القدرات الدفاعية والتعاون الصناعي والعسكري، وسط تباين في مواقف الدول الأعضاء حيال الانخراط المباشر وتداعيات التصعيد العسكري المستمر على أمن القارة."
+      "bullets": [
+        "شهدت الجبهة الأوكرانية تصعيداً مكثفاً خلال نوفمبر 2026 تمثل في استهداف روسيا لمواقع الطاقة الأوكرانية في ست مقاطعات، بالتزامن مع زيارة رفيعة المستوى لمسؤولي الاتحاد الأوروبي وحلف الناتو إلى كييف لمناقشة آفاق تسوية النزاع وتوفير ضمانات أمنية موثوقة.",
+        "لجأت بعض دول الجوار الأوروبي وحلف الناتو، مثل إستونيا، إلى إغلاق حدودها بالكامل مع روسيا تحسباً لمخططات تخريبية وهجمات هجينة، وسط تحذيرات رسمية من أن دولاً أوروبية أخرى قد تحذو حذوها قريباً في ظل تصاعد مخاطر التجسس والأمن الرقمي.",
+        "برزت انقسامات وتوجيهات تحذيرية من قادة أوروبيين مثل المستشار الألماني فريدريش ميرتس وإيطاليا لأوكرانيا بعدم توسيع نطاق الحرب نحو أهداف بعيدة، وذلك إثر تقارير عن هجمات استهدفت أصولاً روسية في مناطق بحرية ودولية حساسة.",
+        "على صعيد الدفاع المشترك، استضافت هيئة الأركان العسكرية للاتحاد الأوروبي نظيرتها في حلف الناتو خلال المؤتمر العام الـ26 لمديري الأركان لتعزيز التكامل العسكري والصناعي، بما في ذلك إطلاق دعوات لتوسيع تحالف الطائرات بدون طيار بين الاتحاد وأوكرانيا.",
+        "تكمن الدلالة الاستراتيجية في تحول أوروبا نحو عسكرة شاملة واقتصاد حرب دفاعي، مما يرفع من مخاطر الاحتكاك المباشر مع روسيا ويؤثر بشكل غير مباشر على أسواق الطاقة والتجارة العالمية، وهما قطاعان تتابعهما تونس بحذر شديد لتأثيرهما على أمنها الاقتصادي."
+      ]
     },
     {
       "heading": "5. الشرق الأوسط",
-      "text": "شهد الشرق الأوسط تصعيداً مستمراً على عدة جبهات، أبرزها قطاع لبنان وغزة واليمن. في لبنان، تواصلت الغارات الإسرائيلية والتحركات الدبلوماسية المرتبطة بمستقبل قوات الأمم المتحدة المؤقتة في لبنان (اليونيفيل) وترتيبات الأمن الحدودي لعام 2027. وفي غزة، استمرت الخلافات حول تنفيذ اتفاق وقف إطلاق النار وترتيبات نشر قوة الاستقرار الدولية وسط أزمات إنسانية متفاقمة. أما في اليمن، فاستمرت العمليات العسكرية المتبادلة بين القوات الحكومية وجماعة الحوثي، مع غارات جوية للتحالف واستهدافات بحرية وبطولات ميدانية. وعلى صعيد الإقليم، استمرت التوترات المرتبطة بالملف الإيراني والتحذيرات الأمريكية والإسرائيلية المتبادلة بشأن التطورات السياسية والعسكرية والقدرات الإقليمية."
+      "bullets": [
+        "شهد الملف الفلسطيني وغزة خلال نوفمبر 2026 تحركات دبلوماسية مكثفة بإشراف ممثل مجلس السلام نيكولاي ملادينوف، الذي أعلن جهوزية خطة تعافي القطاع بتكلفة 2.45 مليار دولار، بالتزامن مع تقارير عن قرب نشر قوات أمن داخلي من دول إفريقية تشمل أوغندا والمغرب.",
+        "في لبنان، تواصلت الغارات الإسرائيلية والاشتباكات الميدانية في الجنوب مع تزايد النقاشات حول ترتيبات مرحلة ما بعد انتهاء ولاية قوات اليونيفيل، حيث تبحث فرنسا طرح مشروع قرار في مجلس الأمن لضمان انتقال تدريجي وترتيبات أمنية بديلة حتى منتصف عام 2027.",
+        "على مسار التوتر الإيراني، تصاعدت المخاوف من ضربات استباقية إسرائيلية، ونقلت تقارير صحفية تحذيرات أمريكية من أن أي هجوم إيراني أو إسرائيلي أحادي الجانب قد ينسف التفاهمات السياسية الإقليمية، وسط تقارير عن استخدام تكنولوجيا ستارلينك في هجمات ضد المصالح الغربية.",
+        "في الشأن العراقي، دخل الرئيس الفرنسي إيمانويل ماكرون على خط الوساطة لاحتواء الأزمة المتصاعدة بين بغداد وأقليم كردستان بشأن عوائد النفط والمنافذ الحدودية، متلقياً تطمينات باستبعاد الخيار العسكري واستمرار الحوار الدستوري.",
+        "تشير الدلالات الاستراتيجية في الشرق الأوسط إلى حالة من الاستقطاب العنيف الممزوج بترتيبات قسرية لإعادة هندسة الأمن الإقليمي، وهو ما ينعكس بشكل مباشر على استقرار حوض المتوسط وأمن الملاحة الدولية وسوق الطاقة العالمي."
+      ]
     },
     {
       "heading": "6. الولايات المتحدة والقوى الدولية الأخرى",
-      "text": "واصلت الولايات المتحدة وقوى دولية أخرى إعادة صياغة استراتيجياتها الاقتصادية والعسكرية. أصدرت الإدارة الأمريكية تحذيرات للشركات الأمريكية بشأن المخاطر المتزايدة للاستثمار والعمل في الصين، في إطار التنافس التقني والاقتصادي المستمر. وعلى الصعيد الآسيوي، سعت الصين وروسيا لتعزيز تعاونهما وتوسيع تكتلات مثل مجموعة البريكس لمواجهة العقوبات الغربية. كما شهدت الهند تحولات داخلية ومساعي لتعزيز قدراتها الصناعية والعسكرية بالشراكة مع قوى إقليمية ودولية، بينما واصلت كوريا الشمالية مساعيها لتطوير منظومتها العسكرية والتعليمية، مما يعكس حالة الاستقطاب المستمر وتأثيرها على هيكل النظام الدولي."
+      "bullets": [
+        "شهدت السياسة الدفاعية الأمريكية خلال نوفمبر 2026 توترات مؤسسية متصاعدة بين الكونغرس والبنتاغون حول آليات الرقابة على الإنفاق المالي، حيث كشفت تقارير رقابية عن ضعف صلاحيات مراقب البنتاغون في فرض سياسات منع الاحتيال داخل الميزانية العسكرية الضخمة.",
+        "واصلت الإدارة الأمريكية ضبط إقاع تدخلاتها الخارجية عبر المزج بين الضغوط الدبلوماسية والردع العسكري، لا سيما في الشرق الأوسط وأوروبا، حيث ركزت واشنطن على دفع الحلفاء الإقليميين لتحمل أعباء الاستقرار الأمني كما ظهر في ترتيبات غزة وقوة الاستقرار.",
+        "على صعيد التنافس التكنولوجي والعسكري، واجهت الولايات المتحدة تحديات هيكلية في تأمين سلاسل الإمداد للتقنيات المتقدمة، لا سيما مع فرض الصين قيود تصدير جديدة على أجهزة وهاردوير الروبوتات والذكاء الاصطناعي المؤثرة على الصناعات العسكرية المتقدمة.",
+        "تؤكد الوقائع أن صانع القرار الأمريكي بات يتبنى عقيدة “تقاسم الأعباء” مع الحلفاء التقليديين في الناتو والشرق الأوسط، لتجنب التورط في مستنقعات عسكرية طويلة الأمد شبيهة بما حدث تاريخياً في العراق وأفغانستان.",
+        "تتمثل الدلالة الاستراتيجية في تراجع التدخل المباشر لواشنطن لصالح دعم وكلاء وحلفاء إقليميين بالوكالة، وهو تحول استراتيجي يفرض على الدول الصغرى والمتوسطة مثل تونس بناء شبكات تحالفات مرنة وتوسيع تنويع الشركاء الدوليين."
+      ]
     },
     {
-      "heading": "7. الاتجاهات الاستراتيجية العابرة للأقاليم",
-      "text": "برزت خلال نوفمبر 2026 اتجاهات عابرة للأقاليم ترتبط بسباق التسلح، وتطورات تكنولوجيا الطائرات بدون طيار، وتأمين الممرات البحرية وسلاسل الإمداد. استخدمت الجماعات المسلحة والجيوش تقنيات متطورة وطائرات مسيّرة رخيصة الصنع في مناطق النزاع بإفريقيا والشرق الأوسط، مما غيّر قواعد الاشتباك العسكري وأفرز تحديات أمنية جديدة أمام الدول. كما تصدرت قضايا الأمن السيبراني وتقنيات الذكاء الاصطناعي واجهة الاهتمامات الاستراتيجية وسط مخاوف من اختراقات رقمية واستخدامات مزدوجة للتكنولوجيا. تأثرت أمن الطاقة والملاحة البحرية أيضاً بالتهديدات في البحر الأحمر والمتوسط، مما دفع الدول الكبرى والإقليمية للبحث عن تدابير وقائية وتحالفات أمنية جديدة."
+      "heading": "7. بقية دول العالم",
+      "bullets": [
+        "فرضت الصين خلال نوفمبر 2026 قواعد تصدير جديدة ومشددة على تكنولوجيا أجهزة الروبوتات والعتاد المتقدم، بهدف تقييد وصول الولايات المتحدة والغرب إلى المكونات الحساسة وتعزيز تفوقها التكنولوجي والعسكري العالمي.",
+        "في آسيا، واصلت كوريا الجنوبية والشمالية التصعيد التنافسي، حيث دعا الزعيم الكوري الشمالي كيم جونغ أون إلى إصلاح منظومة التعليم العسكري وتوسيع تدريب خبراء الصواريخ والأنظمة المتقدمة لمواكبة التطور التكنولوجي العسكري السريع.",
+        "عقدت دول مجموعة بريكس اجتماعات مكثفة لتعزيز آليات التمرد المالي ضد العقوبات الغربية، مستهدفة إنشاء نظام تجاري ومالي موازٍ يقلص الهيمنة الدولارية ويحمي اقتصادات الدول النامية والناشئة في آسيا وأمريكا اللاتينية.",
+        "شهدت أمريكا اللاتينية تحركات دبلوماسية مكثفة في أروقة الأمم المتحدة، حيث تصاعدت الدعوات لترشيح قيادات نسائية من أمريكا اللاتينية لتولي أمانة الأمم المتحدة، بالتزامن مع أزمات هجرة قسري ونقل مهاجرين غير نظاميين إلى إفريقيا الوسطى.",
+        "تكمن الدلالة الاستراتيجية لهذه التطورات في تسارع الانتقال نحو نظام عالمي متعدد القطبية، تسعى فيه القوى الصاعدة في آسيا وإفريقيا وأمريكا الجنوبية لكسر الاحتكار الغربي للمؤسسات الاقتصادية والعسكرية والتقنية."
+      ]
     },
     {
-      "heading": "8. الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس",
-      "text": "تخلص الحوصلة الاستراتيجية لشهر نوفمبر 2026 إلى أن البيئة الإقليمية والدولية تتسم بارتفاع منسوب المخاطر وعدم اليقين. بناءً على المعطيات المتاحة، تبرز سيناريوهات عدة للمرحلة المقبلة؛ الأول: استمرار حالة التهدئة الهشة والنزاعات المجمدة في جوار تونس الإقليمي مع بقاء التوترات الأمنية محدودة النطاق، ومؤشر تحققه هو استمرار آليات ضبط الحدود الحالية. الثاني: تصعيد مفاجئ في بؤر التوتر المجاورة، لا سيما في ليبيا، ومؤشر تحققه انهيار التفاهمات المحلية وتصاعد التدخلات العسكرية الأجنبية. أما الانعكاسات على الأمن القومي التونسي فتتمثل في ضرورة الحفاظ على أعلى درجات الجاهزية الدفاعية والأمنية على الحدود، وتشديد الرقابة على شبكات الهجرة غير النظامية والجريمة العابرة للحدود، مع إتباع دبلوماسية متحفظة تنأى بالبلاد عن سياسة المحاور وتدير التحديات بمرونة ودقة استراتيجية."
+      "heading": "8. الاتجاهات الاستراتيجية العابرة للأقاليم",
+      "bullets": [
+        "برز اتجاه عالمي نحو عسكرة سلاسل الإمداد وتأمين الممرات البحرية الحيوية، مثل حظر مجلس الأمن الدولي للأنشطة غير المشروعة وتعزيز العقوبات البحرية في القرن الإفريقي، مقابل تنامي الهجمات بالزوارق والمسيرات في البحر الأحمر والمتوسط.",
+        "انتشار واسع لتكنولوجيا الطائرات بدون طيار الرخيصة والحلول العسكرية غير التقليدية بين الجيوش النظامية والجماعات المسلحة على حد سواء، كما حدث في نزاعات الساحل الإفريقي وأوكرانيا، مما غيّر قواعد الاشتباك وأجبر الجيوش على تطوير منظومات دفاع جوي قصيرة المدى.",
+        "تصاعد صراعات أمن الطاقة والتنافس على الموارد الغذائية الاستراتيجية، حيث تسعى دول إقليمية مثل المغرب ومصر ونيجيريا لتأمين مخزونات استراتيجية طويلة الأمد لمواجهة صدمات التغير المناخي والتوترات الجيوسياسية.",
+        "تعمق التحالفات العابرة للقارات، مثل التعاون العسكري التقني بين مصر والهند، وتطوير الطائرات المسيرة المشتركة بين تركيا وكندا لأسواق الناتو، مما يعكس مرونة عالية في تشكيل محاور تسليح جديدة خارج المنظومات التقليدية.",
+        "تتلخص الدلالة الاستراتيجية في أن العالم يعيش مرحلة \"سيولة أمنية\" تتسم بتآكل القواعد التقليدية للردع، وارتفاع كلفة الأمن البحري والطاقي، مما يحتّم على الدول النامية تبني سياسات أمن قومي تكاملية ومتعددة الأبعاد."
+      ]
+    },
+    {
+      "heading": "9. الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس",
+      "bullets": [
+        "السيناريو الأول (المرجح - استمرار التوترات الهجينة والجمود الإقليمي): يتمثل في استمرار حالة الحرب المستنزفة في أوكرانيا، وبقاء الانقسام في ليبيا مع تهدئة هشّة، واستمرار أزمة غزة ضمن ترتيبات أمنية دولية مقيدة؛ شروط التحقق تشمل عجز الأطراف عن التوصل لتسويات شاملة؛ مؤشرات الإنذار المبكر هي استمرار حشد القوات وتحركات الميليشيات؛ النتائج هي استنزاف اقتصادي عالمي وضغوط هجرة متصاعدة؛ وما ينبغي على تونس فعله هو تعزيز الرقابة الحدودية القصوى وتفعيل الدبلوماسية الاستباقية لتجنب ارتدادات عدم الاستقرار.",
+        "السيناريو الثاني (البديل - تصعيد إقليمي واسع ونزاع عابر للحدود): يشمل انفجار مواجهة عسكرية كبرى في الشرق الأوسط إثر ضربة إيرانية أو إسرائيلية واسعة، وانزلاق النزاع الأوروبي الروسي نحو احتكاك مباشر مع الناتو؛ شروط التحقق هي فشل الوساطات الدولية وانهيار خطوط الردع؛ مؤشرات الإنذار المبكر تشمل قطع الاتصالات الدبلوماسية الكبرى وإغلاق المجال الجوي في مناطق الصراع؛ النتائج هي انهيار أسواق الطاقة العالمية وموجات لجوء غير مسبوقة؛ وما ينبغي على تونس مراقبته هو ضمان مخزونات استراتيجية طاقية وغذائية كافية ورفع جاهزية القوات المسلحة.",
+        "السيناريو الثالث (الاستباقي - انفراجة دبلوماسية وتسويات إقليمية كبرى): يفترض نجاح الضغط الدولي في فرض تسويات سياسية في ليبيا والسودان ووقف إطلاق النار في غزة وأوكرانيا؛ شروط التحقق تشمل توقيع اتفاقيات سلام شاملة والتزام الأطراف بإعادة الإعمار؛ مؤشرات الإنذار المبكر هي تراجع حدة الخطاب العدائي وعودة البعثات الدبلوماسية الكبرى؛ النتائج هي انتعاش حركة التجارة الدولية وانخفاض أسعار الطاقة؛ وما ينبغي على تونس فعله هو الاستعداد للمشاركة في مسار إعادة الإعمار الإقليمي وجذب الاستثمارات الأجنبية المباشرة مستفيدة من موقعها الاستراتيجي.",
+        "تؤكد الخلاصة الاستراتيجية أن الأمن القومي التونسي يواجه بيئة إقليمية ودولية بالغة الاضطراب، تتطلب الانتقال من رد الفعل إلى التخطيط الاستباقي وتطوير القدرات العسكرية والاستخباراتية والاقتصادية للتعامل مع مختلف السيناريوهات المحتملة خلال المرحلة المقبلة.",
+        "يوصي التقرير القيادة السياسية والعسكرية في تونس بضرورة تعزيز الشراكات الإستراتيجية المتوازنة، وتأمين الحدود البرية والبحرية بأحدث التقنيات التكنولوجية، وبناء احتياطات وطنية صلبة في مجالات الطاقة والغذاء والدواء لمواجهة أي صدمات خارجية مفاجئة."
+      ]
     }
   ],
   "sources": [
     {
-      "title": "Trump administration warns US companies that China has gotten riskier - Politico",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR2t5ZlFLc2dacGFzZHBkM0VlVG9fOEhUcmp4TmdYTGx1b2lDNlZGamN5bWQ5V09PTDljZnFFMUFhaE9UczJsZmZjVEFWNGVNdWJHWmdlaGJRc2xZd25nLU1uNkFEcDl3WklseFVMZ2V0aUcwQmJTbXNJdUZBR3RhX2lsT3NnRjcxcHlveA?oc=5"
+      "title": "Vaccines to fight Ebola are now being tested in the Democratic Republic of Congo - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVFlydVc2WnVNVUxUM09YcUdZNlhJR044V3U4dm5xLW8yR1lFTkZTa3hHZVpyQ0R1U0phbU9uZ1phNlM1eVlVd0dVWTN0dW1GMHN2Q0Q2Tkk4VjBIQVNZLTNLeV9vT0J0aFY0eW1aZmp4eE1DUlNKZ0w5ck8tZkZFNC1Xa0ZDbEt3bkZ0N1hGYktSeXMyWWptejFRb29BM2ctc3QwR2d0YmItYjNnSWtRNlQwbFlXMXE3TmdTcVo2b1Q5VjA?oc=5"
     },
     {
       "title": "زيلينسكي: هناك خيارات محددة للضمانات الأمنية التي يجب أن تكون جزءاً من إنهاء الحرب",
@@ -58,12 +116,20 @@
       "url": "https://www.ftlsomalia.com/security-council-extends-maritime-interdiction-arms-restrictions-and-panel-of-experts-on-al-shabaab"
     },
     {
+      "title": "Today's top news: Middle East, Burkina Faso and Mali, Central Africa, Cyprus, Tajikistan, WPS - DPPA",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcTlCY240THNQbUZnbEgxZU42eGZKcFNfR3J1MDJISUF5S3NLUmtIcmlYdUd5OFR5ZmpxOVhjdDJZaEhWQ0RaYzBZMDRpRGRtdzN1MGhLaUo2UHlWdGVWUldURFczVE9RX2tJeG9DQjczQW9sTmxUWGpCZWdOSE5sVTBQaXNvY0MwNVZMbFp5QzE0Z2ZCVTl3Y2NUUjBJUVZ3N3ZIOWdrc0g1OEdQd3NnYm5wNnQ?oc=5"
+    },
+    {
       "title": "زيلينسكي يناقش الضمانات الأمنية مع قائد الناتو وممثلي الاتحاد الأوروبي - TRT World",
       "url": "https://www.trtworld.com/article/30f658c9781e"
     },
     {
       "title": "الجزائر: انقلاب أبيض يصطدم بمصالح المؤسسة العسكرية لقائد الجيش - مخابرات الساحل",
       "url": "https://sahel-intelligence.com/45700-algerie-un-coup-detat-blanc-se-heurte-aux-interets-de-linstitution-militaire-du-chef-des-armees.html"
+    },
+    {
+      "title": "Russia proposes local ceasefire to repair Zaporizhzhia nuclear plant power line - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNG1JcDVjb3laTnBMMy0xc2pWbllkejNoUTRHTWNPQVNZUWRtVi12VXIydGpBRnB1aUgycEZ2WDRObFdkcUpBeWlRRXg2bE1VRnIzaWczQ3VmNVhwd0FtdVRmUUhudUlnaHRmWHo0Sm9NeHQ2ZXpSZFdVRlpSbmlSalFqUU1LS090UkpiTHhwODFMV2Jhb3M0VktwbU9OUW1jOGtzempwZTNmYTRCamNIVklXeXhFOHctdlNPOVQ3YTlvb09IZWttOQ?oc=5"
     },
     {
       "title": "الأسبوع: جهود عسكرية لمواجهة التصاعد الإرهابي في أربع مناطق شمالية - Truth Nigeria",
@@ -110,12 +176,20 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1uWU1UeVQ5UENKYng0Zlo2UjBRSUdqdFpwbF9UMW9pcWtWRThxLW9zSnI2VGx1WG5ETm92cmNrM29mQ2lPUUdCWVNZUE1wd3VPLVVkdzNOVWZJN1B2M2VKRjJndWhFdERwa28wOG5CNzhBS014V2tGMQ?oc=5"
     },
     {
+      "title": "China’s new export rules may block US access to robotics hardware - Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2ZuWS1pWFpySHZuWDZhR1JPdG1pdEhuODF4V2hfSTBJNXMwSEtBRFBLcThjSkVaa19jQTUzQVJXLTFiZkF1ODRZTEdTR0REX2hEV2pqMlFNR2UyeGliNDk4dXB6dXgzbGZVQjhnUko5andYM1hlNlZEZXZxUjFlMUk2TGRsTEhIYll1bU5GZDVVTm5GYUo1M2wwZXRDei1ub3p6cy1KMjY?oc=5"
+    },
+    {
       "title": "Man charged in Lebanon road rage crash allegedly had human skeletal remains in his car - New Hampshire Public Radio",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdFJZcFhLMW5ReFNkdUstQTFmTUtZYXo3VFBOWDlHQVNXaC1qdGJiN0hocDJ4dTF3dHF2bFg1U09vVnFjT0xNbDFPT3NtaFdRQ1NGdEdsV0p3ZW9yNWtETy1VVndtOFlYaGl3ME5MVTcwMW1NVGZTR0g1Uk1PSU5aTEJCeFdMbTlPYzdCNkppZ0pEaEpHdzRwb0piYlpPcXB2R2hvOUhyeEVVSHRJdGlGVw?oc=5"
     },
     {
       "title": "مصادر تكشف لـ”الحرة” تفاصيل وساطة ماكرون بين بغداد وأربيل تحرك فرنسي لاحتواء التصعيد على خلفية قرارات الحكومة العراقية بشأن النفط والمنافذ الحدودية، وسط رسائل تطمين لقيادة إقليم كردستان باستبعاد الخيار العسكري.",
       "url": "https://alikhbariya.net/stories/df3b5850-3435-45b9-884b-2e11ac020aa1/%D9%85%D8%B5%D8%A7%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D9%84-%D8%A7%D9%84%D8%AD%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%A8%D9%8A%D9%86-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF-%D9%88%D8%A3%D8%B1%D8%A8%D9%8A%D9%84-%D8%AA%D8%AD%D8%B1%D9%83-%D9%81%D8%B1%D9%86%D8%B3%D9%8A-%D9%84%D8%A7%D8%AD%D8%AA%D9%88%D8%A7%D8%A1"
+    },
+    {
+      "title": "‘Congress and the Pentagon must rebuild trust. Our common defense depends on it.’ - Military Times",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdXR5Y19NbzFvb2pDaWNRQmhCVVFzamdFMFRnWWl0WFNSV1gzd2ppWW52Y1dhZDNONHRYZXcyeFZnd1N3eDdMYVp5VkoydnNJc2lPbVpsWHM2RTFlbkRmcmVuTTlQd2xBcnRwQjVGelE1MWN2TE5lTFRRX3VnWlloVjg4LVJodURkYVFrbjNZS09YU3lId1UzeklseUJOU2o5dHk4X0pud1drOHNUQV9fWUxoR2RnaU4wbjlaZWI3NktLMEwzcUE?oc=5"
     },
     {
       "title": "A Journalist Fights for Free Speech in Egypt, and to Stay Out of Jail - The New York Times",
@@ -130,12 +204,20 @@
       "url": "https://www.facebook.com/MFAAlgeria/videos/%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%88%D8%A8%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B9-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A-african-union-%D9%8A%D9%88%D9%85%D9%8A-01-%D9%8802-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-202/2345852726199883"
     },
     {
+      "title": "NATO ally shuts border with Russia, warns other European nations could soon follow suit - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONlRzeFNaTlpLUTRSa2M0QVpZSXN0U2FzakpDSTlmbFZraEhxQllTZjZNZHZyU2tnWlF3Z2hIRWpSUUc3RFFfV1RSSWJFdFBBc2pDbW1NeVhzeTlVOW54aTBCaktIWmtTSzYzaEdVbkwxVGZMd1puS3dtbkROdUtmWFJuTWl1aGM0aVFGOVV1cndZTWR1QlZXZGVR0gGfAUFVX3lxTE1MVUlkblN0U2ZPcDkyNGZmbldPdVZiTko2TEx3SnFkWFRtTENET0xmZU1rWkNQSGtjOUQ1ZDhrTURRS0NnalNwUWJLcGxoWWx4LXRrZmpJVmcyelNZVDdfRmJncDBWdVpvcWpKbmoyZkVIekhBTDBsZEJ1bXVROW1rYjZjYzFsVFhSeExXV183b0FLWGhwYjNLVVFYRUNxUQ?oc=5"
+    },
+    {
       "title": "حليف الناتو يغلق الحدود مع روسيا ويحذر من أن الدول الأوروبية الأخرى قد تحذو حذوها قريبًا – فوكس نيوز",
       "url": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit"
     },
     {
       "title": "Oil-rich Libya hits back at US, Israeli and European warnings over Turkey deal as Ankara puts a $2.1 billion project for 3 million homes at risk - Business Insider Africa",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMHVsNC1jMVhrdkwxaW10QWItSzNCQTlGbnIwR0NfY19Yd3RNZ01uMFhESTJWR214WEdRaWVPOENjZExrN2hOd2NCZHh6SUJ5WmNad1hURlhmWFVrTFNkbFl2YkZWalJ4aVZFaE10bnVlVHkwZGxremMxUHBFb2ZjY0tqWWJRRmQyeGlpZkloLUcxOUFQbEJyS2h6dll5X0lONm51Q1h2WG5IQUtIYVk5aUMzOGgweU1OQXlMY0Y3ejgxdzdHNWN0ZkxTSm9JaFR0QjUwbm5n?oc=5"
+    },
+    {
+      "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia - France 24",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb2c5V2k4RDdsRWVaREt6dEp1Z2NJQ0R6eFRSVnRlV0VhSHFQcnlYX2dha2dXYXBxXzJnb2NRVDdxOXdJaHlUN3UzREVVVzVIZ0tzc1hUSUVBd2ttQmk2aWczWTlpaXlnYWhuUHhQM3p1Ml9odVZ2WHU0UUR4ZGg4cDhsYnFuOTFtVjVBalN6Vl9Id2JZdDItZi1RQUVOb3pFR0FjZDY0WTFtWkQ3WHh6OTM4dE5DYW5jdkE?oc=5"
     },
     {
       "title": "ترجيحات بغرق سفينة روسية قبالة سواحل مصر.. وحديث عن \"هجوم\"",
@@ -146,10 +228,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42QW94S3dLRG5odDNyaHBtTWxla1Q3dE1yUUxjel9kVzdKMl9XNEwwVVY0R1JTSFlwRjRDaEtpTDZQQ0hGOEstR2JFNkJ4VWpUTkRXMGhiV05kZENkSmNaLTJxaDVQQQ?oc=5"
     },
     {
-      "title": "China’s AI entrepreneurs are trying to leave the country - The Economist",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNHBta0ZXaFpMdW85NUUxLURCRVlxVlh5OE5QMUlLYmtGU2ZYb1BEQU5kNk5JZ1RadUNJVHM0dzNjSmtRd1B2cUhhdTQyeThxS3lVN2FsRU5lYXU1cUpyQjlSSlhWaWxsUHp5N0laZmN3R3J2bEtVdlpaZGtBQUh2dklwRW51S1FjNk41QkdiREdRMW80X3ZCVXM3OExxS0U?oc=5"
-    },
-    {
       "title": "المتمردون يستولون على بلدة رئيسية في شرق الكونغو في هجوم متجدد ضد الجيش - مجلة سايت",
       "url": "https://sightmagazine.com.au/news/rebels-take-key-town-in-eastern-congo-in-renewed-push-against-army"
     },
@@ -158,12 +236,24 @@
       "url": "https://slguardian.org/omagh-the-bombing-that-security-forces-may-have-let-happen"
     },
     {
+      "title": "Inside Ukraine’s Underground War - Foreign Policy",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbmtpUWRZYVY0Sl9fNk9HaUV2eGVZb1FqLXFDTm5PcGZCNF95cS1Fbjl0eTFNNU9NSjNXbHR0d1hIUGwxcU5pOUhRN2syZlRDR3Rqd3ZobF9DdzRjSlNuTkJXUkEwbl9icUdubUdTWURmX0t6dlZhdmdsekhGNjA4b09KazlkVm5QRzRjemJVU016cGI3ZTJUSVVHNA?oc=5"
+    },
+    {
       "title": "قوات من أوغندا والمغرب يمكن أن تكون جزءا من جهود تحقيق الاستقرار في غزة وأخبار أخرى في الشرق الأوسط",
       "url": "https://www.wenatcheeworld.com/news/world/troops-from-uganda-morocco-could-be-part-of-stabilization-effort-in-gaza-other-mideast-news/article_678905ad-aa27-4170-9f7e-5ee40367d44d.html"
     },
     {
       "title": "4 روبوتات دردشة تعمل بالذكاء الاصطناعي قدمت للمحققين الأمريكيين خططًا لهجوم إرهابي في غضون 12 ساعة رغم الضمانات - The Cool Down",
       "url": "https://www.thecooldown.com/green-tech/four-ai-chatbots-terrorist-attack-plans"
+    },
+    {
+      "title": "Ebola deaths in DR Congo top 6,000 - Eye on Africa - France 24",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3M2c5SUZNbWwyQU92dnZzdlNjTnVtVndXeDdaUk16UTZfa2t4SjhFSWNPYmQ5ODZobHdyYnhrRjFtcGM2d0w4ZkJYem43aHpXOFBwNU5iMWpwUGFRUmhiQ3dQOEpyTjBqNTZHUUtsNA?oc=5"
+    },
+    {
+      "title": "Estonia shuts border with Russia over alleged Russian sabotage plot - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT2tPSEExY1o2Q25QMEs4Q25xT0J1OGNUYlpRLWRidmk5S1A1UHczUnpaaENuZGpiVkNjN3NKRjVYTDJ1MDZTVklBUkpzdTNzTnhZSDFTOWRtZkpIazItTDFjczFZOHhwMUlWaVVBU1REZ0pPSVBkc3QzQXBPZm1XMktUQW9rRE9VTmhwel9pcXh6OWtCdk5wTk1sRklBTzFOT2fSAaIBQVVfeXFMT21qbEQtSVh5VGNNREhKeUVJZUljdWF1ZDRENXlwZ185QVBNS2V6VGFSS2Ziby0wRkE2SHNMTE1WTGlFdWRMT1dwRUtBSE9IUUt1U0dsbGxqYUQySmxUMlpIUkRTamplU1V3NzRNY2E3X3NMT0VlYzNKVXFqdWZRcmtmdm1tTE8xekpmQTVIeGhHU3NxQkxXazJja2YtZUVVQUxB?oc=5"
     },
     {
       "title": "حدود القوة العسكرية الأمريكية في منطقة الشرق الأوسط وشمال أفريقيا",
@@ -176,6 +266,10 @@
     {
       "title": "هل تعود المملكة المتحدة إلى الاتحاد الأوروبي؟",
       "url": "https://alikhbariya.net/stories/e1bd9612-1da2-4f10-8cfb-b1cfac6b0cc0/%D9%87%D9%84-%D8%AA%D8%B9%D9%88%D8%AF-%D8%A7%D9%84%D9%85%D9%85%D9%84%D9%83%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A"
+    },
+    {
+      "title": "World News in Brief: Türk condemns Myanmar airstrikes, Ebola deaths top 6,000 in DR Congo, deadly school blast in Afghanistan - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TMlRZcnZrSzFtUFNXZnpkRG5sQ1JnYTFIQ2dmWWZ3QTBlN1lpdldDLThQd0Q2cWRxbWtGY3IzV2E1bDd4M0d2d0hrOGFVS0ZQbV85TzNXbw?oc=5"
     },
     {
       "title": "أخبار العالم باختصار: تورك يدين الغارات الجوية في ميانمار، ووفيات الإيبولا تتجاوز 6000 شخص في جمهورية الكونغو الديمقراطية، وانفجار مدرسة مميت في أفغانستان - أخبار الأمم المتحدة",
@@ -202,8 +296,20 @@
       "url": "https://www.libyaakhbar.com/libya-news/2929984.html"
     },
     {
+      "title": "Opinion: Like a phoenix from the ashes, West Africa rebounds - Offshore Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY2FiVWxlaUVHRlYxQ25JUE5zb0pjSEE3b2E4aVp4ZEJJRGgtbzVOQXZ2LTRzUzBtMk1Ebk1XZEpvdlp2T09MTElUTGRnSWx0UjJZd1RRQ1I5LURORjIwYTNpUUVWS2xvSnJBNlFoUnRkVHpVa0k4UGpjT1hMZEk3OElzclktd1g5X3ZFMDM2MXhIc1dXdXI0UnRwZjFWMzZHX3R0M0Y5QXNTd0xPV1BCY3o4NmlUaldwRmJERW5vZk5MYWpuZWJEUGhKeWFWUUEwWjZPYnZ1YVg?oc=5"
+    },
+    {
       "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon - NPR",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZjlUZHROZjhOSXo4RFRScjFZR2c1V1RCOV9DbkxpeUZlXy1xWVdaRXEwSnpkZ1pVRFUxX1pIeEZ6UHYtT2Qxczc4RkxtNHFPWGprSkItUTFTMzF6cm5GVDlPQlVaVGJiWWZ3Zm1WeExIaEUyWFpXd3oxcHIwYmxVYWR0dE9oUDU2cjJJNA?oc=5"
+    },
+    {
+      "title": "The Israeli Technology Behind Ukraine's Turnaround Against Russia - Haaretz",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQV2RET0FVdk9wNlJ1UzBncDNzcUF1c29qeEJ4UW1zSzMxZktxZkFDbThmWHl0ZDB1N3lTSno1SXNFZndQQTYzbVhPNnRRNl9pZU5UN2dOOVhIU3FZcjJNdGFsVTlfRVVTenI3clpPSkVib2lNR2lDLVAxcGFGbTliUDNaMkhRd0I3Qk9kYk1iMjFjV3J4TWdsTlhRZThKcy0xRkdTdWZOZC1mNWJMeHFUT2FLSzVla0NFYnVLenJHenBHaHE0VGxYVkxYX1V0YmtwRFZCdFRQLS1aZVB4ZDNiSVIzdi02blpDYUtZczBzQThibk5Rc0kweldUd1pHazJxaktNX0FLSmwzclV5emFTNUphRGU?oc=5"
+    },
+    {
+      "title": "Another Step Toward a Changed Europe? - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02XzdMNk1SblVOUmJMemVwX29GVEVSbzZsR1Rza0hfRWVwSHc0VUUwM092ZmtTd3gwUW5RQ2s3SnVjWGpyTE95aS1sOW9YVUxQd19YOElQV09xejViazUxZi1YUDk5Y1gxNVNjeEUxZGRra1JHRHBadFhFNVlzUQ?oc=5"
     },
     {
       "title": "ستوديو الحدث: لماذا تزود روسيا الجزائر بأحدث المقاتلات؟ - DW.com",
@@ -212,6 +318,10 @@
     {
       "title": "مزاعم اختراق RSA-2048 تضع الأمن الرقمي العالمي تحت المجهر وألمانيا تتحقق من ادعاءات كسر التشفير",
       "url": "https://alikhbariya.net/stories/bea2b332-073c-4c15-95b2-930948d5b02b/%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-rsa-2048-%D8%AA%D8%B6%D8%B9-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%85%D8%AC%D9%87%D8%B1-%D9%88%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86"
+    },
+    {
+      "title": "Rebels advance toward key city in eastern Congo, sending residents fleeing - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVDcwMnRPZUZwakxRMW1NRVdOTF9DTTRXZGRVRG8xYmdCbzF3S3NlSmdKYTRXQlVVZmFKekZPWER2a2JXQWRfWVh6SXhQbkt0Z0tyYVdtajdDaTcyMGF1TXhpbVdMMGJSblZQa0E4TUNUa0hydDloR05TWEp3X0JfTVFHVGhzSERFTlFld3ViYTBUQUJsX1NtcWdQYw?oc=5"
     },
     {
       "title": "منسق الأمم المتحدة للإغاثة يحث مجلس الأمن على اتخاذ إجراء لمنع المزيد من المعاناة في الأرض الفلسطينية المحتلة - مكتب تنسيق الشؤون الإنسانية",
@@ -226,12 +336,16 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWllwMHV2WEJGYTdlNnN4NFNiV3VLNEJEVE5QREpPX0JnU0MwMGxTMHVJUEh5Y1RzeW1wOXJoYmZFSjlhcmdNeHVCdHNRQjRodEpuSWJYYmpFLXh3c3VqaXBnMFpDWkVZeTV1cnhOSURNVF96V0d6SF9EZ2I4d3p6R2t0cHNuUWpJYmdfUEZHMmpzRUk?oc=5"
     },
     {
+      "title": "Pentagon comptroller lacks authority to enforce fraud-prevention policies, watchdog finds - Military Times",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOaXl6Wmg5WkxjOGtzY24xWDVRcVBjMzF4QlBNNldGcDl5NlRvSzZyaXVQckdpNjgtV1VPWENjV0RRWkppdnBZTlRCWUZncVpvaUpBZ1g3MVFTa1JmVThQanNxc0hlMFk4RXBYMVZVbFlnTmQxeFZ1QjM2VlJ4LTlnSE1yZm9sTU8td214VnE1ZXI5eG1XUUE4WE5telhDUWRlSTNKY3lfLUQ0X05HR01Sd3d2d1BMeG9kTGtzcGtXSXQ0TDIxTlJUUlBqT0o3Q0JDVng4OExaeEFsWTVFQ2RaRkpGTWdkMF9p?oc=5"
+    },
+    {
       "title": "Assessing Syria’s fragile transition - Brookings",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ETTdvcXZhalJ4NFFGSjItM2NwaVpJb3dHYlhpWmMtdFotR2NBT19EUHUtVlQ3dnRFX3JYNG1qaHJVTkZKVXh3OXItTWJReW5teGwzalNhbWtVaWM2blAxT0JYM2xIWWJpVXNwMmRSQWZqNVNTbHlsR2Y5SQ?oc=5"
     },
     {
-      "title": "US issues advisory saying China is riskier for business - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5"
+      "title": "El Niño Adds New Hunger Hotspots as Conflict Continues to Drive Risk of Famine, Warn FAO and WFP - World Food Program USA",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQTc0NDlGdXpldjdNd3dWejhDNHZZUm1OeFFDVEptdXdvLXVuOGFJMG96enhnc0k2WnJzZUVrWFpFbFhBeEo3QmtLdnBSRHZWMkt3REprbDZxLS0xX3ZyYWg5UFJubEZMbnJoUVpEdjFoWFR1Ti04N1V3Q19yaEhuaU1R?oc=5"
     },
     {
       "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes - Al Jazeera",
@@ -240,6 +354,14 @@
     {
       "title": "Sudan security forces disperse Port Sudan protests over living costs, fuel crisis - Sudan Tribune",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xZ0VVb05rR0xYQmhGTVZwU2N2YTNqRXg5Ukt0eVh6ZXBZemZQZl9lVmI5TWVMdS1DS2h2eFJVdS1HTHhlMm5uNDhsdTdwSWMy?oc=5"
+    },
+    {
+      "title": "'A New Level Of Survival': Crimea Struggles After Road Bridge To Russia Severed - Radio Free Europe/Radio Liberty",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVdhOVBReEY0cUJ3dFdDR0FDZENiU1JHRGpiWlR0NEZ6b1NxOWljZnZUNDA0UzZwd3c1QnlaeUdYc0hvRWVlbjZ3cFhqNkdrR0JrOFctVHViaUlHV09kM1cyNEY2Vm53cEtqNUxFdXE1YW1fNG85TGJoc3h6RkNmNDFwSURuZF85aWNTM1RqcFg0YXlXRnfSAZgBQVVfeXFMUHY3S0ZNRTdIUk9MRk1WaDZyM0JJZWxKa25ZNVRNV001YVUtcUFLRWlFUFh1Tm1SbmFLckJLZzdLcEJJaVdUR2lFbm1pVnd1TUVMWmFvWVM4MU56T0gxeUN2TjhVclBNX25SS3hmd1RNQWhOVEFXOXl1eFpTRktuRUlaVXRueXdtRE03OGg1ZVBQU1dNSW1YY2M?oc=5"
+    },
+    {
+      "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon - The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJmeGJRNlVhem1KanFqdlliYUlJeWpUVFk3NF96WTNGWURtS1FXMTBOREl0VzJBaU1OSnBPTFJoM0g0dXZPcDVWMUd1TDlGWXlMZ241bk5fdXQyYWgxakJkM2R3bEZmSDdsZUYydk9oSmJxU3BZdEFUYnBlTWs3YTE0b2ZLSm8tLURsV3VUbUUwSXVNM3lJNzk4THZyWFV3dnR5NVQ1MlFfcHpWRTlUTElHelE3MUh5?oc=5"
     },
     {
       "title": "هجوم جديد في مجتمع بورنو حيث أفادت التقارير أن مقاتلي بوكو حرام يقتلون جنودًا ومدنيين - مراسلو الصحراء",
@@ -254,6 +376,14 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTEI1dUYxNFA5TXRUZVFMemE3aWRGODVXMUdIUlp4MzZ6NGd3RTdaUjJOamo1QjlsaXB1SlZyc2Z2NUEwM3E2MWF3cXUwVzFNa2doSllLUGVxX2hHT24zWkRZdTFKWmFhcXhpeXJUZmdnclNLOFdJWXprbHdCeGVWRk1GeGZWZHlsTzJkZmg1VnR0UFBuTTFDajZlbDZUN0RramdQStIBqgFBVV95cUxOS3k4OGZKT3lLdE8tcC1yQ2dSVlg1b2xKUllKalpwc2xIREF0OUU4dTZMTHBObnotZHBmYnZDNWMwR1A5UkxMZi1kbDhLVkNneVh2RkdMM2JQM3dtdkYwQzdHWE1CclZTLXRCRWIzWkVaanBaOGE2dU9vTkVITkJPemhQbHFFVVNVRXB5cVF1T3RoYzJOcDkzTThvZVU1WFBRWkxlb0EwS2pwZw?oc=5"
     },
     {
+      "title": "Polish priest known for humanitarian work in Africa and Middle East found dead in Cameroon - EWTN News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1FBQ3A0RVpPdXhMaUFIazdyMS1RLWhSUHhxZFNpdmFGbkhTanh6d3NUbGhjTzVfYkNpMjVLeXB4ak5NdFlIdUh1NUFtVzFGVkZZNEJuM1l4Z3FzaGlNeDZyNUpveHV3ZjFQNnVKWGg5bGJlMFhyTTItbElGamVjd0lHWkwxUHVhMUZlSGF2NW9SN3B5Ui1OanNjUEpHa29Ta1R2NjRjSlJqVUdnTWNoNjhoSHdMLWJuM0s4amtPQW9WRFBFSVBr?oc=5"
+    },
+    {
+      "title": "Germany: Police arrest man as security threat closes Trier's Christmas market and public offices - DW.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNk9aajFOaUxCUlpjSlRtamgzaEFpMWJQM1hocjR3ampQTnBLdTlhM3AwamJDMHozRjJtT2thYnE3YmItakxEOF9yVWJ6d0Q3OWl3UFpNM2gxbXcxekNfWE5UWVljWkZNUG1OcmVaeWYwaGt3TGJZb3NiYWN0eU0zQ1hiOGxLaE4xQUg4VWNERDd3bVNW0gGUAUFVX3lxTFB5TE5TbVRBb212R1pvUnVwQ0FfQzY3dWNjYVdpTC1EWFBHNVA1a0ZaaFVQSUdFT09sYThHZ2hVYnhUczFITjRyeHMzOVgtSW1GTE9tWDVXUUt3SjRscmdTcnZLWHJTNmpPaWttcGI2Y3lQRk52RVp1UTVrT2JreTYzREx1ekR3VkxKTnkybjdFNG9vc2Q?oc=5"
+    },
+    {
       "title": "قوات من أوغندا والمغرب ستكون جزءًا من جهود تحقيق الاستقرار في غزة وأخبار أخرى في الشرق الأوسط - Star Beacon",
       "url": "https://www.starbeacon.com/region/troops-from-uganda-morocco-would-be-part-of-stabilization-effort-in-gaza-and-other-mideast/article_6a8a5ebb-0c7d-5927-9c01-ada33da5e69d.html"
     },
@@ -262,8 +392,8 @@
       "url": "https://www.tribuneledgernews.com/news/nation/troops-from-uganda-morocco-would-be-part-of-stabilization-effort-in-gaza-and-other-mideast/article_791df385-6ffe-5ea4-afa4-f9a201135e6c.html"
     },
     {
-      "title": "ستكون قوات من أوغندا والمغرب جزءًا من جهود تحقيق الاستقرار في غزة وأخبار أخرى في الشرق الأوسط - AP News",
-      "url": "https://apnews.com/article/mideast-israel-gaza-ukraine-libya-israel-houthis-november-30-2026-ab83ba3e35348124047ffadb20188ee3"
+      "title": "Opinion | Putin’s missiles hit Poland. Go shoot them down. - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa3EzMzJVZUR0WTNBaTBvMEpqcktBZmtpTzZRZWlBVDllSmFYR21pTy1yUS1RUzdsOHlUR1JvSDc1ay1iZ0EtU1dYY19QZThrcTVUQk56SXROemV6UmxmZXNjcDlGRkxJWFZWNGhzb0YxRjR6amUyWm1tUF94enZidVVMOVlZVVlzTDZqc2tOaU52VDFQbjBvNEpxV0gtVWMtNFNoTGQteHI0em12bFlFUXVoZw?oc=5"
     },
     {
       "title": "حكم بالإعدام بحق مدوّنة إيرانية بعد اتهامها بمشاركة صورة لمكان سقوط صاروخ",
@@ -294,10 +424,6 @@
       "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5261882-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D9%87%D9%86%D8%AF-%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D8%A3%D8%AD%D8%AF%D8%AB-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A"
     },
     {
-      "title": "What Modi's plan for a bigger Parliament could mean for India - PBS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcnZuTkxOSHpPVHVaSEVkWHFqVmpoaHkxSmt0UmdwSFRMaXJ6UHU4MVRLS3o0T2NORUpETmJOMElid3kxd2cweDNFR1JSdXh0WXBoWVctRkItNHJhQ3FBQmo5NjJtZHFjQW9VOERpcXFxODl1WG81eE9MYXZmTjBnUTlHSzJZcHlkRFJPSGJGRFJGSzN5eHUyUXBwa9IBoAFBVV95cUxPME4wWjBZTHVLeGM5UTY4Q3dreGx1c3Y3Q0oxSUplQnBGRDhfbTlqSjhzZGIxRWJCd0M0aEFIb05mUWtTTXhfVzA1ZENpMU5QVS1vMHpXYzRSVHRhcDVTekNVWm1XU0g3eUgycUxsdjVRS21ERmlZeFRBeHdScUZOVnlDcDVQUm50LVk5ejJfRDdVcU1JZjNlbDFMaWZRUGZK?oc=5"
-    },
-    {
       "title": "EXCLUSIVE: Russian cargo ship possibly sank off Egypt's coast, three sources say - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5"
     },
@@ -318,12 +444,16 @@
       "url": "https://alikhbariya.net/stories/b81cd8a8-60e6-4c3c-a2e2-0bb442a34cfd/%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D8%AE%D8%AA%D8%A7%D9%85%D9%8A-%D9%84%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D9%86%D9%8A"
     },
     {
+      "title": "Ukraine Shows One Of Its Most Prized Weapons For The First Time - TWZ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUtaSWZIQ25NNlNCd3pTQ0U1UjZodDBBVC0xU1U5T3o4Y2MtQm52elNBZUlZZ0lFZEQ5b3Q2UGk2VkdiU2F5UXp1Z1ZDUmZoaVgwOFRDZTJJSjZhVDlCeUZoOWtSRzRMZUstX1NJeEtueFFXeXM0Z1dQYTZXNFk2TmZqOE9tWXFYYVpJSFZXWEk?oc=5"
+    },
+    {
       "title": "قصف إسرائيلي يودي بحياة ثلاثة فلسطينيين بينهم طفلة في غزة",
       "url": "https://alikhbariya.net/stories/cb2ea482-d39f-4831-aa32-d43f20306048/%D9%82%D8%B5%D9%81-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%8A%D9%88%D8%AF%D9%8A-%D8%A8%D8%AD%D9%8A%D8%A7%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D9%8A%D9%86-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B7%D9%81%D9%84%D8%A9-%D9%81%D9%8A-%D8%BA%D8%B2%D8%A9"
     },
     {
-      "title": "China’s GDP Is Expected to Increase 4.5% in 2027 as Export Growth Remains Solid - Goldman Sachs",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdE04NS0yMDFySlNwZDRFLXpBRVJTZlg2d1BzYjhGbFF5ZXJTMzJObzJ5eGdIbUFhNlctQWM2dm9PNE5ROWpEcUI3b2NIeGJIV2VoN1REbXZLTk9BdjJSbXlDSnF3cFBTZ3p3SHcyb1cxbW8zQVM4VW5nR3pvQ29FYjM3VGUtbmRHV3BzUEZvNnc3N1FJTkVva3NqalliMFhka0E?oc=5"
+      "title": "Russia hits Ukrainian energy sites in 6 regions before EU and NATO officials meet in Kyiv - AP News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSE1sTmczM29KOThqVlkteHhLUDc5eDVYLWFfenp1QUg0QXdUVXUzTVVaTHY2RW5zRlpONDBVZzMycWNmZHNMVERUaU1hVzk4Zjc1T21QTVZvTHQxVDd4cDhxbkhnb3ZaOXROT2pPRFBVYmJBMF94U0hDM1JDLW1vR0ZCSzhhM0cyRWxpMUs4aExaanJVaDZydw?oc=5"
     },
     {
       "title": "البحرية التابعة لحفتر تقوم بتكليف سفن دورية من نوع OPV 76 في بنغازي - أفريقيا العسكرية",
@@ -339,11 +469,19 @@
     },
     {
       "title": "Human remains found in car of Lebanon road rage suspect - WCAX",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcy1uXzRUMnd4RVlEY2xGbS1TaVdjTHItb1FDT2EyQ1MwWW8xaGdneEdBeUpTTDJETDBtenVOdzV0MjNMNlFXR3NaNHdySXFTZUVSSUR4Z0JNcHlJNUdxenVhZmJyMEdBVVBUQkh1OEw4SUMyQV91dDVFTUpMQjRoRGlOc1R5VnN5TEZXZTd6OTBaeHQzelE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcy1uXzRUMnd4RVlEY2xGbS1TaVdjTHItb1FDT2EyQ1MwWW8xaGdneEdBeUpTTDJETDBtenVOdzV0MjNMNlFXR3NaNHdySXFTZUVSSUR4Z0JNcHlJNUdxenVhZmJyMEdBVVBUQkh1OEw4SUMyQV91dDVFTUpMQjRoRGlOc1R5VnN5TEZXZTd6OTBaeHQzelHSAaoBQVVfeXFMT2hzMFM5LXZkSXZIUGdsWkJsbUlrMHFxU3R5dmxrR29aOU1STVdpTERESEo5MW85c0pXVzdtbVAxUHBKUkIwSXRReU1NSk41QkczVDc1blhRVTJibi16SVJqN3JBQ2NlcXpWd0o1UUcyR3NNOEJsUzJvTG9GTG9rY0xzSmVaU3pDS1BWd0lDd0x0R1BydjZQTW1oakRPcEZLV3dQdnBTOW9SdHc?oc=5"
+    },
+    {
+      "title": "Oleshky: Russia’s Destructive Occupation Policy in Ukraine - Institute for the Study of War",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUnJYaHZ2ZnZoQllwUWJKTmU1aHBpQ0RpZ3FLNFZ3bER3WUNwbWZBTWE5ZWYzYXdlZkdfY1pLRVdhNEI1ZV9qaE92WldDbzAtTUtzS0V3eFllS2VpWU9iQlV1SmR6UDVvQ3lVODJVYW5LejZDMElFUnNRdFEwSS1QSVUtc1NrRHpBVlQzMmE5djJwRGxUNXRiQ3lmUGZ3bTlWV0E0dW53V2QxM00wUi1N?oc=5"
     },
     {
       "title": "Elon Musk’s SpaceX denied Iran used Starlink to attack the U.S., but Trump won’t rule it out - Fortune",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHU5WjJJMHREd0pxSHN1QmJvUzRET1ZNeHhQZ2pwbFA5N18xZS1xTGgtdEh2aTBBRFotdTcwaElNRC1fdzJhTEU5c2FSMC1XekZUSUFCaldSR3Utb3JMVEwxbnhpOVpaSjBvVUJHWW83SDF3dzVZQ3VZTDJJek5qOWtYdEs4M0YwNkwzRHVPX04?oc=5"
+    },
+    {
+      "title": "Cardinal Ambongo condemns government actions as Congo Church faces crackdown - National Catholic Reporter",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQV9rb0xkZ1RVRWRfZzNYemFoWW8xNG14aDVpOWF3dVpxZk9EMmgtLTFOci1mTmpEamR4SS1JVXA3WlZQWlpCdEo1eHR6MG04MEJYUHJRbDZvd3Zza1laSjYySm1OVXZic0p5THdfanZIdUNqbElDanVNTi0tNXNWdGZmOFljZDFTMUlGcUU2MERsOGM5QjRhOHFwLXZwR3Y1b0RybUNrdw?oc=5"
     },
     {
       "title": "نيجيريا والكاميرون وتشاد والنيجر تتفق على اتفاقية مطاردة عبر الحدود لمسافة 5 كيلومترات - أفريقيا العسكرية",
@@ -354,96 +492,16 @@
       "url": "https://sis.gov.eg/fr/centre-m%C3%A9diatique/actualit%C3%A9s/abdelatty-la-protection-des-droits-hydriques-de-l%C3%A9gypte-constitue-une-priorit%C3%A9-de-sa-s%C3%A9curit%C3%A9-nationale"
     },
     {
+      "title": "Nigeria OPEC quota: Abuja aims to turn its capacity rating into a 2027 increase - Energy News Network",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObTZ3V211WWsxUUhtdVVLeWhWTmpHUnIyczhrLXNTMHFnZkRlXzZrcERMaXlUd25aQ09tVlBlVjdDeHJiMmItQkNKc1I3VG9BeWdjNXlYMEUzS3pja2N1LXBWZUtzQW5MU29MTTVFcHU0OHF5bGRrbjBvUnRMbkJGS3VPTFVvbWpWS0FTd01VUGdGdElKa3J0QXJDdHBlLV9E?oc=5"
+    },
+    {
       "title": "بولندا ستعلن الحرب على روسيا إذا هاجمت دول البلطيق، حسبما يقول مسؤولون - POLITICO.eu",
       "url": "https://www.politico.eu/article/poland-troops-baltic-states-russia-attack-nato-article-5"
     },
     {
       "title": "زيارة حاخام يهودي متهم بدعم الجيش الإسرائيلي تثير تنديدًا واسعًا في تونس",
       "url": "https://alikhbariya.net/stories/3eca46b1-e0d9-4a41-bdc8-bb48e8887de4/%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D8%AD%D8%A7%D8%AE%D8%A7%D9%85-%D9%8A%D9%87%D9%88%D8%AF%D9%8A-%D9%85%D8%AA%D9%87%D9%85-%D8%A8%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%AA%D8%AB%D9%8A%D8%B1-%D8%AA%D9%86%D8%AF%D9%8A%D8%AF%D8%A7-%D9%88%D8%A7%D8%B3%D8%B9%D8%A7-%D9%81%D9%8A-%D8%AA%D9%88%D9%86%D8%B3"
-    },
-    {
-      "title": "توترات أمنية في الزاوية الليبية بعد مقتل 4 أشخاص - الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5295160-%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%85%D9%82%D8%AA%D9%84-4-%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5"
-    },
-    {
-      "title": "«تهدئة هشة» في الزاوية الليبية عقب اشتباكات بين ميليشيات - الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5271328-%D8%AA%D9%87%D8%AF%D8%A6%D8%A9-%D9%87%D8%B4%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%B9%D9%82%D8%A8-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D9%85%D9%8A%D9%84%D9%8A%D8%B4%D9%8A%D8%A7%D8%AA"
-    },
-    {
-      "title": "اختطاف عساكر في جنوب ليبيا... و«الجيش الوطني» يلتزم الصمت - الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5289312-%D8%A7%D8%AE%D8%AA%D8%B7%D8%A7%D9%81-%D8%B9%D8%B3%D8%A7%D9%83%D8%B1-%D9%81%D9%8A-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D9%84%D8%AA%D8%B2%D9%85-%D8%A7%D9%84%D8%B5%D9%85%D8%AA"
-    },
-    {
-      "title": "تجنيد القاصرين في ليبيا... المجموعات المسلحة تواصل «انتهاك» القوانين الدولية - الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5283330-%D8%AA%D8%AC%D9%86%D9%8A%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%B5%D8%B1%D9%8A%D9%86-%D9%81%D9%8A-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9-%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83-%D8%A7%D9%84%D9%82%D9%88%D8%A7%D9%86%D9%8A%D9%86"
-    },
-    {
-      "title": "باكستان تعزّز حضورها الدبلوماسي والعسكري في شرق ليبيا - الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5333183-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%91%D8%B2-%D8%AD%D8%B6%D9%88%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D9%88%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D9%81%D9%8A-%D8%B4%D8%B1%D9%82-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7"
-    },
-    {
-      "title": "ليبيا تحظر تجنيد الأطفال... فمن يلزم الجماعات المسلحة؟ - annahar.com",
-      "url": "https://www.annahar.com/arab-world/north-africa/371279/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B8%D8%B1-%D8%AA%D8%AC%D9%86%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84-%D9%81%D9%85%D9%86-%D9%8A%D9%84%D8%B2%D9%85-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9"
-    },
-    {
-      "title": "تقوم جماعة مسلحة في نيجيريا بتكثيف الطائرات بدون طيار محلية الصنع لشن هجمات على الجيش - ABC4 يوتا",
-      "url": "https://www.abc4.com/news/tech-social-media/ap-technology/ap-a-militant-group-in-nigeria-ramps-up-homemade-drones-for-attacks-on-the-military/amp"
-    },
-    {
-      "title": "رويترز: إنقاذ طاقم سفينة روسية يُرجح أنها غرقت قبالة سواحل مصر بهجوم أوكراني",
-      "url": "https://www.aljazeera.net/news/2026/12/1/%d8%b1%d9%88%d9%8a%d8%aa%d8%b1%d8%b2-%d8%a5%d9%86%d9%82%d8%a7%d8%b0-15-%d9%85%d9%86-%d8%b7%d8%a7%d9%82%d9%85-%d8%b3%d9%81%d9%8a%d9%86%d8%a9-%d8%b1%d9%88%d8%b3%d9%8a%d8%a9?traffic_source=rss"
-    },
-    {
-      "title": "وزير الخارجية يكشف جهود مصر لمنع انزلاق المنطقة إلى مواجهات عسكرية جديدة - Masrawy",
-      "url": "https://www.masrawy.com/news/news_publicaffairs/details/2026/11/30/3087054/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D8%AC%D9%87%D9%88%D8%AF-%D9%85%D8%B5%D8%B1-%D9%84%D9%85%D9%86%D8%B9-%D8%A7%D9%86%D8%B2%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A5%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
-    },
-    {
-      "title": "اليمن مباشر.. إنذارات بنجران وظهران الجنوب في السعودية والتحالف يكثف غاراته ضد الحوثيين",
-      "url": "https://www.aljazeera.net/news/liveblog/2026/12/1/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a5%d9%86%d8%b0%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a8%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9?traffic_source=rss"
-    },
-    {
-      "title": "الأمم المتحدة تحذر مجلس الأمن: الفلسطينيون يواجهون شتاء قاتلا ومستويات قياسية من عنف المستوطنين",
-      "url": "https://www.arabnews.com/middle-east/palestinians-face-deadly-winter-and-record-levels-of-settler-violence-un-warns-security-council-3014654"
-    },
-    {
-      "title": "The Danger of Standing Still: Russian Hybrid Escalation and Europe’s Deterrence Dilemma - CSIS | Center for Strategic and International Studies",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSjlkNHBadlBFTzFRc3E0WlJqdkdFYjdtckh2a3NuaUZUUHhOVVJkUFBlMEY1bjFNYi1uVFdYRVZRQWg0ZTZRUW5IT1NMLUFPYUFNUGxWLUsyNzZic0F4VGJCWVJqVkRQejk2MS1yZXVjcG9YdFNPNmFtQ0FJWE5UNFI4X2Z1TmtiRUd3SXZkeW9WU1h3emI2YkxYcnpqZm8ybjg5cld0eDJLV0FN?oc=5"
-    },
-    {
-      "title": "Ukraine's Zelenskiy discusses security guarantees with US Europe commander - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5"
-    },
-    {
-      "title": "زيلينسكي الأوكراني يناقش الضمانات الأمنية مع القائد الأمريكي في أوروبا - رويترز",
-      "url": "https://www.reuters.com/world/ukraines-zelenskiy-warns-new-russian-attacks-2026-11-30"
-    },
-    {
-      "title": "ألمانيا توقف طالباً أردنياً للاشتباه بارتباطه بتهديد أمني في مدينة ترير",
-      "url": "https://alikhbariya.net/stories/0e831217-4242-410e-a9e0-ca13e37e7821/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%88%D9%82%D9%81-%D8%B7%D8%A7%D9%84%D8%A8%D8%A7-%D8%A3%D8%B1%D8%AF%D9%86%D9%8A%D8%A7-%D9%84%D9%84%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%A8%D8%A7%D8%B1%D8%AA%D8%A8%D8%A7%D8%B7%D9%87-%D8%A8%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A3%D9%85%D9%86%D9%8A-%D9%81%D9%8A-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%AA%D8%B1%D9%8A%D8%B1"
-    },
-    {
-      "title": "الحكم على أدريان غيهال، الجهادي الذي أعلن مسؤوليته عن هجوم ماجنانفيل، بالسجن مدى الحياة في العراق - Actu17",
-      "url": "https://actu17.fr/international/adrien-guihal-le-djihadiste-qui-avait-revendique-l-attentat-de-magnanville-condamne-a-la-reclusion-a-perpetuite-en-irak.html"
-    },
-    {
-      "title": "تركيا وكندا ستنتجان بشكل مشترك طائرات بدون طيار للأسواق الأوروبية وأسواق حلف شمال الأطلسي - Business AM",
-      "url": "https://fr.businessam.be/la-turquie-et-le-canada-vont-produire-conjointement-des-drones-destines-aux-marches-europeens-et-de-lotan"
-    },
-    {
-      "title": "الرأي | يتعين على مجلس الأمن أن يختار امرأة من أمريكا اللاتينية لقيادة الأمم المتحدة ـ أحلام مشتركة",
-      "url": "https://www.commondreams.org/opinion/un-woman-latin-america"
-    },
-    {
-      "title": "روسيا قد تستعد لإطلاق قمر صناعي مسلح نووياً وفق تقارير ألمانية.. هل أوروبا قادرة على التصدي؟",
-      "url": "https://alikhbariya.net/stories/378fed9b-ff0e-4d53-8c21-9fc62f853fa5/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%82%D8%AF-%D8%AA%D8%B3%D8%AA%D8%B9%D8%AF-%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%82%D9%85%D8%B1-%D8%B5%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D8%B3%D9%84%D8%AD-%D9%86%D9%88%D9%88%D9%8A%D8%A7-%D9%88%D9%81%D9%82-%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D9%87%D9%84-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7-%D9%82%D8%A7%D8%AF%D8%B1%D8%A9"
-    },
-    {
-      "title": "Meet Germany's controversial pro-Israel protester - Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQTmhlM0RFOFdhMlZWSzhRYmpTMWU1WDNHWjliOFY3aTBGck5qSTJ6TzNkbVVlOEF1aF9TdnZKSW00TktDaTNhVTJtTFR1NVFubkJjWE1IeWNhMDBnQWFWQmpkUVhKajRpdTZVRkZOZS02SUJMSWZqTXJsRFBZX3RYeDcta0ZBN1Fpdy10cVJGSEhtNkRmeGVQM0JvVHY0aWwyQmNyWGN0T0xodEFtU1Y2a1dneGtiNXg0dnFlRXZkUjdwWlhxVXE5Ul9kLTlhMU5lMTVMTWhCODl0SExNb1JwUk0wNGk4bmIyMlI0Z0RtVVgtWEZSMWM5azF0UDZabVdLRnl0TmlsdzdfVTdoV1hmOXMwazJ1UQ?oc=5"
-    },
-    {
-      "title": "Nigeria Hosts Launch of International Counter-Terrorism Initiatives - Voice of Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON1R4STM1dnNKdHM2bXJ2TTFrRUktcG9qYzhva1hNeV8xZFprU2syMk93QURMMlNodmRiM01MZzNvdDdkLVhpZzZPVUdLZTBIOWZnRk41WGFYamMxa255S3dkS250TDVLcm4yOGU0UkxRX0NqMmJodXVXdDlOTlR6ekpzeDdwdk9XSi0zWVUzRFo?oc=5"
     }
   ],
   "news_items_count": 180,
