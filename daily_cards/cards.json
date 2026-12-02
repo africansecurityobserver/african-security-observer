@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T14:15:22.923346+00:00",
+  "updated": "2026-12-02T17:54:00.050112+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -11906,16 +11906,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 02/12/2026",
-      "generated_at": "2026-12-02T15:15:08.216586+01:00",
-      "source_fingerprint": "d8cdc9339684810a096072f676c88f7b8abe74421b127beab2d5ee39020de57c",
-      "source_news_count": 172,
+      "generated_at": "2026-12-02T18:53:42.003844+01:00",
+      "source_fingerprint": "6b202caf0911988773c73a3f699651c996a794bfbcabe409b85181af6b398519",
+      "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-12-02",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "d8cdc9339684810a096072f676c88f7b8abe74421b127beab2d5ee39020de57c",
+      "candidate_audit_fingerprint": "6b202caf0911988773c73a3f699651c996a794bfbcabe409b85181af6b398519",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "d8cdc9339684810a096072f676c88f7b8abe74421b127beab2d5ee39020de57c",
+      "event_enrichment_fingerprint": "6b202caf0911988773c73a3f699651c996a794bfbcabe409b85181af6b398519",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -11986,6 +11986,10 @@
             {
               "country": "المغرب",
               "text": "شاركت السلطات المغربية في عملية أمنية دولية نظرتها المنظمة الدولية للشرطة الجنائية الإنتربول وأسفرت عن توقيف مطلوبين في قضايا خطيرة."
+            },
+            {
+              "country": "المغرب",
+              "text": "ذكرت تقارير إعلامية أن المغرب ونيجيريا تدرسان إرساء تحالف عسكري يركز على المروحيات، الطائرات بدون طيار، والاستخبارات لمكافحة الإرهاب."
             }
           ]
         },
