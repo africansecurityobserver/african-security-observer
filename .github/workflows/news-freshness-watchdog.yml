@@ -31,7 +31,7 @@ permissions:
 
 concurrency:
   group: news-freshness-watchdog
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   verify-news-updater:
