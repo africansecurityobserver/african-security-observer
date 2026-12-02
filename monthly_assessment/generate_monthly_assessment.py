@@ -307,6 +307,7 @@ def main():
         value = clean(value)
         value = re.sub(r"^\s*[0-9٠-٩۰-۹]+\s*[.\-):：]*\s*", "", value)
         value = value.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي"}))
+        value = re.sub(r"[\u064B-\u065F\u0670]", "", value)  # Ignore Arabic diacritics in generated headings.
         value = re.sub(r"[^\w\s]", " ", value, flags=re.UNICODE)
         return re.sub(r"\s+", " ", value).strip()
 
