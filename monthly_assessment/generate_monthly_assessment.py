@@ -288,10 +288,10 @@ def main():
 
     def normalize_heading(value):
         value = clean(value)
-        value = re.sub(r"^\\s*[0-9٠-٩۰-۹]+\\s*[.\\-):：]*\\s*", "", value)
+        value = re.sub(r"^\s*[0-9٠-٩۰-۹]+\s*[.\-):：]*\s*", "", value)
         value = value.translate(str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ى": "ي"}))
-        value = re.sub(r"[^\\w\\s]", " ", value, flags=re.UNICODE)
-        return re.sub(r"\\s+", " ", value).strip()
+        value = re.sub(r"[^\w\s]", " ", value, flags=re.UNICODE)
+        return re.sub(r"\s+", " ", value).strip()
 
     actual_headings = [clean(x.get("heading")) for x in sections if isinstance(x, dict)]
     print("Monthly generated section headings:", json.dumps(actual_headings, ensure_ascii=False))
