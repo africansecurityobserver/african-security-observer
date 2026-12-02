@@ -1,6 +1,11 @@
 name: Generate Monthly Strategic Assessment
 
 on:
+  # Recovery trigger: run the overdue previous-month assessment now.
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/monthly_assessment.yml'
   schedule:
     # 04:00 Tunisia time on the 2nd of each month; assess the previous month.
     - cron: "0 3 2 * *"
