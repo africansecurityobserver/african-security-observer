@@ -12,7 +12,7 @@ on:
   schedule:
     # Check every 15 minutes (GitHub cron uses UTC).
     # Dispatch generation only when today's card is missing or its source fingerprint is stale.
-    - cron: "*/15 * * * *"
+    - cron: "4,19,34,49 * * * *"
 
 permissions:
   contents: read
