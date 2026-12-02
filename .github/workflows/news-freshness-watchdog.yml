@@ -10,7 +10,7 @@ on:
       - '.github/workflows/update-news.yml'
   schedule:
     # Check every five minutes so a missed 20-minute refresh is detected promptly.
-    - cron: "*/5 * * * *"
+    - cron: "2,12,22,32,42,52 * * * *"
   # Independent backstop: run after other regularly scheduled site workflows.
   # This prevents the watchdog from depending exclusively on its own cron,
   # which can also be delayed or dropped by GitHub's scheduler.
