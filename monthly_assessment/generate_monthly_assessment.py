@@ -26,6 +26,7 @@ EXPECTED = [
     "المقدمة", "تونس وشمال إفريقيا", "بقية إفريقيا",
     "أوروبا والفضاء الأطلسي", "الشرق الأوسط",
     "الولايات المتحدة والقوى الدولية الأخرى",
+    "بقية دول العالم",
     "الاتجاهات الاستراتيجية العابرة للأقاليم",
     "الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس",
 ]
@@ -36,7 +37,8 @@ REGIONS = [
     ("بقية إفريقيا", 'Africa OR Sahel OR Sudan OR Somalia OR Ethiopia OR Congo OR Nigeria OR "West Africa"'),
     ("أوروبا والفضاء الأطلسي", 'Europe OR NATO OR Ukraine OR Russia OR France OR Germany OR Britain OR "European Union"'),
     ("الشرق الأوسط", '"Middle East" OR Israel OR Iran OR Lebanon OR Syria OR Iraq OR Yemen OR Gulf'),
-    ("الولايات المتحدة والقوى الدولية الأخرى", '"United States" OR Pentagon OR China OR Taiwan OR Japan OR India OR Brazil OR "global security"'),
+    ("الولايات المتحدة والقوى الدولية الأخرى", '"United States" OR Pentagon OR "US defense" OR "American foreign policy"'),
+    ("بقية دول العالم", 'Asia OR China OR Taiwan OR Japan OR India OR Pakistan OR "South Korea" OR "North Korea" OR Australia OR Indonesia OR Philippines OR Vietnam OR "South China Sea" OR Brazil OR Argentina OR Chile OR Colombia OR "South America" OR "Latin America"'),
     ("الأمن والتحالفات الدولية", 'NATO OR "United Nations" OR "African Union" OR "arms control" OR "defense industry" OR "military technology"'),
 ]
 UNREST = '(protest OR protests OR demonstration OR riot OR "civil unrest" OR "political crisis" OR terrorism OR coup OR "state of emergency")'
@@ -205,19 +207,20 @@ def build_prompt(first, last, news):
 أنت رئيس تحرير قسم التقديرات الاستراتيجية في «المرصد الإفريقي للأمن والدفاع».
 أنجز تقديراً استراتيجياً شهرياً شاملاً باللغة العربية للفترة {first.isoformat()} إلى {last.isoformat()}.
 
-قاعدة إلزامية: يجب إعداد التقرير وإكمال أقسامه الثمانية حتى إذا كانت المواد الإخبارية المتاحة محدودة. لا تعتبر محدودية الأخبار سبباً للإلغاء أو التأجيل. استند مباشرة إلى الأخبار الإقليمية والدولية المرفقة، واستكمل الفجوات بالبحث الإخباري المتاح لا بالاختلاق. إذا لم تتوفر معطيات كافية في محور أو فترة، اذكر حدود المعلومات بوضوح وقدّم تحليلاً متحفظاً بدلاً من اختراع وقائع. لا تدّعِ أن التغطية كاملة إذا لم تكن كذلك.
+قاعدة إلزامية: يجب إعداد التقرير وإكمال أقسامه التسعة حتى إذا كانت المواد الإخبارية المتاحة محدودة. لا تعتبر محدودية الأخبار سبباً للإلغاء أو التأجيل. استند مباشرة إلى الأخبار الإقليمية والدولية المرفقة، واستكمل الفجوات بالبحث الإخباري المتاح لا بالاختلاق. إذا لم تتوفر معطيات كافية في محور أو فترة، اذكر حدود المعلومات بوضوح وقدّم تحليلاً متحفظاً بدلاً من اختراع وقائع. لا تدّعِ أن التغطية كاملة إذا لم تكن كذلك.
 
 هذا ليس تجميعاً زمنياً لعناوين الأخبار. أعد تركيب الأحداث عبر الشهر، واستخرج الاتجاهات والتحولات وروابطها الاستراتيجية. ميّز بين الوقائع الواردة في المواد والاستنتاجات التحليلية والسيناريوهات الاحتمالية. لا تكرر الأحداث، ولا تضف أرقاماً أو صفقات أو نوايا غير مسندة إلى المواد. لا تعامل عنوان الخبر وحده كدليل على كل تفاصيله.
 
-يجب أن يتضمن التقدير ثمانية أقسام بالضبط وبالترتيب والعناوين الحرفية التالية:
+يجب أن يتضمن التقدير تسعة أقسام بالضبط وبالترتيب والعناوين الحرفية التالية:
 1. المقدمة
 2. تونس وشمال إفريقيا
 3. بقية إفريقيا
 4. أوروبا والفضاء الأطلسي
 5. الشرق الأوسط
 6. الولايات المتحدة والقوى الدولية الأخرى
-7. الاتجاهات الاستراتيجية العابرة للأقاليم
-8. الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس
+7. بقية دول العالم
+8. الاتجاهات الاستراتيجية العابرة للأقاليم
+9. الحوصلة الاستراتيجية والسيناريوهات وانعكاساتها على تونس
 
 توجيهات الأقسام:
 - المقدمة: صورة تركيبية للمشهد الاستراتيجي خلال الشهر.
@@ -225,13 +228,14 @@ def build_prompt(first, last, news):
 - بقية إفريقيا: النزاعات والتحولات السياسية والأمنية والتنافس الدولي.
 - أوروبا والفضاء الأطلسي: الدفاع الأوروبي والناتو وأوكرانيا وروسيا والعلاقات عبر الأطلسي.
 - الشرق الأوسط: توازنات القوى والنزاعات والممرات البحرية والطاقة.
-- الولايات المتحدة والقوى الدولية الأخرى: خيارات القوى الكبرى وأثرها على النظام الدولي.
+- الولايات المتحدة والقوى الدولية الأخرى: خيارات الولايات المتحدة وسياساتها الدفاعية والخارجية وأثرها على النظام الدولي.
+- بقية دول العالم: آسيا وأستراليا وأمريكا الجنوبية، مع التركيز على الصين واليابان والهند والكوريتين وباكستان وجنوب شرق آسيا وأستراليا والبرازيل والأرجنتين وتشيلي وكولومبيا؛ تحليل التوازنات العسكرية والتحالفات والتسلح والنزاعات والتنافس على النفوذ والموارد والممرات البحرية، وعدم إعادة تناول الولايات المتحدة إلا عند الضرورة التفسيرية.
 - الاتجاهات العابرة للأقاليم: التحالفات والتسلح والتنافس على النفوذ وأمن الطاقة والملاحة.
 - الخلاصة: النتائج الأساسية، وثلاثة سيناريوهات على الأقل للمرحلة التالية مع شروط تحققها ومؤشرات الإنذار المبكر ونتائجها المحتملة، وانعكاساتها العملية على الأمن القومي التونسي.
 
-شرط بنيوي إلزامي: يجب أن يحتوي كل قسم من الأقسام الثمانية على خمسة عناصر نقطية بالضبط. كل عنصر نقطة مستقلة تبدأ بفكرة تحليلية واضحة، ثم تقدم الوقائع أو المؤشرات الداعمة، ثم تشرح الدلالة الاستراتيجية والنتيجة أو الأثر. اجعل كل نقطة مفصلة بنحو 45-75 كلمة عربية، ولا تكتف بجملة واحدة أو إعادة صياغة عنوان خبر. تجنب التكرار، واذكر أسماء الدول والفاعلين والأطر الزمنية والقدرات والآليات متى كانت موثقة. افصل بين الوقائع المؤكدة والتقدير والاستنتاج والسيناريو، وصرّح بنقص المعلومات بدلاً من اختراعها. الملخص التنفيذي 120-160 كلمة ويلخص الاستنتاجات الأهم. يجب أن يتضمن القسم الثامن ثلاثة سيناريوهات على الأقل، ولكل سيناريو شروط التحقق ومؤشرات الإنذار المبكر والنتائج المحتملة وما ينبغي أن تراقبه تونس أو تفعله. لا تضع خمسة عناوين قصيرة؛ اكتب خمس نقاط تحليلية مكتملة داخل كل قسم.
+شرط بنيوي إلزامي: يجب أن يحتوي كل قسم من الأقسام التسعة على خمسة عناصر نقطية بالضبط. كل عنصر نقطة مستقلة تبدأ بفكرة تحليلية واضحة، ثم تقدم الوقائع أو المؤشرات الداعمة، ثم تشرح الدلالة الاستراتيجية والنتيجة أو الأثر. اجعل كل نقطة مفصلة بنحو 45-75 كلمة عربية، ولا تكتف بجملة واحدة أو إعادة صياغة عنوان خبر. تجنب التكرار، واذكر أسماء الدول والفاعلين والأطر الزمنية والقدرات والآليات متى كانت موثقة. افصل بين الوقائع المؤكدة والتقدير والاستنتاج والسيناريو، وصرّح بنقص المعلومات بدلاً من اختراعها. الملخص التنفيذي 120-160 كلمة ويلخص الاستنتاجات الأهم. يجب أن يتضمن القسم التاسع ثلاثة سيناريوهات على الأقل، ولكل سيناريو شروط التحقق ومؤشرات الإنذار المبكر والنتائج المحتملة وما ينبغي أن تراقبه تونس أو تفعله. لا تضع خمسة عناوين قصيرة؛ اكتب خمس نقاط تحليلية مكتملة داخل كل قسم.
 
-أعد JSON فقط بالحقول title وsubject وsummary وsections وcoverage_note. يجب أن تحتوي sections على ثمانية عناصر بالضبط، وكل عنصر heading وbullets. يجب أن تكون bullets مصفوفة من خمسة نصوص بالضبط لكل قسم، ولا تستخدم text بديلاً عنها. اجعل coverage_note تشرح عدد المواد الإخبارية المتاحة وتوزيعها الجغرافي وحدود التغطية الفعلية.
+أعد JSON فقط بالحقول title وsubject وsummary وsections وcoverage_note. يجب أن تحتوي sections على تسعة عناصر بالضبط، وكل عنصر heading وbullets. يجب أن تكون bullets مصفوفة من خمسة نصوص بالضبط لكل قسم، ولا تستخدم text بديلاً عنها. اجعل coverage_note تشرح عدد المواد الإخبارية المتاحة وتوزيعها الجغرافي وحدود التغطية الفعلية.
 
 الأخبار المجمعة للفترة ({len(news)} مادة):
 {news_block}
@@ -247,12 +251,12 @@ def main():
         existing = load_json(month_path, {})
         existing_sections = existing.get("sections", []) if isinstance(existing, dict) else []
         already_detailed = (
-            len(existing_sections) == 8
+            len(existing_sections) == 9
             and all(isinstance(section, dict) and isinstance(section.get("bullets"), list)
                     and len(section["bullets"]) == 5 for section in existing_sections)
         )
         if already_detailed:
-            print(f"Monthly assessment already has eight sections and five bullets per section for {first:%Y-%m}; skipping duplicate run.")
+            print(f"Monthly assessment already has nine sections and five bullets per section for {first:%Y-%m}; skipping duplicate run.")
             return
         print(f"Existing monthly assessment for {first:%Y-%m} is in legacy narrative format; regenerating.")
     news = fetch_month_news(first, last)
@@ -310,11 +314,11 @@ def main():
     normalized_expected = [normalize_heading(x) for x in EXPECTED]
     normalized_actual = [normalize_heading(x) for x in actual_headings]
     headings_valid = (
-        len(normalized_actual) == 8
+        len(normalized_actual) == 9
         and all(actual.startswith(expected) for actual, expected in zip(normalized_actual, normalized_expected))
     )
     if not headings_valid:
-        raise RuntimeError("Monthly assessment failed the eight-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
+        raise RuntimeError("Monthly assessment failed the nine-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
     for section in sections:
         bullets = section.get("bullets") if isinstance(section, dict) else None
         if not isinstance(bullets, list) or len(bullets) != 5:
