@@ -333,7 +333,7 @@ def main():
         sentence_groups = []
         for section in sections:
             bullet_text = clean(section["bullets"][0])
-            sentences = [s.strip() for s in re.split(r"(?<=[.!؟])\\s+|؛\\s+", bullet_text) if s.strip()]
+            sentences = [s.strip() for s in re.split(r"(?<=[.!؟])\s+|؛\s+", bullet_text) if s.strip()]
             sentence_groups.append(sentences or [bullet_text])
         selected = [group[0] for group in sentence_groups]
         summary = " ".join(selected)
