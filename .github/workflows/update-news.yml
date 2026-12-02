@@ -25,7 +25,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 # Prevent scheduled and push-triggered news updates from writing the same JSON files concurrently.
 concurrency:
@@ -92,11 +91,4 @@ jobs:
           done
           exit 1
 
-      # Explicitly chain card refresh to successful news ingestion.
-      # The generator compares source fingerprints and skips Gemini when feeds are unchanged.
-      - name: Trigger daily-card refresh after news update
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          gh workflow run daily_cards.yml --ref main -f slot=daily
-          echo "Daily-card refresh dispatched after successful news update."
+
