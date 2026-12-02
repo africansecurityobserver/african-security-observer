@@ -223,6 +223,7 @@ html+='<div class="card-head"><h2>'+esc(card.title||'تقدير استراتيج
 if(card.summary)html+='<p style="font-weight:bold;margin-bottom:22px">'+esc(card.summary)+'</p>';
 if((isMonthly||isAnnual)&&card.coverage_note)html+='<p style="background:#f7f9fb;border-right:4px solid var(--gold);padding:10px 13px;margin:0 0 22px"><strong>ملاحظة حول التغطية:</strong> '+esc(card.coverage_note)+'</p>';
 (card.sections||[]).forEach(section=>{html+='<section class="section"><div class="section-title">'+esc(section.heading||'')+'</div>';if(Array.isArray(section.bullets)){html+='<ol class="monthly-bullets">'+section.bullets.map(point=>'<li>'+esc(String(point||'').replace(/\s*\[\d+\]/g,''))+'</li>').join('')+'</ol>';}else{html+='<div class="event-text" style="white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</div>';}html+='</section>';});
+if(isAnnual&&Array.isArray(card.sources)&&card.sources.length){html+='<section class="section"><div class="section-title">المصادر المرجعية</div><ol class="monthly-bullets">'+card.sources.map(source=>'<li><a href="'+esc(source.url||'#')+'" target="_blank" rel="noopener">'+esc(source.title||source.url||'مصدر')+'</a></li>').join('')+'</ol></section>';}
 html+='</div>';
 html+='<button class="back-button" onclick="showMonthCards(\''+esc(selectedYear)+'\',\''+esc(selectedMonth)+'\')">← العودة إلى بطاقات الشهر</button>';
 content.innerHTML=html;
