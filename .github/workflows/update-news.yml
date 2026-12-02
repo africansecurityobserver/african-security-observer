@@ -19,7 +19,7 @@ on:
   schedule:
     # Refresh every 20 minutes; watchdog recovers missed cycles.
     # Recovery commit forces one immediate ingestion cycle.
-    - cron: '*/20 * * * *'
+    - cron: '7,27,47 * * * *'
 
   workflow_dispatch:
 
