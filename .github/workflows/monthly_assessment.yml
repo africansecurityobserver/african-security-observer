@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/monthly_assessment.yml'
+      - 'monthly_assessment/generate_monthly_assessment.py'
   schedule:
     # 04:00 Tunisia time on the 2nd of each month; assess the previous month.
     - cron: "0 3 2 * *"
