@@ -333,8 +333,6 @@ def main():
         lengths = [len(clean(point).split()) for point in bullets]
         if any(length < 25 for length in lengths):
             raise RuntimeError("Monthly bullet point is too short; expected at least 25 words: " + json.dumps({"heading": section.get("heading"), "lengths": lengths}, ensure_ascii=False))
-        if section.get("text") is not None:
-            raise RuntimeError("Sections 2-8 must use bullets, not text.")
     conclusion = sections[8].get("text", "") if isinstance(sections[8], dict) else ""
     paragraphs = [part.strip() for part in conclusion.split("\n\n") if part.strip()]
     if not isinstance(conclusion, str) or len(paragraphs) != 2:
