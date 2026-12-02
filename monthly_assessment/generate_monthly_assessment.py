@@ -227,11 +227,11 @@ def build_prompt(first, last, news):
 - الشرق الأوسط: توازنات القوى والنزاعات والممرات البحرية والطاقة.
 - الولايات المتحدة والقوى الدولية الأخرى: خيارات القوى الكبرى وأثرها على النظام الدولي.
 - الاتجاهات العابرة للأقاليم: التحالفات والتسلح والتنافس على النفوذ وأمن الطاقة والملاحة.
-- الخلاصة: النتائج الأساسية، وسيناريوهان أو ثلاثة للمرحلة التالية مع مؤشرات تحققها، وانعكاساتها المحتملة على الأمن القومي التونسي.
+- الخلاصة: النتائج الأساسية، وثلاثة سيناريوهات على الأقل للمرحلة التالية مع شروط تحققها ومؤشرات الإنذار المبكر ونتائجها المحتملة، وانعكاساتها العملية على الأمن القومي التونسي.
 
-استهدف 110-170 كلمة لكل قسم، مع إعطاء الأولوية للدقة لا للحشو. الملخص التنفيذي 90-140 كلمة. إذا كانت المادة ضعيفة، لا تملأ المساحة بكلام عام أو حقائق غير موثقة؛ بيّن النقص وحدود التقدير. عرّف الاختصارات عند أول ورودها.
+شرط بنيوي إلزامي: يجب أن يحتوي كل قسم من الأقسام الثمانية على خمسة عناصر نقطية بالضبط. كل عنصر نقطة مستقلة تبدأ بفكرة تحليلية واضحة، ثم تقدم الوقائع أو المؤشرات الداعمة، ثم تشرح الدلالة الاستراتيجية والنتيجة أو الأثر. اجعل كل نقطة مفصلة بنحو 45-75 كلمة عربية، ولا تكتف بجملة واحدة أو إعادة صياغة عنوان خبر. تجنب التكرار، واذكر أسماء الدول والفاعلين والأطر الزمنية والقدرات والآليات متى كانت موثقة. افصل بين الوقائع المؤكدة والتقدير والاستنتاج والسيناريو، وصرّح بنقص المعلومات بدلاً من اختراعها. الملخص التنفيذي 120-160 كلمة ويلخص الاستنتاجات الأهم. يجب أن يتضمن القسم الثامن ثلاثة سيناريوهات على الأقل، ولكل سيناريو شروط التحقق ومؤشرات الإنذار المبكر والنتائج المحتملة وما ينبغي أن تراقبه تونس أو تفعله. لا تضع خمسة عناوين قصيرة؛ اكتب خمس نقاط تحليلية مكتملة داخل كل قسم.
 
-أعد JSON فقط بالحقول title وsubject وsummary وsections وcoverage_note. يجب أن تحتوي sections على ثمانية عناصر بالضبط، وكل عنصر heading وtext. اجعل coverage_note تشرح عدد المواد الإخبارية المتاحة وتوزيعها الجغرافي وحدود التغطية الفعلية.
+أعد JSON فقط بالحقول title وsubject وsummary وsections وcoverage_note. يجب أن تحتوي sections على ثمانية عناصر بالضبط، وكل عنصر heading وbullets. يجب أن تكون bullets مصفوفة من خمسة نصوص بالضبط لكل قسم، ولا تستخدم text بديلاً عنها. اجعل coverage_note تشرح عدد المواد الإخبارية المتاحة وتوزيعها الجغرافي وحدود التغطية الفعلية.
 
 الأخبار المجمعة للفترة ({len(news)} مادة):
 {news_block}
@@ -244,8 +244,17 @@ def main():
     month_slug = hashlib.sha1(f"{first:%Y-%m}".encode()).hexdigest()[:10]
     month_path = ARCHIVE / f"{first:%Y-%m}/{last:%Y%m%d}_{month_slug}.json"
     if month_path.exists() and os.getenv("FORCE_MONTHLY") != "1":
-        print(f"Monthly assessment already exists for {first:%Y-%m}; skipping duplicate scheduled run.")
-        return
+        existing = load_json(month_path, {})
+        existing_sections = existing.get("sections", []) if isinstance(existing, dict) else []
+        already_detailed = (
+            len(existing_sections) == 8
+            and all(isinstance(section, dict) and isinstance(section.get("bullets"), list)
+                    and len(section["bullets"]) == 5 for section in existing_sections)
+        )
+        if already_detailed:
+            print(f"Monthly assessment already has eight sections and five bullets per section for {first:%Y-%m}; skipping duplicate run.")
+            return
+        print(f"Existing monthly assessment for {first:%Y-%m} is in legacy narrative format; regenerating.")
     news = fetch_month_news(first, last)
     print(f"Monthly inputs: news_items={len(news)}")
 
@@ -259,8 +268,11 @@ def main():
             "title": {"type": "string"}, "subject": {"type": "string"},
             "summary": {"type": "string"}, "coverage_note": {"type": "string"},
             "sections": {"type": "array", "items": {"type": "object",
-                "properties": {"heading": {"type": "string"}, "text": {"type": "string"}},
-                "required": ["heading", "text"]}}
+                "properties": {
+                    "heading": {"type": "string"},
+                    "bullets": {"type": "array", "items": {"type": "string"}, "minItems": 5, "maxItems": 5}
+                },
+                "required": ["heading", "bullets"]}}
         },
         "required": ["title", "subject", "summary", "coverage_note", "sections"]
     }
@@ -273,7 +285,7 @@ def main():
                 contents=build_prompt(first, last, news),
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json", response_schema=schema,
-                    temperature=0.2, max_output_tokens=14000
+                    temperature=0.25, max_output_tokens=24000
                 )
             )
             output = json.loads(response.text or "{}")
@@ -303,11 +315,16 @@ def main():
     )
     if not headings_valid:
         raise RuntimeError("Monthly assessment failed the eight-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
-    if any(len(clean(x.get("text")).split()) < 35 for x in sections):
-        raise RuntimeError("Monthly section validation failed: one or more sections are empty or too short.")
+    for section in sections:
+        bullets = section.get("bullets") if isinstance(section, dict) else None
+        if not isinstance(bullets, list) or len(bullets) != 5:
+            raise RuntimeError("Each monthly section must contain exactly five bullet points: " + clean(section.get("heading") if isinstance(section, dict) else ""))
+        lengths = [len(clean(point).split()) for point in bullets]
+        if any(length < 35 for length in lengths):
+            raise RuntimeError("Monthly bullet point is too short; expected at least 35 words: " + json.dumps({"heading": section.get("heading"), "lengths": lengths}, ensure_ascii=False))
     summary = clean(output.get("summary"))
-    if len(summary.split()) < 45:
-        raise RuntimeError("Monthly executive summary is too short.")
+    if len(summary.split()) < 80:
+        raise RuntimeError("Monthly executive summary is too short; expected at least 80 words.")
 
     date_tag = last.isoformat()
     slug = hashlib.sha1(f"{first:%Y-%m}".encode()).hexdigest()[:10]
