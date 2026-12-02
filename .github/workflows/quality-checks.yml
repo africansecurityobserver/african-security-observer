@@ -7,6 +7,8 @@ on:
       - "build_articles.py"
       - "index.html"
       - "strategic_cards/**"
+      - "strategic_cards.html"
+      - "annual_assessments/**"
       - "monthly_assessment/**"
       - "daily_cards/**"
       - "research_cards/**"
