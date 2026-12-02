@@ -327,8 +327,29 @@ def main():
         if any(length < 30 for length in lengths):
             raise RuntimeError("Monthly bullet point is too short; expected at least 30 words: " + json.dumps({"heading": section.get("heading"), "lengths": lengths}, ensure_ascii=False))
     summary = clean(output.get("summary"))
-    if len(summary.split()) < 80:
-        raise RuntimeError("Monthly executive summary is too short; expected at least 80 words.")
+    if len(summary.split()) < 120:
+        # Recover a short model summary from the validated analytical bullets instead
+        # of aborting an otherwise complete nine-section assessment.
+        sentence_groups = []
+        for section in sections:
+            bullet_text = clean(section["bullets"][0])
+            sentences = [s.strip() for s in re.split(r"(?<=[.!؟])\\s+|؛\\s+", bullet_text) if s.strip()]
+            sentence_groups.append(sentences or [bullet_text])
+        selected = [group[0] for group in sentence_groups]
+        summary = " ".join(selected)
+        word_count = len(summary.split())
+        depth = 1
+        while word_count < 120 and any(len(group) > depth for group in sentence_groups):
+            additions = [group[depth] for group in sentence_groups if len(group) > depth]
+            summary += " " + " ".join(additions)
+            word_count = len(summary.split())
+            depth += 1
+        if word_count > 160:
+            words = summary.split()
+            summary = " ".join(words[:160])
+        if len(summary.split()) < 80:
+            raise RuntimeError("Could not construct a sufficiently detailed executive summary from the validated sections.")
+        print(f"Executive summary repaired from section analysis: {len(summary.split())} words.")
 
     date_tag = last.isoformat()
     slug = hashlib.sha1(f"{first:%Y-%m}".encode()).hexdigest()[:10]
