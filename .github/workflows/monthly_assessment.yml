@@ -1,5 +1,5 @@
 name: Generate Monthly Strategic Assessment
-# Retry after heading-normalization fix; generator still targets November 2026.
+# Monthly output now requires eight sections with five detailed analytical bullets each; legacy cards are regenerated.
 
 on:
   # Recovery trigger: run the overdue previous-month assessment now.
