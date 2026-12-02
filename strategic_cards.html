@@ -85,6 +85,7 @@ body *{visibility:hidden!important}
 <script>
 const newsIndexUrl='./strategic_cards/archive/index.json';
 const monthlyIndexUrl='./monthly_assessments/archive/index.json';
+const annualIndexUrl='./annual_assessments/archive/index.json';
 const researchIndexUrl='./research_cards/archive/index.json';
 const content=document.getElementById('content');
 const pageTitle=document.getElementById('pageTitle');
@@ -118,7 +119,7 @@ return Number(p[2])+' '+monthLabel(p[1])+' '+p[0];
 function setBreadcrumb(level){
 let html='<button onclick="showRoot()">التقديرات الاستراتيجية</button>';
 if(level!=='root'){
-html+='<span>‹</span><button onclick="showYears()">'+(archiveType==='research'?'التقديرات الاستراتيجية من مراكز البحوث':archiveType==='monthly'?'التقديرات الشهرية الشاملة':'التقديرات الاستراتيجية من المصادر الإخبارية')+'</button>';
+html+='<span>‹</span><button onclick="showYears()">'+(archiveType==='research'?'التقديرات الاستراتيجية من مراكز البحوث':archiveType==='monthly'?'التقديرات الشهرية الشاملة':archiveType==='annual'?'التقديرات السنوية الشاملة':'التقديرات الاستراتيجية من المصادر الإخبارية')+'</button>';
 }
 if(level!=='years'&&selectedYear){
 html+='<span>‹</span><button onclick="showMonths(\''+selectedYear+'\')">'+esc(selectedYear)+'</button>';
@@ -136,18 +137,18 @@ setBreadcrumb('root');
 pageTitle.textContent='أقسام التقديرات الاستراتيجية';
 pageDescription.textContent='اختر نوع المواد الاستراتيجية التي تريد تصفحها.';
 content.innerHTML='<div class="folder-grid">'+
-'<button class="folder" onclick="openArchive(\'monthly\')"><div class="folder-icon">📊</div><div class="folder-title">التقديرات الشهرية الشاملة</div><div class="folder-meta">تقدير شامل يصدر في بداية كل شهر ويلخص أبرز أحداث الشهر المنقضي</div></button>'+
+'<button class="folder" onclick="openArchive(\'monthly\')"><div class="folder-icon">📊</div><div class="folder-title">التقديرات الشهرية الشاملة</div><div class="folder-meta">تقدير شامل يصدر في بداية كل شهر ويلخص أبرز أحداث الشهر المنقضي</div></button>'+\n'<button class="folder" onclick="openArchive(\'annual\')"><div class="folder-icon">📅</div><div class="folder-title">التقديرات السنوية الشاملة</div><div class="folder-meta">حصيلة سنوية تحليلية للتحولات الأمنية والعسكرية والجيوسياسية</div></button>'+
 '<button class="folder" onclick="openArchive(\'news\')"><div class="folder-icon">🗂️</div><div class="folder-title">التقديرات الاستراتيجية من المصادر الإخبارية</div><div class="folder-meta">بطاقات تحليلية دورية تنطلق من المستجدات والأحداث والصفقات والزيارات الكبرى</div></button>'+
 '<button class="folder" onclick="openArchive(\'research\')"><div class="folder-icon">📚</div><div class="folder-title">التقديرات الاستراتيجية من مراكز البحوث</div><div class="folder-meta">بطاقات تحليلية دورية تستند إلى منشورات ودراسات مراكز البحوث</div></button>'+
 '</div>';
 }
 async function openArchive(type){
 archiveType=type;
-archiveBase=type==='research'?'./research_cards/archive/':type==='monthly'?'./monthly_assessments/archive/':'./strategic_cards/archive/';
+archiveBase=type==='research'?'./research_cards/archive/':type==='monthly'?'./monthly_assessments/archive/':type==='annual'?'./annual_assessments/archive/':'./strategic_cards/archive/';
 currentView='years';selectedYear=null;selectedMonth=null;
 content.innerHTML='<div class="loading">جارٍ تحميل الأرشيف…</div>';
 try{
-const url=(type==='research'?researchIndexUrl:type==='monthly'?monthlyIndexUrl:newsIndexUrl)+'?t='+Date.now();
+const url=(type==='research'?researchIndexUrl:type==='monthly'?monthlyIndexUrl:type==='annual'?annualIndexUrl:newsIndexUrl)+'?t='+Date.now();
 const response=await fetch(url,{cache:'no-store'});
 if(!response.ok)throw new Error('Archive index unavailable');
 archiveIndex=await response.json();
@@ -161,7 +162,7 @@ content.innerHTML='<div class="error">تعذر تحميل هذا الأرشيف 
 function showYears(){
 currentView='years';
 selectedYear=null;selectedMonth=null;setBreadcrumb('years');
-pageTitle.textContent=archiveType==='research'?'التقديرات الاستراتيجية من مراكز البحوث':archiveType==='monthly'?'التقديرات الشهرية الشاملة':'التقديرات الاستراتيجية من المصادر الإخبارية';
+pageTitle.textContent=archiveType==='research'?'التقديرات الاستراتيجية من مراكز البحوث':archiveType==='monthly'?'التقديرات الشهرية الشاملة':archiveType==='annual'?'التقديرات السنوية الشاملة':'التقديرات الاستراتيجية من المصادر الإخبارية';
 pageDescription.textContent='اختر السنة، ثم الشهر، لعرض البطاقات المحفوظة.';
 if(!archiveIndex.years.length){content.innerHTML='<div class="empty">لا توجد بطاقات مؤرشفة في هذا الملف حتى الآن.</div>';return;}
 content.innerHTML='<div class="folder-grid">'+archiveIndex.years.map(y=>{
@@ -174,7 +175,7 @@ currentView='months';
 selectedYear=String(year);selectedMonth=null;setBreadcrumb('months');
 const entry=findYear(year);
 pageTitle.textContent='السنة '+year;
-pageDescription.textContent=archiveType==='research'?'بطاقات تحليلية دورية مبنية على منشورات مراكز البحوث.':archiveType==='monthly'?'تقديرات شاملة تصدر في بداية الشهر لتلخيص وتحليل أحداث الشهر المنقضي.':'بطاقات تحليلية دورية مبنية على المستجدات والأحداث والصفقات والزيارات الكبرى.';
+pageDescription.textContent=archiveType==='research'?'بطاقات تحليلية دورية مبنية على منشورات مراكز البحوث.':archiveType==='monthly'?'تقديرات شاملة تصدر في بداية الشهر لتلخيص وتحليل أحداث الشهر المنقضي.':archiveType==='annual'?'حصائل سنوية تحليلية للتحولات الأمنية والعسكرية والسياسية والجيوستراتيجية.':'بطاقات تحليلية دورية مبنية على المستجدات والأحداث والصفقات والزيارات الكبرى.';
 if(!entry||!(entry.months||[]).length){content.innerHTML='<div class="empty">لا توجد أشهر مؤرشفة في هذه السنة.</div>';return;}
 content.innerHTML='<div class="folder-grid">'+entry.months.map(m=>{
 return '<button class="folder" onclick="showMonthCards(\''+esc(year)+'\',\''+esc(m.month)+'\')"><div class="folder-icon">📂</div><div class="folder-title">'+esc(monthLabel(m.month))+'</div><div class="folder-meta">'+(m.cards||[]).length+' بطاقة محفوظة</div></button>';
@@ -184,7 +185,7 @@ function showMonthCards(year,month){
 currentView='cards';selectedYear=String(year);selectedMonth=String(month);setBreadcrumb('cards');
 const y=findYear(year),m=y&&(y.months||[]).find(x=>String(x.month)===String(month));
 pageTitle.textContent='بطاقات '+monthLabel(month)+' '+year;
-pageDescription.textContent=archiveType==='research'?'اختر بطاقة مستندة إلى منشور بحثي لقراءة التحليل.':archiveType==='monthly'?'اختر التقدير الشهري الشامل لقراءة التحليل.':'اختر تقديراً استراتيجياً مبنياً على مصدر إخباري.';
+pageDescription.textContent=archiveType==='research'?'اختر بطاقة مستندة إلى منشور بحثي لقراءة التحليل.':archiveType==='monthly'?'اختر التقدير الشهري الشامل لقراءة التحليل.':archiveType==='annual'?'اختر التقدير السنوي الشامل لقراءة التحليل.':'اختر تقديراً استراتيجياً مبنياً على مصدر إخباري.';
 if(!m||!(m.cards||[]).length){content.innerHTML='<div class="empty">لا توجد بطاقات محفوظة في هذا الشهر.</div>';return;}
 const cards=[...m.cards].sort((a,b)=>(b.date||'').localeCompare(a.date||'')||(b.title||'').localeCompare(a.title||''));
 content.innerHTML='<div class="cards-grid">'+cards.map((c,i)=>'<button class="card-link" onclick="openArchivedCard('+i+')"><div class="card-date">'+esc(dateLabel(c.date))+'</div><div class="card-period">'+(c.slot==='morning'?'التقدير الاستراتيجي الصباحي':c.slot==='evening'?'التقدير الاستراتيجي المسائي':esc(c.kind_label||'تقدير استراتيجي'))+'</div><div class="card-subtitle">'+esc(c.subject||c.title||'')+'</div></button>').join('')+'</div>';
@@ -214,11 +215,12 @@ content.innerHTML='<div class="error">تعذر فتح هذه البطاقة. أ�
 function renderCard(card){
 currentCardData=card;
 const isMonthly=archiveType==='monthly'||card.kind==='monthly_assessment';
+const isAnnual=archiveType==='annual'||card.kind==='annual_assessment';
 let html='<div class="export-tools"><button class="export-button" onclick="saveCardPdf()">حفظ البطاقة بصيغة PDF</button><button class="export-button word" onclick="saveCardWord()">تحميل البطاقة بصيغة Word</button></div>';
 html+='<div class="card-view">';
 html+='<div class="card-head"><h2>'+esc(card.title||'تقدير استراتيجي')+'</h2>'+(card.subject?'<h3 style="margin:8px 0;color:var(--blue);font-size:19px">'+esc(card.subject)+'</h3>':'')+'<div class="period">'+esc(dateLabel(card.date))+(card.region?' — '+esc(card.region):'')+'</div></div>';
 if(card.summary)html+='<p style="font-weight:bold;margin-bottom:22px">'+esc(card.summary)+'</p>';
-if(isMonthly&&card.coverage_note)html+='<p style="background:#f7f9fb;border-right:4px solid var(--gold);padding:10px 13px;margin:0 0 22px"><strong>ملاحظة حول التغطية:</strong> '+esc(card.coverage_note)+'</p>';
+if((isMonthly||isAnnual)&&card.coverage_note)html+='<p style="background:#f7f9fb;border-right:4px solid var(--gold);padding:10px 13px;margin:0 0 22px"><strong>ملاحظة حول التغطية:</strong> '+esc(card.coverage_note)+'</p>';
 (card.sections||[]).forEach(section=>{html+='<section class="section"><div class="section-title">'+esc(section.heading||'')+'</div>';if(Array.isArray(section.bullets)){html+='<ol class="monthly-bullets">'+section.bullets.map(point=>'<li>'+esc(String(point||'').replace(/\s*\[\d+\]/g,''))+'</li>').join('')+'</ol>';}else{html+='<div class="event-text" style="white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</div>';}html+='</section>';});
 html+='</div>';
 html+='<button class="back-button" onclick="showMonthCards(\''+esc(selectedYear)+'\',\''+esc(selectedMonth)+'\')">← العودة إلى بطاقات الشهر</button>';
@@ -232,9 +234,10 @@ function saveCardWord(){
 if(!currentCardData)return;
 const card=currentCardData;
 const isMonthly=archiveType==='monthly'||card.kind==='monthly_assessment';
+const isAnnual=archiveType==='annual'||card.kind==='annual_assessment';
 const sections=(card.sections||[]).map(section=>'<h2 style="color:#102b46;border-right:4px solid #d7a849;padding:4px 10px">'+esc(section.heading||'')+'</h2>'+(Array.isArray(section.bullets)?'<ol>'+section.bullets.map(point=>'<li style="line-height:2;margin:0 0 10px">'+esc(String(point||'').replace(/\s*\[\d+\]/g,''))+'</li>').join('')+'</ol>':'<p style="line-height:2;white-space:pre-line">'+esc((section.text||'').replace(/\s*\[\d+\]/g,''))+'</p>')).join('');
 const sources=(card.sources||[]).length?'<h2>المصادر</h2><ul>'+(card.sources||[]).map(s=>'<li>'+esc(s.title||s.url)+'<br>'+esc(s.url)+'</li>').join('')+'</ul>':'';
-const coverage=isMonthly&&card.coverage_note?'<p><b>ملاحظة حول التغطية:</b> '+esc(card.coverage_note)+'</p>':'';
+const coverage=(isMonthly||isAnnual)&&card.coverage_note?'<p><b>ملاحظة حول التغطية:</b> '+esc(card.coverage_note)+'</p>':'';
 const header='<h1 style="color:#102b46">'+esc(card.title||'البطاقة الاستراتيجية')+'</h1>'+(card.subject?'<h2>'+esc(card.subject)+'</h2>':'')+'<p style="color:#687887">'+esc(dateLabel(card.date))+(card.region?' — '+esc(card.region):'')+'</p><p><b>'+esc(card.summary||'')+'</b></p>';
 const documentHtml='<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>'+esc(card.title||'البطاقة الاستراتيجية')+'</title></head><body dir="rtl" style="font-family:Tahoma,Arial,sans-serif;color:#172535;line-height:1.8">'+header+coverage+sections+sources+'<p style="margin-top:24px;font-size:10pt;color:#687887">المرصد الإفريقي للأمن والدفاع</p></body></html>';
 const blob=new Blob(['\ufeff',documentHtml],{type:'application/msword;charset=utf-8'}),url=URL.createObjectURL(blob),link=document.createElement('a');
@@ -244,7 +247,7 @@ async function loadArchive(){
 const params=new URLSearchParams(window.location.search);
 const requestedType=params.get('type');
 const requestedCard=params.get('card');
-if(requestedType==='news'||requestedType==='research'||requestedType==='monthly'){
+if(requestedType==='news'||requestedType==='research'||requestedType==='monthly'||requestedType==='annual'){
 await openArchive(requestedType);
 if(requestedCard&&requestedType==='research'){
 const target=requestedCard;
@@ -274,7 +277,7 @@ loadArchive();
 async function refreshLiveData(){
 try{
 if(currentView==='root')return;
-const activeIndexUrl=(archiveType==='research'?researchIndexUrl:archiveType==='monthly'?monthlyIndexUrl:newsIndexUrl);
+const activeIndexUrl=(archiveType==='research'?researchIndexUrl:archiveType==='monthly'?monthlyIndexUrl:archiveType==='annual'?annualIndexUrl:newsIndexUrl);
 const response=await fetch(activeIndexUrl+'?t='+Date.now(),{cache:'no-store'});
 if(!response.ok)return;
 const freshIndex=await response.json();
