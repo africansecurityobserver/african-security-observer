@@ -342,9 +342,8 @@ def main():
     if sections[8].get("bullets") is not None:
         raise RuntimeError("The final section must use two prose paragraphs, not bullets.")
     for paragraph in paragraphs:
-        sentence_count = len([x for x in re.split(r"(?<=[.!؟])\s+", paragraph) if x.strip()])
-        if sentence_count < 3:
-            raise RuntimeError("Each final paragraph must contain a developed analytical conclusion.")
+        if len(paragraph.split()) < 30:
+            raise RuntimeError("Each final paragraph must contain a developed analytical conclusion of at least 30 words.")
     summary = clean(output.get("summary"))
     if len(summary.split()) < 120:
         # Recover a short model summary from the validated analytical bullets instead
