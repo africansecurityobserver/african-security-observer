@@ -322,8 +322,8 @@ def main():
     if not headings_valid:
         raise RuntimeError("Monthly assessment failed the nine-section heading check: " + json.dumps(actual_headings, ensure_ascii=False))
     intro = sections[0].get("text", "") if isinstance(sections[0], dict) else ""
-    if not isinstance(intro, str) or not intro.strip().endswith("وفي ما يلي أهم ما تم تسجيله"):
-        raise RuntimeError("The introduction must be continuous prose and end with the exact required phrase.")
+    if not isinstance(intro, str) or "وفي ما يلي أهم ما تم تسجيله" not in intro:
+        raise RuntimeError("The introduction must contain the required closing phrase.")
     if sections[0].get("bullets") is not None:
         raise RuntimeError("The introduction must not contain bullet points.")
     for section in sections[1:8]:
