@@ -197,7 +197,7 @@ def add_to_index(card):
 
 
 def build_prompt(first, last, news):
-    news_block = "\\n".join(
+    news_block = "\n".join(
         f"- [{item.get('published')}] [{item.get('region')}] {item.get('title')} — "
         f"{item.get('summary', '')[:650]} (المصدر: {item.get('source')}; الرابط: {item.get('url')})"
         for item in news
