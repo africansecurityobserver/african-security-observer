@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:56+01:00",
+  "updated": "2026-12-03T01:34+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -818,6 +818,19 @@
       "title_ar": "كيف يعيد الجيش هيكلة قطاع الذهب في مصر بالقوة - مؤسسة العلوم والسياسة"
     },
     {
+      "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
+      "center_short": "IPSS Addis Ababa",
+      "title": "Global Powers in the Horn of Africa: Evolving Engagements and Security Implications - ipss-addis.org",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWG90Y0tlZUw5bEpPVm9EbGZ1QkNrRnhsUzY3ZGJEMzRheHp2M05nenBTcnZfLVdLMmVuTnZWOTBKaVZKajVJSzU4dDNYRVRiOUw2Q3N6YzRlX2owd3E0ekdmblBnanJ2S3hmVklxR1pZSk10SEtzYkpRU01pWEVlSDJ2TG9tVkZmLWJ4QXZxNnpVNE5sYURVOUplczZreldRd0xXUDVkV0hGeW1Dd3l2SnFn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-02T20:45+01:00",
+      "date": "2026-12-02",
+      "source": "ipss-addis.org",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQWG90Y0tlZUw5bEpPVm9EbGZ1QkNrRnhsUzY3ZGJEMzRheHp2M05nenBTcnZfLVdLMmVuTnZWOTBKaVZKajVJSzU4dDNYRVRiOUw2Q3N6YzRlX2owd3E0ekdmblBnanJ2S3hmVklxR1pZSk10SEtzYkpRU01pWEVlSDJ2TG9tVkZmLWJ4QXZxNnpVNE5sYURVOUplczZreldRd0xXUDVkV0hGeW1Dd3l2SnFn?oc=5\" target=\"_blank\">Global Powers in the Horn of Africa: Evolving Engagements and Security Implications</a> <font color=\"#6f6f6f\">ipss-addis.org</font>",
+      "center_site": "https://ipss-addis.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
       "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
       "center_short": "SWP",
       "title": "South Africa’s Local Elections: Bending Towards the Centre - Stiftung Wissenschaft und Politik (SWP)",
@@ -1152,20 +1165,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "هل سيعمل مجلس الأمن الأوروبي؟ ربما لا - معهد الدراسات الدفاعية (DIIS)"
-    },
-    {
-      "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
-      "center_short": "IPSS Addis Ababa",
-      "title": "The Research Conference on Conflict Resolution in Eastern Africa will take place on November 16, 2026 - ipss-addis.org",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rcTRqQXpyWGpGZGhnVGdYc3JBa3Zsa0xOWlRTQTM0ODRyb0RPaUN3X1dhSEJJeDR1Wmc3eFFpc2NUSFBNTFkta01lS0k4Vl9QXzY3UlNleHV0NFIxVFpuZXBoLWV0SE95eFJvNTB6YmR0c1pNSlE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-16T09:00+01:00",
-      "date": "2026-11-16",
-      "source": "ipss-addis.org",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9rcTRqQXpyWGpGZGhnVGdYc3JBa3Zsa0xOWlRTQTM0ODRyb0RPaUN3X1dhSEJJeDR1Wmc3eFFpc2NUSFBNTFkta01lS0k4Vl9QXzY3UlNleHV0NFIxVFpuZXBoLWV0SE95eFJvNTB6YmR0c1pNSlE?oc=5\" target=\"_blank\">The Research Conference on Conflict Resolution in Eastern Africa will take place on November 16, 2026</a> <font color=\"#6f6f6f\">ipss-addis.org</font>",
-      "center_site": "https://ipss-addis.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "سيعقد مؤتمر البحوث المعني بحل النزاعات في شرق أفريقيا في 16 نوفمبر 2026 - ipss-addis.org"
     },
     {
       "center": "مركز الأمن الأمريكي الجديد (CNAS)",
