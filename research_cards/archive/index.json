@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:46:59+01:00",
+  "updated": "2026-12-03T21:18:40+01:00",
   "years": [
     {
       "year": "2026",
@@ -34,6 +34,16 @@
               "path": "2026-11/20261126_f6e7185af565.json",
               "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
               "source_title": "When Peacekeeping Ends Without Peace: What the Closure of MINURSO Means for the Future of UN Conflict Management",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-11-24",
+              "title": "إلى أي مدى ستنتشر الحرب في أوكرانيا؟ كييف تستهدف السفن الروسية في ليبيا",
+              "subject": "إلى أي مدى ستنتشر الحرب في أوكرانيا؟ كييف تستهدف السفن الروسية في ليبيا",
+              "path": "2026-11/20261124_1dd9396f030b.json",
+              "center": "معهد هدسون",
+              "source_title": "How Far Will Ukraine War Spread? Kyiv Targets Russian Vessels in Libya",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
