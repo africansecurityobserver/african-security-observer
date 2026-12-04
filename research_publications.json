@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:14+01:00",
+  "updated": "2026-12-04T15:01+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -688,7 +688,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkZMaFkwTEtsQ0lvMVlWWlV5MlFQNEQ3Y29zTXhVMGtPYndqV1Voa2N2bWtFWWVkWE4zb1p4VG01QlN1X0txZHpzMXV1bmw5SUROQmhOZEh1MkdSVWRCNnNyd0sxb1d0WkhubDkzdHZVOEZKckN4Z04xbW40R01XMzFvMDlwdFZFOVREb3RhZWFuQU55UGhzbQ?oc=5\" target=\"_blank\">Without UN observers, Western Sahara risks military escalation</a> <font color=\"#6f6f6f\">ISS Africa</font>",
       "center_site": "https://issafrica.org/",
       "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة"
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "بدون مراقبي الأمم المتحدة، يواجه الصحراء الغربية خطر التصعيد العسكري - معهد الدراسات الأمنية في أفريقيا"
     },
     {
       "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
@@ -827,7 +828,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1RNd2VMRkh2QnRDTWVyeXJEbFBNRldyTlMzRWpBM29HSXU3MmxVRFZYNk51aWdsZmFIMEFDX3Z1dkt4d2g2TEtNRl9MbzhOOG9uVGk5VC1aa21SNmVZSERjclNjUGozaEtKMzVJcVhvN09sTHpka2R5Y3FWbHdUOTVEZ2ItSzhkaUtWY2xBdFd0NTAtWmRXR2NlWTBWU1g0WUZTVEtoUElRYkpNQTdwb1NVeEY3YmM?oc=5\" target=\"_blank\">Five ways European defense has changed since Russia’s invasion of Ukraine</a> <font color=\"#6f6f6f\">Atlantic Council</font>",
       "center_site": "https://atlanticcouncil.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "خمس طرق تغير بها الدفاع الأوروبي منذ غزو روسيا لأوكرانيا - المجلس الأطلسي"
     },
     {
       "center": "معهد هدسون",
@@ -840,7 +842,22 @@
       "description": "<span>European Security Risks and War Escalation</span> <span><span>bbert@hudson.org</span></span> <span><time datetime=\"2026-12-03T13:08:41-05:00\" title=\"Thursday, December 3, 2026 - 13:08\">Thu, 12/03/2026 - 13:08</time> </span> <div class=\"hud-layout__short-form-article-hero hero hero--article-short hero--half-image-right\"> <div class=\"hero__inner\"> <div class=\"hero__content\"> <div class=\"layout__region layout__region--content-top hero__content-top\"> <div class=\"block block-layout-builder bloc",
       "center_site": "https://hudson.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "مخاطر الأمن الأوروبي وتصعيد الحرب"
+    },
+    {
+      "center": "مؤسسة كارنيغي للسلام الدولي",
+      "center_short": "Carnegie Endowment",
+      "title": "Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure - Carnegie Endowment for International Peace",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-03T18:28+01:00",
+      "date": "2026-12-03",
+      "source": "Carnegie Endowment for International Peace",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5\" target=\"_blank\">Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure</a> <font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+      "center_site": "https://carnegieendowment.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "تحمل الأحمال: أجندة المرونة لاستخدام الذكاء الاصطناعي في البنية التحتية الحيوية - مؤسسة كارنيغي للسلام الدولي"
     },
     {
       "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
@@ -853,7 +870,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQWG90Y0tlZUw5bEpPVm9EbGZ1QkNrRnhsUzY3ZGJEMzRheHp2M05nenBTcnZfLVdLMmVuTnZWOTBKaVZKajVJSzU4dDNYRVRiOUw2Q3N6YzRlX2owd3E0ekdmblBnanJ2S3hmVklxR1pZSk10SEtzYkpRU01pWEVlSDJ2TG9tVkZmLWJ4QXZxNnpVNE5sYURVOUplczZreldRd0xXUDVkV0hGeW1Dd3l2SnFn?oc=5\" target=\"_blank\">Global Powers in the Horn of Africa: Evolving Engagements and Security Implications</a> <font color=\"#6f6f6f\">ipss-addis.org</font>",
       "center_site": "https://ipss-addis.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "القوى العالمية في منطقة القرن الأفريقي: المشاركات المتطورة والآثار الأمنية - ipss-addis.org"
     },
     {
       "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
@@ -882,6 +900,20 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الاستعداد لعام 2030: هل نسير في الاتجاه الصحيح؟"
+    },
+    {
+      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "center_short": "FIIA",
+      "title": "The future of US military presence in Europe and implications for NATO: A conversation with the Honorable Kathleen Hicks, former US Deputy Secretary of Defense - FIIA - Finnish Institute of International Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42N0FWYjRFOWlkRk5rVEFlRkdKTk5NZUFSZTc3Q2NaY1JrLU9aQXZEcnBvMUhQdWs3MGptTWdNeVlQRFE2X0JtcXJlbE1heFN5a2pJSlFyQmZ1QTBoeDZrZ3lGN19qMGVv?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-01T09:00+01:00",
+      "date": "2026-12-01",
+      "source": "FIIA - Finnish Institute of International Affairs",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE42N0FWYjRFOWlkRk5rVEFlRkdKTk5NZUFSZTc3Q2NaY1JrLU9aQXZEcnBvMUhQdWs3MGptTWdNeVlQRFE2X0JtcXJlbE1heFN5a2pJSlFyQmZ1QTBoeDZrZ3lGN19qMGVv?oc=5\" target=\"_blank\">The future of US military presence in Europe and implications for NATO: A conversation with the Honorable Kathleen Hicks, former US Deputy Secretary of Defense</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
+      "center_site": "https://fiia.fi/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "مستقبل الوجود العسكري الأمريكي في أوروبا والآثار المترتبة على حلف شمال الأطلسي: حوار مع معالي كاثلين هيكس، نائبة وزير الدفاع الأمريكي السابق - معهد الشؤون الخارجية الفنلندي (FIIA)"
     },
     {
       "center": "معهد كوينسي للحكم المسؤول",
@@ -952,20 +984,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الصواريخ الروسية في بولندا: أين يرسم حلف شمال الأطلسي الخط الفاصل؟ - ACLED"
-    },
-    {
-      "center": "مؤسسة كارنيغي للسلام الدولي",
-      "center_short": "Carnegie Endowment",
-      "title": "The Military Exercise Remaking European Security - Carnegie Endowment for International Peace",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVtTG9uZkxUOG1DQl9KbHoyX3dXWDR4aFpCczRFWkFMcmxTV1dlUmVfZUhxUXFwMDl4NGlCTXpLc19HT1VIalJMT3JhRkdla0lRTzUyTVJBYWU3UUR0dlhyVUozbGpOR1Z2YkxIMXJsOVFtY1VVa0NBR0lCeWRZa2xtU21NSGlidW9jdjAyampJeXlVdzdOaE1LdzBvdzlvWjU3M2ltaVRKbEo0Snkw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-25T00:57+01:00",
-      "date": "2026-11-25",
-      "source": "Carnegie Endowment for International Peace",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVtTG9uZkxUOG1DQl9KbHoyX3dXWDR4aFpCczRFWkFMcmxTV1dlUmVfZUhxUXFwMDl4NGlCTXpLc19HT1VIalJMT3JhRkdla0lRTzUyTVJBYWU3UUR0dlhyVUozbGpOR1Z2YkxIMXJsOVFtY1VVa0NBR0lCeWRZa2xtU21NSGlidW9jdjAyampJeXlVdzdOaE1LdzBvdzlvWjU3M2ltaVRKbEo0Snkw?oc=5\" target=\"_blank\">The Military Exercise Remaking European Security</a> <font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
-      "center_site": "https://carnegieendowment.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "التمرين العسكري لإعادة تشكيل الأمن الأوروبي - مؤسسة كارنيغي للسلام الدولي"
     },
     {
       "center": "مركز أبحاث السياسة الخارجية النمساوي (oiip)",
@@ -1400,20 +1418,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "كيف هيمنت شركة غير معروفة على تجارة نفط الخليج الفارسي"
-    },
-    {
-      "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
-      "center_short": "ECFR",
-      "title": "Western Sahara miscalculation: How Europe can stop a war in North Africa - European Council on Foreign Relations",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNemt1YkU0bUsxaU9Ma0lhcVNZRmNvbkhrODA3QWZ2RkpDRDR0NVZUaE5sUDd5Nml3OGJYa0wtWDd3X1p5czhBdmU0VklIMlpoMXFMR295cFczM081T2RqMXNOc1hadHNxLXpaYnVpSnUwdjBuMFlFcFpFM3V6cWE5TWxtblRJeEF6c2lvM0ZLVTV4dkFUM0lpQUwxUDJnV2ZsVEHSAaIBQVVfeXFMTXprdWJFNG1LMWlPTGtJYXFTWUZjb25IazgwN0FmdkZKQ0Q0dDVWVGhObFA3eTZpdzhiWGtMLVg3d19aeXM4QXZlNFZJSDJaaDFxTEdveXBXMzNPNU9kajFzTnNYWnRzcS16WmJ1aUp1MHYwbjBZRXBaRTN1enFhOU1sbW5USXhBenNpbzNGS1U1eHZBVDNJaUFMMVAyZ1dmbFRB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-04T09:48+01:00",
-      "date": "2026-11-04",
-      "source": "European Council on Foreign Relations",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNemt1YkU0bUsxaU9Ma0lhcVNZRmNvbkhrODA3QWZ2RkpDRDR0NVZUaE5sUDd5Nml3OGJYa0wtWDd3X1p5czhBdmU0VklIMlpoMXFMR295cFczM081T2RqMXNOc1hadHNxLXpaYnVpSnUwdjBuMFlFcFpFM3V6cWE5TWxtblRJeEF6c2lvM0ZLVTV4dkFUM0lpQUwxUDJnV2ZsVEHSAaIBQVVfeXFMTXprdWJFNG1LMWlPTGtJYXFTWUZjb25IazgwN0FmdkZKQ0Q0dDVWVGhObFA3eTZpdzhiWGtMLVg3d19aeXM4QXZlNFZJSDJaaDFxTEdveXBXMzNPNU9kajFzTnNYWnRzcS16WmJ1aUp1MHYwbjBZRXBaRTN1enFhOU1sbW5USXhBenNpbzNGS1U1eHZBVDNJaUFMMVAyZ1dmbFRB?oc=5\" tar",
-      "center_site": "https://ecfr.eu/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "سوء تقدير الصحراء الغربية: كيف يمكن لأوروبا وقف الحرب في شمال أفريقيا - المجلس الأوروبي للعلاقات الخارجية"
     }
   ]
 }
