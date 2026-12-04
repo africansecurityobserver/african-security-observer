@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T01:34+01:00",
+  "updated": "2026-12-04T04:14+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -678,6 +678,19 @@
       "title_ar": "الجزائر والحرب الأمريكية الإسرائيلية ضد إيران - مبادرة الإصلاح العربي"
     },
     {
+      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
+      "center_short": "ISS Africa",
+      "title": "Without UN observers, Western Sahara risks military escalation - ISS Africa",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkZMaFkwTEtsQ0lvMVlWWlV5MlFQNEQ3Y29zTXhVMGtPYndqV1Voa2N2bWtFWWVkWE4zb1p4VG01QlN1X0txZHpzMXV1bmw5SUROQmhOZEh1MkdSVWRCNnNyd0sxb1d0WkhubDkzdHZVOEZKckN4Z04xbW40R01XMzFvMDlwdFZFOVREb3RhZWFuQU55UGhzbQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-03T20:16+01:00",
+      "date": "2026-12-03",
+      "source": "ISS Africa",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkZMaFkwTEtsQ0lvMVlWWlV5MlFQNEQ3Y29zTXhVMGtPYndqV1Voa2N2bWtFWWVkWE4zb1p4VG01QlN1X0txZHpzMXV1bmw5SUROQmhOZEh1MkdSVWRCNnNyd0sxb1d0WkhubDkzdHZVOEZKckN4Z04xbW40R01XMzFvMDlwdFZFOVREb3RhZWFuQU55UGhzbQ?oc=5\" target=\"_blank\">Without UN observers, Western Sahara risks military escalation</a> <font color=\"#6f6f6f\">ISS Africa</font>",
+      "center_site": "https://issafrica.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة"
+    },
+    {
       "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
       "center_short": "UNIDIR",
       "title": "Enhancing Oversight of Firearms Provided to West African Civilian Auxiliary Security Groups - UNIDIR",
@@ -718,20 +731,6 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "عندما تنتهي عمليات حفظ السلام دون تحقيق السلام: ما الذي تعنيه إنهاء بعثة الأمم المتحدة للاستفتاء في الصحراء الغربية (المينورسو) لمستقبل إدارة النزاعات في الأمم المتحدة"
-    },
-    {
-      "center": "المجلس الأطلسي",
-      "center_short": "Atlantic Council",
-      "title": "Upheaval in the Greater North African Security Complex demands a new transatlantic policy approach - Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdkMwdVJyVVF2bW0wWGdNb3VMOXdlTDkzekRFdXduT21lQ18wcHY1S05scDdTZXA1RnNUV1R1QzRTbW82V2Y0Y2ZDSEZBbDhiZXpWVEttOTdiYkU5aC0zdWdPaWljNEFSSnByenBzejd1WWdQaU9MZFNfSzlKZVBBZGU5Q1RSNDZyRHdDZ3NqSXVHVUM2dmh6TmU0V29yVHhIRkZjdzhZNmh1RjNYYlg2NEZrRU5GNGwtRjBOQXhfOEVoSzhYdmgtUG5Db0ZoR0lwUkQtclBITXMyY0xHTHpTVU93?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-18T22:06+01:00",
-      "date": "2026-11-18",
-      "source": "Atlantic Council",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdkMwdVJyVVF2bW0wWGdNb3VMOXdlTDkzekRFdXduT21lQ18wcHY1S05scDdTZXA1RnNUV1R1QzRTbW82V2Y0Y2ZDSEZBbDhiZXpWVEttOTdiYkU5aC0zdWdPaWljNEFSSnByenBzejd1WWdQaU9MZFNfSzlKZVBBZGU5Q1RSNDZyRHdDZ3NqSXVHVUM2dmh6TmU0V29yVHhIRkZjdzhZNmh1RjNYYlg2NEZrRU5GNGwtRjBOQXhfOEVoSzhYdmgtUG5Db0ZoR0lwUkQtclBITXMyY0xHTHpTVU93?oc=5\" target=\"_blank\">Upheaval in the Greater North African Security Complex demands a new transatlantic policy approach</a> <font color=\"#6f6f6f",
-      "center_site": "https://atlanticcouncil.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "الاضطرابات في مجمع أمن شمال أفريقيا الكبير تتطلب نهجًا سياسيًا جديدًا عبر الأطلسي - مجلس الأطلسي"
     },
     {
       "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
@@ -818,6 +817,32 @@
       "title_ar": "كيف يعيد الجيش هيكلة قطاع الذهب في مصر بالقوة - مؤسسة العلوم والسياسة"
     },
     {
+      "center": "المجلس الأطلسي",
+      "center_short": "Atlantic Council",
+      "title": "Five ways European defense has changed since Russia’s invasion of Ukraine - Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1RNd2VMRkh2QnRDTWVyeXJEbFBNRldyTlMzRWpBM29HSXU3MmxVRFZYNk51aWdsZmFIMEFDX3Z1dkt4d2g2TEtNRl9MbzhOOG9uVGk5VC1aa21SNmVZSERjclNjUGozaEtKMzVJcVhvN09sTHpka2R5Y3FWbHdUOTVEZ2ItSzhkaUtWY2xBdFd0NTAtWmRXR2NlWTBWU1g0WUZTVEtoUElRYkpNQTdwb1NVeEY3YmM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-03T21:18+01:00",
+      "date": "2026-12-03",
+      "source": "Atlantic Council",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1RNd2VMRkh2QnRDTWVyeXJEbFBNRldyTlMzRWpBM29HSXU3MmxVRFZYNk51aWdsZmFIMEFDX3Z1dkt4d2g2TEtNRl9MbzhOOG9uVGk5VC1aa21SNmVZSERjclNjUGozaEtKMzVJcVhvN09sTHpka2R5Y3FWbHdUOTVEZ2ItSzhkaUtWY2xBdFd0NTAtWmRXR2NlWTBWU1g0WUZTVEtoUElRYkpNQTdwb1NVeEY3YmM?oc=5\" target=\"_blank\">Five ways European defense has changed since Russia’s invasion of Ukraine</a> <font color=\"#6f6f6f\">Atlantic Council</font>",
+      "center_site": "https://atlanticcouncil.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
+      "center": "معهد هدسون",
+      "center_short": "Hudson Institute",
+      "title": "European Security Risks and War Escalation",
+      "url": "https://www.hudson.org/national-security-defense/european-security-risks-war-escalation-mary-kissel",
+      "published": "2026-12-03T19:08+01:00",
+      "date": "2026-12-03",
+      "source": "Hudson Institute",
+      "description": "<span>European Security Risks and War Escalation</span> <span><span>bbert@hudson.org</span></span> <span><time datetime=\"2026-12-03T13:08:41-05:00\" title=\"Thursday, December 3, 2026 - 13:08\">Thu, 12/03/2026 - 13:08</time> </span> <div class=\"hud-layout__short-form-article-hero hero hero--article-short hero--half-image-right\"> <div class=\"hero__inner\"> <div class=\"hero__content\"> <div class=\"layout__region layout__region--content-top hero__content-top\"> <div class=\"block block-layout-builder bloc",
+      "center_site": "https://hudson.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
       "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
       "center_short": "IPSS Addis Ababa",
       "title": "Global Powers in the Horn of Africa: Evolving Engagements and Security Implications - ipss-addis.org",
@@ -857,20 +882,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الاستعداد لعام 2030: هل نسير في الاتجاه الصحيح؟"
-    },
-    {
-      "center": "معهد هدسون",
-      "center_short": "Hudson Institute",
-      "title": "Stronger Defense Ties Will Benefit Both NATO and Gulf",
-      "url": "https://www.hudson.org/national-security-defense/stronger-defense-ties-will-benefit-both-nato-gulf-luke-coffey",
-      "published": "2026-11-30T16:52+01:00",
-      "date": "2026-11-30",
-      "source": "Hudson Institute",
-      "description": "<span>Stronger Defense Ties Will Benefit Both NATO and Gulf</span> <span><span>bbert@hudson.org</span></span> <span><time datetime=\"2026-11-30T10:52:47-05:00\" title=\"Monday, November 30, 2026 - 10:52\">Mon, 11/30/2026 - 10:52</time> </span> <div class=\"hud-layout__short-form-article-hero hero hero--article-short hero--half-image-right\"> <div class=\"hero__inner\"> <div class=\"hero__content\"> <div class=\"layout__region layout__region--content-top hero__content-top\"> <div class=\"block block-layout-bu",
-      "center_site": "https://hudson.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "العلاقات الدفاعية الأقوى ستفيد كلًا من الناتو ودول الخليج"
     },
     {
       "center": "معهد كوينسي للحكم المسؤول",
@@ -913,20 +924,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "ورشة عمل حول التقنيات الناشئة والتحويلية التي يمكن أن تعزز الدفاع الأوروبي والنمو الاقتصادي والأهمية - معهد الاتحاد الأوروبي للدراسات الأمنية |"
-    },
-    {
-      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
-      "center_short": "ISS Africa",
-      "title": "Crowded waters: can Southern Africa steer Mozambique Channel security? - ISS Africa",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWE5sLTZteTR2eTZlNkZwNDJBNll4M0ZNWG1OZWIwR2N3cGJnLWhVXzBhMHBpdXV1V18yaG9MMVo2VENRZ2E1VGJqeEpINzRLM2VfSzFGQjFFY242a2dmSE5IUVhIMEMxUF9fY3lxdy0wcFBuVjVlWGR6aFVScWxpM1NPNDdFdUJNaDgwM3RRazV3U2ZKWmdpRVNhUmFINmVYQUE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-27T10:20+01:00",
-      "date": "2026-11-27",
-      "source": "ISS Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPWE5sLTZteTR2eTZlNkZwNDJBNll4M0ZNWG1OZWIwR2N3cGJnLWhVXzBhMHBpdXV1V18yaG9MMVo2VENRZ2E1VGJqeEpINzRLM2VfSzFGQjFFY242a2dmSE5IUVhIMEMxUF9fY3lxdy0wcFBuVjVlWGR6aFVScWxpM1NPNDdFdUJNaDgwM3RRazV3U2ZKWmdpRVNhUmFINmVYQUE?oc=5\" target=\"_blank\">Crowded waters: can Southern Africa steer Mozambique Channel security?</a> <font color=\"#6f6f6f\">ISS Africa</font>",
-      "center_site": "https://issafrica.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "المياه المزدحمة: هل يمكن لجنوب أفريقيا توجيه أمن قناة موزمبيق؟ - معهد دراسات الأمن في أفريقيا"
     },
     {
       "center": "مركز الجزيرة للدراسات",
