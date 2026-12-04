@@ -1,12 +1,37 @@
 {
-  "updated": "2026-12-03T21:18:40+01:00",
+  "updated": "2026-12-04T14:40:33+01:00",
   "years": [
     {
       "year": "2026",
       "months": [
         {
+          "month": "12",
+          "cards": [
+            {
+              "date": "2026-12-03",
+              "title": "Without UN observers, Western Sahara risks military escalation - ISS Africa",
+              "subject": "Without UN observers, Western Sahara risks military escalation - ISS Africa",
+              "path": "2026-12/20261203_a63d69fb2859.json",
+              "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
+              "source_title": "Without UN observers, Western Sahara risks military escalation - ISS Africa",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            }
+          ]
+        },
+        {
           "month": "11",
           "cards": [
+            {
+              "date": "2026-11-30",
+              "title": "تعزيز الرقابة على الأسلحة النارية المقدمة إلى الجماعات الأمنية المدنية المساعدة في غرب أفريقيا - معهد الأمم المتحدة لبحوث نزع السلاح (UNIDIR)",
+              "subject": "تعزيز الرقابة على الأسلحة النارية المقدمة إلى الجماعات الأمنية المدنية المساعدة في غرب أفريقيا - معهد الأمم المتحدة لبحوث نزع السلاح (UNIDIR)",
+              "path": "2026-11/20261130_e3883120b9c0.json",
+              "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
+              "source_title": "Enhancing Oversight of Firearms Provided to West African Civilian Auxiliary Security Groups - UNIDIR",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
             {
               "date": "2026-11-30",
               "title": "العلاقات الدفاعية الأقوى ستفيد كلًا من الناتو ودول الخليج",
@@ -44,6 +69,16 @@
               "path": "2026-11/20261124_1dd9396f030b.json",
               "center": "معهد هدسون",
               "source_title": "How Far Will Ukraine War Spread? Kyiv Targets Russian Vessels in Libya",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "آخر الأخبار – عدم الاستقرار في ليبيا | Global Conflict Tracker - مجلس العلاقات الخارجية",
+              "subject": "آخر الأخبار – عدم الاستقرار في ليبيا | Global Conflict Tracker - مجلس العلاقات الخارجية",
+              "path": "2026-11/20261123_91dc9a3c758a.json",
+              "center": "مجلس العلاقات الخارجية",
+              "source_title": "Latest News – Instability in Libya | Global Conflict Tracker - Council on Foreign Relations",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
