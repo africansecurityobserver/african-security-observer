@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:04:11.877326+00:00",
+  "updated": "2026-12-05T10:43:51.088430+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -12533,37 +12533,18 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 05/12/2026",
-      "generated_at": "2026-12-05T10:03:51.415357+01:00",
-      "source_fingerprint": "d658ca19e07b29bc5f315f9b172e0611131a3a59580bff081b477f95b3d74635",
-      "source_news_count": 97,
+      "generated_at": "2026-12-05T11:43:37.698476+01:00",
+      "source_fingerprint": "11c9997c3928dfeb55bb44df19199da769857eccf06a2a77225e6314e4ff88b4",
+      "source_news_count": 116,
       "candidate_audit_attempt_date": "2026-12-05",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "d658ca19e07b29bc5f315f9b172e0611131a3a59580bff081b477f95b3d74635",
+      "candidate_audit_fingerprint": "11c9997c3928dfeb55bb44df19199da769857eccf06a2a77225e6314e4ff88b4",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "d658ca19e07b29bc5f315f9b172e0611131a3a59580bff081b477f95b3d74635",
-      "event_enrichment_completed": true,
-      "event_enrichment_sources": [
-        {
-          "country": "السعودية",
-          "event": "أعلن التحالف الذي تقوده السعودية اعتراض وتدمير صاروخ باليستي أطلقته جماعة الحوثي باتجاه منطقة الرياض.",
-          "sources": [
-            {
-              "title": "السعودية تعلن تدمير صاروخ باليستي أطلقه الحوثيون باتجاه الرياض - صدى البلد",
-              "source": "صدى البلد",
-              "published": "Sat, 05 Dec 2026 08:32:00 GMT",
-              "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LU0xUaWlzcEU4S1E4SU5iZE1ETmszR2M4RldHdG9fZTlEZWJDYzJMV25aZjR6Q1RiMXJqRkhFSzNTNXM4VFJn?oc=5&hl=en-US&gl=US&ceid=US:en"
-            },
-            {
-              "title": "التحالف بقيادة السعودية يعلن اعتراض صاروخ باليستي ومسيّرة أُطلقا باتجاه الرياض - القدس العربي",
-              "source": "القدس العربي",
-              "published": "Sat, 05 Dec 2026 02:18:32 GMT",
-              "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOZkpfVEV1eWlndmh2YWZOb0hyak9GZzV6Qk5CTkRSTXpsVU9MT3VqTXB4S0I2MDFVVUREOE5OYnJWUm9RdUhBcndyM0JfMEJQeURYeGhTaFl6UUFOb1lLd0RHLUI4eEgzMF93T3lxamRQNnZpcWVuZEd1dk9ZLVdCcUh2TVExeERiQTlkalo5aEtIeGNIQ0lzeXp2ak5zVWE1NWZQTy12bXQ0Sm5fX0NMTnZhZmw5YjZyeExtZ2l4OVMwUnZXR1ZPTVdLeXhYWDVpZlFqSVRyRGFmczNQblNUWms5a0pvMVQ2RzlrMUVDeHJUSkJIbGFNbEdaNFBTMHFCVFlWdVlOekc5TU1ITW0wRUR2WHRBaEo3ZWFaQ0pfNHFzd1ZKRU42ZUdxenB1MlRoZ0c0MkhHWFhHbVlvZmxkM3F6Zkc0Zw?oc=5&hl=en-US&gl=US&ceid=US:en"
-            }
-          ]
-        }
-      ],
+      "event_enrichment_fingerprint": "11c9997c3928dfeb55bb44df19199da769857eccf06a2a77225e6314e4ff88b4",
+      "event_enrichment_completed": false,
+      "event_enrichment_sources": [],
       "sections": [
         {
           "id": "libya",
@@ -12605,7 +12586,7 @@
           "events": [
             {
               "country": "السودان",
-              "text": "قُتل 15 مدنياً من ثلاث أسر حرقاً في هجوم بطائرة مسيّرة نفذته قوات الدعم السريع شمالي مدينة الدمازين."
+              "text": "أسفر هجوم بطائرة مسيّرة نفذته قوات الدعم السريع شمالي مدينة الدمازين عن مقتل 15 مدنياً من ثلاث أسر حرقاً."
             },
             {
               "country": "السودان",
@@ -12661,6 +12642,10 @@
             {
               "country": "سوريا",
               "text": "تواصل إسرائيل شق طريق عسكري محصّن بمحاذاة الحدود في محافظة القنيطرة ضمن مشروع لترسيخ الوجود العسكري في جنوب سوريا."
+            },
+            {
+              "country": "لبنان",
+              "text": "حذر خبراء وعسكريون من خطر الفراغ الأمني الذي قد تخلّفه قوات اليونيفيل في جنوب لبنان، وسط مخاوف من تصعيد محتمل وطرح أفكار حول مقترحات بديلة للرقابة."
             }
           ]
         },
