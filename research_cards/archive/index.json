@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:41:55+01:00",
+  "updated": "2026-12-05T10:45:38+01:00",
   "years": [
     {
       "year": "2026",
@@ -89,6 +89,16 @@
               "path": "2026-11/20261123_91dc9a3c758a.json",
               "center": "مجلس العلاقات الخارجية",
               "source_title": "Latest News – Instability in Libya | Global Conflict Tracker - Council on Foreign Relations",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-11-18",
+              "title": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة",
+              "subject": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة",
+              "path": "2026-11/20261118_88c4df4e8ab6.json",
+              "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
+              "source_title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel - Stiftung Wissenschaft und Politik",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
