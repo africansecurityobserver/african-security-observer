@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T05:24+01:00",
+  "updated": "2026-12-05T15:25+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 57,
+  "count": 55,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -748,6 +748,20 @@
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة"
     },
     {
+      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
+      "center_short": "SWP",
+      "title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel - Stiftung Wissenschaft und Politik (SWP)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEJJbC1ScjZZYXFjal9OSEtheWhSN2pTWTlwUFMzUHJEMXRiOWt4QWVESEJocVlWVmI2TV9GdFRiOXRGNDdiRzR3Xzc0QmZBV1VGZFc2VDhmV2lZcXdhX19FQUVJVXdfZWtNWldJNnZCdXk5cnVSRS1OZHJsUnk2MUxHSFMzNDQ?oc=5",
+      "published": "2026-11-18T09:00+01:00",
+      "date": "2026-11-18",
+      "source": "Stiftung Wissenschaft und Politik (SWP)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEJJbC1ScjZZYXFjal9OSEtheWhSN2pTWTlwUFMzUHJEMXRiOWt4QWVESEJocVlWVmI2TV9GdFRiOXRGNDdiRzR3Xzc0QmZBV1VGZFc2VDhmV2lZcXdhX19FQUVJVXdfZWtNWldJNnZCdXk5cnVSRS1OZHJsUnk2MUxHSFMzNDQ?oc=5\" target=\"_blank\">Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik (SWP)</font>",
+      "center_site": "https://swp-berlin.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
+    },
+    {
       "center": "مؤسسة كونراد أديناور",
       "center_short": "Konrad Adenauer Stiftung",
       "title": "Events - Regional Programme Security Policy for West Africa - Sahel - Konrad-Adenauer-Stiftung",
@@ -802,20 +816,6 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "مجالس الحكم العسكري في منطقة الساحل والمزيد من تراجع الشراكات الأمنية الغربية - المعهد الدولي للدراسات الاستراتيجية"
-    },
-    {
-      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
-      "center_short": "SWP",
-      "title": "How the Military Is Restructuring Egypt’s Gold Sector Through Force - Stiftung Wissenschaft und Politik",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWI2d1F5emZ3ZUk1WEhPcnkxSUVZLTBvdEpIQ1BIWVJESF91M2d0Wmk0LWFHM2NqRWxuWThwbXFRZHl1eS1tVHhaSldRb3MyNkFidWV0X05aZXV4aktSSnl4TjZMeWRROGJOeC1IdkZQcjZhbXpNeGl1TW42SEt1WkFnS19tN0lpbWl5QnNxdUR0aXdVX09LSEVZTkdPQUdsUS1ZOHJ2NHBHSF9IUnc?oc=5",
-      "published": "2026-11-09T20:59+01:00",
-      "date": "2026-11-09",
-      "source": "Stiftung Wissenschaft und Politik",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQMWI2d1F5emZ3ZUk1WEhPcnkxSUVZLTBvdEpIQ1BIWVJESF91M2d0Wmk0LWFHM2NqRWxuWThwbXFRZHl1eS1tVHhaSldRb3MyNkFidWV0X05aZXV4aktSSnl4TjZMeWRROGJOeC1IdkZQcjZhbXpNeGl1TW42SEt1WkFnS19tN0lpbWl5QnNxdUR0aXdVX09LSEVZTkdPQUdsUS1ZOHJ2NHBHSF9IUnc?oc=5\" target=\"_blank\">How the Military Is Restructuring Egypt’s Gold Sector Through Force</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik</font>",
-      "center_site": "https://swp-berlin.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "كيف يعيد الجيش هيكلة قطاع الذهب في مصر بالقوة - مؤسسة العلوم والسياسة"
     },
     {
       "center": "مركز أولويات الدفاع",
@@ -905,11 +905,11 @@
       "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
       "center_short": "SWP",
       "title": "South Africa’s Local Elections: Bending Towards the Centre - Stiftung Wissenschaft und Politik (SWP)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDBMdU10T2hkbXkzU1VUNlJZTE5NeUVLZXBNTWlkeDY1cmlSUjl2TGQ0dS1lRUtpby1qcTRYUDlneTRYbXBabGlUcDBoZzhubGNZdFFYMXBFWXdKdGN6Q1JjdkZscGhVdC1UTm1XSWNrSzVDOTk4dUR4blVUYXlMTFZiVldJZU4wS2I0bG9R?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-01T20:33+01:00",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVh3ZF9aOE1CaTdYVW5mWk9TcjVNS3JzanBEVzRPbGR2UEZodDRjOGxyaW5NMXNZUERrR3JUQnQtdzBsRmI3M2YtWkRQQTBqWWM4N2lMaDFyV1pwNFVZWUl2dEZTY2FicjFHamtYaS1JT3NnUGYyMGFzOFdEdHNkSzB6MGJQbUs4Y3Fud05jSEZJQQ?oc=5",
+      "published": "2026-12-01T23:20+01:00",
       "date": "2026-12-01",
       "source": "Stiftung Wissenschaft und Politik (SWP)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDBMdU10T2hkbXkzU1VUNlJZTE5NeUVLZXBNTWlkeDY1cmlSUjl2TGQ0dS1lRUtpby1qcTRYUDlneTRYbXBabGlUcDBoZzhubGNZdFFYMXBFWXdKdGN6Q1JjdkZscGhVdC1UTm1XSWNrSzVDOTk4dUR4blVUYXlMTFZiVldJZU4wS2I0bG9R?oc=5\" target=\"_blank\">South Africa’s Local Elections: Bending Towards the Centre</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik (SWP)</font>",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVh3ZF9aOE1CaTdYVW5mWk9TcjVNS3JzanBEVzRPbGR2UEZodDRjOGxyaW5NMXNZUERrR3JUQnQtdzBsRmI3M2YtWkRQQTBqWWM4N2lMaDFyV1pwNFVZWUl2dEZTY2FicjFHamtYaS1JT3NnUGYyMGFzOFdEdHNkSzB6MGJQbUs4Y3Fud05jSEZJQQ?oc=5\" target=\"_blank\">South Africa’s Local Elections: Bending Towards the Centre</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik (SWP)</font>",
       "center_site": "https://swp-berlin.org/",
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
@@ -1376,34 +1376,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "سراب البحر الأحمر: لماذا لا تزال روسيا تنتظر قاعدة عسكرية في السودان - مؤسسة كارنيغي للسلام الدولي"
-    },
-    {
-      "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
-      "center_short": "ISSI",
-      "title": "Issue Brief on “Europe’s Own Article 4: Addressing Europe’s Changing Security Environment”",
-      "url": "https://issi.org.pk/issue-brief-on-europes-own-article-4-addressing-europes-changing-security-environment/",
-      "published": "2026-11-05T11:57+01:00",
-      "date": "2026-11-05",
-      "source": "ISSI",
-      "description": "Delivering her annual State of the Union address in Strasbourg, European Commission President Ursula von der Leyen called for a “counter-hybrid playbook” and “Europe’s own Article 4” as part of the new European Security Strategy. According to the President, Europe has entered an evolving hybrid-threat environment that requires urgent European preparedness. While the European Union […]",
-      "center_site": "https://issi.org.pk/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "إصدار موجز حول \"المادة 4 الخاصة بأوروبا: معالجة البيئة الأمنية المتغيرة في أوروبا\""
-    },
-    {
-      "center": "المعهد الدنماركي للدراسات الدولية (DIIS)",
-      "center_short": "DIIS",
-      "title": "How conflict legacies shape green, digital and political transitions in Africa - DIIS",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWw2Y3NJUVpNalJVdVRBclFoMW1Fc2dLdWxtY1pTRURDazlLbXM4d2xfY1JUR0Nqb2xiSzRFeGIyMUZLeWZNZFZZZFZ4YnZ6WFJNN2FlZEV3c1IyMWVCeTdvRVJKNkQ2c3JUcXR5LWhiOUJ0aVFMVDZpZTJscy1USElBUEZRUHI5Q3J2bGVPcjg3eF9WZTFDc2J4dF9HRWVGb3JqaFJCeTNSVXZiT1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-05T11:19+01:00",
-      "date": "2026-11-05",
-      "source": "DIIS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWw2Y3NJUVpNalJVdVRBclFoMW1Fc2dLdWxtY1pTRURDazlLbXM4d2xfY1JUR0Nqb2xiSzRFeGIyMUZLeWZNZFZZZFZ4YnZ6WFJNN2FlZEV3c1IyMWVCeTdvRVJKNkQ2c3JUcXR5LWhiOUJ0aVFMVDZpZTJscy1USElBUEZRUHI5Q3J2bGVPcjg3eF9WZTFDc2J4dF9HRWVGb3JqaFJCeTNSVXZiT1E?oc=5\" target=\"_blank\">How conflict legacies shape green, digital and political transitions in Africa</a> <font color=\"#6f6f6f\">DIIS</font>",
-      "center_site": "https://diis.dk/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "كيف تشكل تركات الصراع التحولات الخضراء والرقمية والسياسية في أفريقيا - DIIS"
     }
   ]
 }
