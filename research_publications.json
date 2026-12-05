@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T15:25+01:00",
+  "updated": "2026-12-06T00:16+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -888,6 +888,34 @@
       "title_ar": "تحمل الأحمال: أجندة المرونة لاستخدام الذكاء الاصطناعي في البنية التحتية الحيوية - مؤسسة كارنيغي للسلام الدولي"
     },
     {
+      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+      "center_short": "ACLED",
+      "title": "Russian missiles in Poland: Where does NATO draw the line? - ACLED",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU41YzBLV2xQd3hwWENaY2xZeURQTmtRX1BXV0tvdm5yTDk2QWpHQUVzb3FYclRNV2VwcXg5aUR3V3czYkJRcVotUno3aUI1cU84VFlRRzBBZFZ2QVI0VzBkdkpKWDFnZkxwWkozd2J2cG1qeVdhQnRVY3ZSTzJYNWFzOWRkZ0NKaW45dzNOYw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-03T09:00+01:00",
+      "date": "2026-12-03",
+      "source": "ACLED",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU41YzBLV2xQd3hwWENaY2xZeURQTmtRX1BXV0tvdm5yTDk2QWpHQUVzb3FYclRNV2VwcXg5aUR3V3czYkJRcVotUno3aUI1cU84VFlRRzBBZFZ2QVI0VzBkdkpKWDFnZkxwWkozd2J2cG1qeVdhQnRVY3ZSTzJYNWFzOWRkZ0NKaW45dzNOYw?oc=5\" target=\"_blank\">Russian missiles in Poland: Where does NATO draw the line?</a> <font color=\"#6f6f6f\">ACLED</font>",
+      "center_site": "https://acleddata.com/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "الصواريخ الروسية في بولندا: أين يرسم حلف شمال الأطلسي الخط الفاصل؟ - ACLED"
+    },
+    {
+      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "center_short": "FIIA",
+      "title": "Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORnlSTEs3NExYMkUxYl9Ud2lfMGhKb3pEbzk1d1ZoODU0cS1TT1hiZzI1RVU4aHhjUUxGbWJJUWd1dS0tMnB4NHBIZlI1MEJjeUNWaWlsZjJuc2U3Unc0aTViUHBxdi1haUFkOUhjUXNsbVRXX3pqdmpWMldrMWZlV2lHbWY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-03T07:43+01:00",
+      "date": "2026-12-03",
+      "source": "FIIA - Finnish Institute of International Affairs",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxORnlSTEs3NExYMkUxYl9Ud2lfMGhKb3pEbzk1d1ZoODU0cS1TT1hiZzI1RVU4aHhjUUxGbWJJUWd1dS0tMnB4NHBIZlI1MEJjeUNWaWlsZjJuc2U3Unc0aTViUHBxdi1haUFkOUhjUXNsbVRXX3pqdmpWMldrMWZlV2lHbWY?oc=5\" target=\"_blank\">Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
+      "center_site": "https://fiia.fi/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)"
+    },
+    {
       "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
       "center_short": "IPSS Addis Ababa",
       "title": "Global Powers in the Horn of Africa: Evolving Engagements and Security Implications - ipss-addis.org",
@@ -930,20 +958,6 @@
       "title_ar": "الاستعداد لعام 2030: هل نسير في الاتجاه الصحيح؟"
     },
     {
-      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
-      "center_short": "FIIA",
-      "title": "The future of US military presence in Europe and implications for NATO: A conversation with the Honorable Kathleen Hicks, former US Deputy Secretary of Defense - FIIA - Finnish Institute of International Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42N0FWYjRFOWlkRk5rVEFlRkdKTk5NZUFSZTc3Q2NaY1JrLU9aQXZEcnBvMUhQdWs3MGptTWdNeVlQRFE2X0JtcXJlbE1heFN5a2pJSlFyQmZ1QTBoeDZrZ3lGN19qMGVv?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-01T09:00+01:00",
-      "date": "2026-12-01",
-      "source": "FIIA - Finnish Institute of International Affairs",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE42N0FWYjRFOWlkRk5rVEFlRkdKTk5NZUFSZTc3Q2NaY1JrLU9aQXZEcnBvMUhQdWs3MGptTWdNeVlQRFE2X0JtcXJlbE1heFN5a2pJSlFyQmZ1QTBoeDZrZ3lGN19qMGVv?oc=5\" target=\"_blank\">The future of US military presence in Europe and implications for NATO: A conversation with the Honorable Kathleen Hicks, former US Deputy Secretary of Defense</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
-      "center_site": "https://fiia.fi/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "مستقبل الوجود العسكري الأمريكي في أوروبا والآثار المترتبة على حلف شمال الأطلسي: حوار مع معالي كاثلين هيكس، نائبة وزير الدفاع الأمريكي السابق - معهد الشؤون الخارجية الفنلندي (FIIA)"
-    },
-    {
       "center": "تشاتام هاوس",
       "center_short": "Chatham House",
       "title": "Africa Aware: What the latest pan-African survey reveals about what African citizens want - Chatham House",
@@ -984,20 +998,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الحرب الأمريكية الإسرائيلية على إيران وآثارها على أمن الطاقة والاعتماد على الواردات في أفريقيا جنوب الصحراء الكبرى"
-    },
-    {
-      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
-      "center_short": "ACLED",
-      "title": "Russian missiles in Poland: Where does NATO draw the line? - ACLED",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU41YzBLV2xQd3hwWENaY2xZeURQTmtRX1BXV0tvdm5yTDk2QWpHQUVzb3FYclRNV2VwcXg5aUR3V3czYkJRcVotUno3aUI1cU84VFlRRzBBZFZ2QVI0VzBkdkpKWDFnZkxwWkozd2J2cG1qeVdhQnRVY3ZSTzJYNWFzOWRkZ0NKaW45dzNOYw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-26T10:29+01:00",
-      "date": "2026-11-26",
-      "source": "ACLED",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU41YzBLV2xQd3hwWENaY2xZeURQTmtRX1BXV0tvdm5yTDk2QWpHQUVzb3FYclRNV2VwcXg5aUR3V3czYkJRcVotUno3aUI1cU84VFlRRzBBZFZ2QVI0VzBkdkpKWDFnZkxwWkozd2J2cG1qeVdhQnRVY3ZSTzJYNWFzOWRkZ0NKaW45dzNOYw?oc=5\" target=\"_blank\">Russian missiles in Poland: Where does NATO draw the line?</a> <font color=\"#6f6f6f\">ACLED</font>",
-      "center_site": "https://acleddata.com/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الصواريخ الروسية في بولندا: أين يرسم حلف شمال الأطلسي الخط الفاصل؟ - ACLED"
     },
     {
       "center": "مركز أبحاث السياسة الخارجية النمساوي (oiip)",
