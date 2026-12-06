@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:28:25+01:00",
+  "updated": "2026-12-06T10:27:27+01:00",
   "years": [
     {
       "year": "2026",
@@ -79,6 +79,16 @@
               "path": "2026-11/20261124_1dd9396f030b.json",
               "center": "معهد هدسون",
               "source_title": "How Far Will Ukraine War Spread? Kyiv Targets Russian Vessels in Libya",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "تايمز راديو - أوكرانيا تغرق سفينة حربية روسية في ليبيا - المعهد الملكي للخدمات المتحدة (RUSI)",
+              "subject": "تايمز راديو - أوكرانيا تغرق سفينة حربية روسية في ليبيا - المعهد الملكي للخدمات المتحدة (RUSI)",
+              "path": "2026-11/20261123_9d1b204706e2.json",
+              "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
+              "source_title": "Times Radio - Ukraine sinks a Russian warship in Libya - Royal United Services Institute (RUSI)",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
