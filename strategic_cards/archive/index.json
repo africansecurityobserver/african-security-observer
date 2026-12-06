@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:05:57.182028+01:00",
+  "updated": "2026-12-06T08:33:14.763292+01:00",
   "years": [
     {
       "year": "2026",
@@ -15,6 +15,15 @@
               "path": "2026-12/20261206010557_8988e2c8.json",
               "kind": "regional_crisis",
               "kind_label": "الأزمات الإقليمية والتقييمات الجيوسياسية"
+            },
+            {
+              "date": "2026-12-06",
+              "title": "بطاقة استراتيجية من مصدر إخباري — Reducing the Risk of Nuclear Escalation in the Age of Military Artificial Intelligence",
+              "subject": "Reducing the Risk of Nuclear Escalation in the Age of Military Artificial Intelligence",
+              "slot": "news",
+              "path": "2026-12/20261206083314_06138b94.json",
+              "kind": "strategic_assessment",
+              "kind_label": "التقديرات الاستراتيجية والأمنية"
             },
             {
               "date": "2026-12-05",
