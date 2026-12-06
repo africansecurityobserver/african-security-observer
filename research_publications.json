@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:02+01:00",
+  "updated": "2026-12-06T15:27+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 55,
+  "count": 54,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -912,7 +912,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1FlOWczUDEwamJoS3dXa2hYZHIzUkcxaHRTNWlHQ0pLRVVZM0hTX3IzVzlJZXN5c3RSdldZSU9QWkZLcFZ1UnNWeG9kUkI0a3JDQTVnZ3ctamdybkFsNHhvNmJrWVF5NnhEaGVGelV2N0pvVUlCX0hYMDBOU2ZJaE80bE8?oc=5\" target=\"_blank\">Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
       "center_site": "https://fiia.fi/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)"
     },
     {
       "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
@@ -1361,20 +1362,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "من يحق له تفسير الحرب؟ المخاطر المؤسسية وسياسات الخبرة بشأن الشرق الأوسط وشمال أفريقيا - مبادرة الإصلاح العربي"
-    },
-    {
-      "center": "مؤسسة كارنيغي للسلام الدولي",
-      "center_short": "Carnegie Endowment",
-      "title": "Red Sea Mirage: Why Russia Is Still Waiting on a Military Base in Sudan - Carnegie Endowment for International Peace",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWZIVXZOTWZ1bWllMm9ucjhCRUtFSi1wQzRWcE9lamhBZnJVOUpScnVCYVROdnpYOFhvY19rZUpNNjZzYWRrUURyMXBDYl9sb2ZKVjdOV0lQdjZ3MzZnQi0zOUE5U2xRUWk1UElMejBsdGhDc2s4VTFSZVIxV1Rlc3pUeGwzSWl1czUzdEIyUkVmQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-06T08:58+01:00",
-      "date": "2026-11-06",
-      "source": "Carnegie Endowment for International Peace",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWZIVXZOTWZ1bWllMm9ucjhCRUtFSi1wQzRWcE9lamhBZnJVOUpScnVCYVROdnpYOFhvY19rZUpNNjZzYWRrUURyMXBDYl9sb2ZKVjdOV0lQdjZ3MzZnQi0zOUE5U2xRUWk1UElMejBsdGhDc2s4VTFSZVIxV1Rlc3pUeGwzSWl1czUzdEIyUkVmQQ?oc=5\" target=\"_blank\">Red Sea Mirage: Why Russia Is Still Waiting on a Military Base in Sudan</a> <font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
-      "center_site": "https://carnegieendowment.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "سراب البحر الأحمر: لماذا لا تزال روسيا تنتظر قاعدة عسكرية في السودان - مؤسسة كارنيغي للسلام الدولي"
     }
   ]
 }
