@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T00:24+01:00",
+  "updated": "2026-12-07T12:38+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 54,
+  "count": 55,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -816,6 +816,34 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "البرنامج الإقليمي للحوار بشأن السياسة الأمنية في غرب أفريقيا - منطقة الساحل (SIPODI غرب أفريقيا - منطقة الساحل) - مؤسسة كونراد أديناور"
+    },
+    {
+      "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
+      "center_short": "ISSI",
+      "title": "CAMEA Bulletin – News from Afghanistan, Middle East & Africa (December 03, 2026)",
+      "url": "https://issi.org.pk/camea-bulletin-news-from-afghanistan-middle-east-africa-december-03-2026/",
+      "published": "2026-12-07T12:41+01:00",
+      "date": "2026-12-07",
+      "source": "ISSI",
+      "description": "Afghanistan 1. Iran Launches LPG Exports to Afghanistan, Pakistan via Multimodal Transport https://thekabultribune.com/en/0009383 2. Pakistan offers condolences after Afghan school explosion, says terrorism remains ‘common threat’ https://www.dawn.com/news/2048142 3. Taliban bans women’s names on official documents in province of Afghanistan https://www.newarab.com/news/taliban-bans-womens-names-official-documents-province 4. FEWS NET: Nearly 10 Million People in Afghanistan Need Food Assistance",
+      "center_site": "https://issi.org.pk/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "نشرة كاميا – أخبار من أفغانستان والشرق الأوسط وأفريقيا (3 ديسمبر 2026)"
+    },
+    {
+      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
+      "center_short": "ISS Africa",
+      "title": "Africa’s food security now hinges on troubled sea lanes - ISS Africa",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN21oMmd4N3dFSkhkdVlvcFBvV2EwUXo0RG9uOFc2Z2dpZlI4UjFhVmZqb0FJOGtHQlJsQ2FmeWVxbGRhWDJDM180ek5vajR1X3dSXzBYc0hjMXNGNXRTdXlzSmRRZ1U3RXJUcjdZVU81SGJseDBxbDJuUXRuS3hIenMwMHVMdk9heDhFSmhSUEk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-07T10:26+01:00",
+      "date": "2026-12-07",
+      "source": "ISS Africa",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQN21oMmd4N3dFSkhkdVlvcFBvV2EwUXo0RG9uOFc2Z2dpZlI4UjFhVmZqb0FJOGtHQlJsQ2FmeWVxbGRhWDJDM180ek5vajR1X3dSXzBYc0hjMXNGNXRTdXlzSmRRZ1U3RXJUcjdZVU81SGJseDBxbDJuUXRuS3hIenMwMHVMdk9heDhFSmhSUEk?oc=5\" target=\"_blank\">Africa’s food security now hinges on troubled sea lanes</a> <font color=\"#6f6f6f\">ISS Africa</font>",
+      "center_site": "https://issafrica.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "يعتمد أمن أفريقيا الغذائي الآن على الممرات البحرية المضطربة - معهد الدراسات الأمنية في أفريقيا"
     },
     {
       "center": "مركز أولويات الدفاع",
@@ -1082,20 +1110,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "استراتيجية جديدة لأوروبا أخرى: مساهمة جنوب أوروبا في استراتيجية الأمن الأوروبي - معهد إلكانو الملكي"
-    },
-    {
-      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
-      "center_short": "ISS Africa",
-      "title": "Africa cannot afford to delay regulating autonomous weapons - ISS Africa",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHhhVnFJbXJFc3BPZEdrd2pRTVg0YlR4Vm1UVmdoM0FpLVhTVk5YMEt5LXlJWklwOHFJbk90S0JLelNkVDgtdVdjWHRKRUttSFBDUFAxRFY1dnUxdmJKUlBaaUdxZklSTFRmX3JnSzZDOXFzaHVNNWdvaFVRVEpYb0R5dHlDaHJIWXpfZDhXcnNVQTRwY2c?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-22T11:16+01:00",
-      "date": "2026-11-22",
-      "source": "ISS Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQOHhhVnFJbXJFc3BPZEdrd2pRTVg0YlR4Vm1UVmdoM0FpLVhTVk5YMEt5LXlJWklwOHFJbk90S0JLelNkVDgtdVdjWHRKRUttSFBDUFAxRFY1dnUxdmJKUlBaaUdxZklSTFRmX3JnSzZDOXFzaHVNNWdvaFVRVEpYb0R5dHlDaHJIWXpfZDhXcnNVQTRwY2c?oc=5\" target=\"_blank\">Africa cannot afford to delay regulating autonomous weapons</a> <font color=\"#6f6f6f\">ISS Africa</font>",
-      "center_site": "https://issafrica.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "لا تستطيع أفريقيا تحمل تأخير تنظيم الأسلحة المستقلة - معهد الدراسات الأمنية في أفريقيا"
     },
     {
       "center": "المركز العربي في واشنطن",
