@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T12:38+01:00",
+  "updated": "2026-12-08T04:33+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 55,
+  "count": 57,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -676,6 +676,20 @@
       "relevance_tier": 2,
       "relevance_label": "ليبيا والجزائر",
       "title_ar": "الجزائر والحرب الأمريكية الإسرائيلية ضد إيران - مبادرة الإصلاح العربي"
+    },
+    {
+      "center": "مجموعة حقوق الشرق الأوسط وشمال إفريقيا",
+      "center_short": "MENA Rights Group",
+      "title": "French-Egyptian pilgrim Amr Abdelfattah sentenced to nine years under counter-terrorism law after Hajj arrest - MENA Rights Group",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNjM4dHlESjZYZGYtVVN5WmpaajN4RFpCLUlpV0x1TGhrOEtIWThVVVUtcXkwVjJMd1o3SDlxcE5hNzRIUUlHX2ktb010WGItd3UtRkJsNXZKcnBCYTBkYUdqYThpcElHQTBUOWI0cWJNb1VuUjhKb1pySFJ5ODNad0hvWkUtYmJ5dDZON05keVV5Vmt0VFJOMDhPdzlRajhQSlA2WHdYeWFRTkZ2YTcyYWdORDB3a1hpbXJqaHFiSFFpQU1feGc4b3FxR3d4clZNeUtwNTN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-07T17:12+01:00",
+      "date": "2026-12-07",
+      "source": "MENA Rights Group",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNjM4dHlESjZYZGYtVVN5WmpaajN4RFpCLUlpV0x1TGhrOEtIWThVVVUtcXkwVjJMd1o3SDlxcE5hNzRIUUlHX2ktb010WGItd3UtRkJsNXZKcnBCYTBkYUdqYThpcElHQTBUOWI0cWJNb1VuUjhKb1pySFJ5ODNad0hvWkUtYmJ5dDZON05keVV5Vmt0VFJOMDhPdzlRajhQSlA2WHdYeWFRTkZ2YTcyYWdORDB3a1hpbXJqaHFiSFFpQU1feGc4b3FxR3d4clZNeUtwNTN3?oc=5\" target=\"_blank\">French-Egyptian pilgrim Amr Abdelfattah sentenced to nine years under counter-terrorism law after Hajj arrest</a> <font color=\"#6f6f6f\">MEN",
+      "center_site": "https://menarights.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان"
     },
     {
       "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
@@ -818,6 +832,34 @@
       "title_ar": "البرنامج الإقليمي للحوار بشأن السياسة الأمنية في غرب أفريقيا - منطقة الساحل (SIPODI غرب أفريقيا - منطقة الساحل) - مؤسسة كونراد أديناور"
     },
     {
+      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
+      "center_short": "ISS Africa",
+      "title": "Edward Phiri - ISS Africa",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84Tm0xczFBV1BIUUFPMjR1cjJlWTQ1Tmw2bHBvLWFvV20wVXZlV3hBeTc1Sl9aUktwMWZLVTZjeVpWRFBBcmIySmpmbTVxdEktdkRz?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-07T22:07+01:00",
+      "date": "2026-12-07",
+      "source": "ISS Africa",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE84Tm0xczFBV1BIUUFPMjR1cjJlWTQ1Tmw2bHBvLWFvV20wVXZlV3hBeTc1Sl9aUktwMWZLVTZjeVpWRFBBcmIySmpmbTVxdEktdkRz?oc=5\" target=\"_blank\">Edward Phiri</a> <font color=\"#6f6f6f\">ISS Africa</font>",
+      "center_site": "https://issafrica.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "إدوارد فيري - معهد الدراسات الأمنية في أفريقيا"
+    },
+    {
+      "center": "معهد هدسون",
+      "center_short": "Hudson Institute",
+      "title": "Advice for NATO If Russia’s War in Ukraine Spreads",
+      "url": "https://www.hudson.org/national-security-defense/hr-mcmasters-advice-nato-if-russias-war-ukraine-spreads-hr-mcmaster",
+      "published": "2026-12-07T20:30+01:00",
+      "date": "2026-12-07",
+      "source": "Hudson Institute",
+      "description": "<span>Advice for NATO If Russia’s War in Ukraine Spreads</span> <span><span>bbert@hudson.org</span></span> <span><time datetime=\"2026-12-07T14:30:50-05:00\" title=\"Monday, December 7, 2026 - 14:30\">Mon, 12/07/2026 - 14:30</time> </span> <div class=\"hud-layout__short-form-article-hero hero hero--article-short hero--half-image-right\"> <div class=\"hero__inner\"> <div class=\"hero__content\"> <div class=\"layout__region layout__region--content-top hero__content-top\"> <div class=\"block block-layout-builde",
+      "center_site": "https://hudson.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "نصيحة لحلف شمال الأطلسي إذا ما امتدت حرب روسيا في أوكرانيا"
+    },
+    {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
       "center_short": "ISSI",
       "title": "CAMEA Bulletin – News from Afghanistan, Middle East & Africa (December 03, 2026)",
@@ -832,18 +874,18 @@
       "title_ar": "نشرة كاميا – أخبار من أفغانستان والشرق الأوسط وأفريقيا (3 ديسمبر 2026)"
     },
     {
-      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
-      "center_short": "ISS Africa",
-      "title": "Africa’s food security now hinges on troubled sea lanes - ISS Africa",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN21oMmd4N3dFSkhkdVlvcFBvV2EwUXo0RG9uOFc2Z2dpZlI4UjFhVmZqb0FJOGtHQlJsQ2FmeWVxbGRhWDJDM180ek5vajR1X3dSXzBYc0hjMXNGNXRTdXlzSmRRZ1U3RXJUcjdZVU81SGJseDBxbDJuUXRuS3hIenMwMHVMdk9heDhFSmhSUEk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-07T10:26+01:00",
-      "date": "2026-12-07",
-      "source": "ISS Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQN21oMmd4N3dFSkhkdVlvcFBvV2EwUXo0RG9uOFc2Z2dpZlI4UjFhVmZqb0FJOGtHQlJsQ2FmeWVxbGRhWDJDM180ek5vajR1X3dSXzBYc0hjMXNGNXRTdXlzSmRRZ1U3RXJUcjdZVU81SGJseDBxbDJuUXRuS3hIenMwMHVMdk9heDhFSmhSUEk?oc=5\" target=\"_blank\">Africa’s food security now hinges on troubled sea lanes</a> <font color=\"#6f6f6f\">ISS Africa</font>",
-      "center_site": "https://issafrica.org/",
+      "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
+      "center_short": "RUSI",
+      "title": "What Ukraine's drone war is teaching NATO - Royal United Services Institute (RUSI)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObzJZa2dhOGRPRjdkSVplZVhRWUNJUTVqYkVGOHkxeEZvVGh5cjItM2ZlVjY5V1NlZWFBT2NmYkJnUWxFWE45Z3hmdDJqRGF2b1BLVU95WmJqMWV2cWNwWDFuS3FQcElLb0hiY2FweURNbEFGWjR6LWtsSW9DSTA0cWl1aTdrSWxuZFZFZGlGOXo?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-06T09:00+01:00",
+      "date": "2026-12-06",
+      "source": "Royal United Services Institute (RUSI)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxObzJZa2dhOGRPRjdkSVplZVhRWUNJUTVqYkVGOHkxeEZvVGh5cjItM2ZlVjY5V1NlZWFBT2NmYkJnUWxFWE45Z3hmdDJqRGF2b1BLVU95WmJqMWV2cWNwWDFuS3FQcElLb0hiY2FweURNbEFGWjR6LWtsSW9DSTA0cWl1aTdrSWxuZFZFZGlGOXo?oc=5\" target=\"_blank\">What Ukraine's drone war is teaching NATO</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
+      "center_site": "https://rusi.org/",
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "يعتمد أمن أفريقيا الغذائي الآن على الممرات البحرية المضطربة - معهد الدراسات الأمنية في أفريقيا"
+      "title_ar": "ما الذي تعلمه حرب الطائرات بدون طيار في أوكرانيا لحلف شمال الأطلسي - معهد الخدمات الملكية المتحدة (RUSI)"
     },
     {
       "center": "مركز أولويات الدفاع",
@@ -886,20 +928,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "خمس طرق تغير بها الدفاع الأوروبي منذ غزو روسيا لأوكرانيا - المجلس الأطلسي"
-    },
-    {
-      "center": "معهد هدسون",
-      "center_short": "Hudson Institute",
-      "title": "European Security Risks and War Escalation",
-      "url": "https://www.hudson.org/national-security-defense/european-security-risks-war-escalation-mary-kissel",
-      "published": "2026-12-03T19:08+01:00",
-      "date": "2026-12-03",
-      "source": "Hudson Institute",
-      "description": "<span>European Security Risks and War Escalation</span> <span><span>bbert@hudson.org</span></span> <span><time datetime=\"2026-12-03T13:08:41-05:00\" title=\"Thursday, December 3, 2026 - 13:08\">Thu, 12/03/2026 - 13:08</time> </span> <div class=\"hud-layout__short-form-article-hero hero hero--article-short hero--half-image-right\"> <div class=\"hero__inner\"> <div class=\"hero__content\"> <div class=\"layout__region layout__region--content-top hero__content-top\"> <div class=\"block block-layout-builder bloc",
-      "center_site": "https://hudson.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "مخاطر الأمن الأوروبي وتصعيد الحرب"
     },
     {
       "center": "مؤسسة كارنيغي للسلام الدولي",
@@ -1110,6 +1138,20 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "استراتيجية جديدة لأوروبا أخرى: مساهمة جنوب أوروبا في استراتيجية الأمن الأوروبي - معهد إلكانو الملكي"
+    },
+    {
+      "center": "معهد الدراسات الأمنية والتنمية (ISDP)",
+      "center_short": "ISDP",
+      "title": "ISDP China Center held the Second Hai-EU Webinar on Maritime Green Transition - Institute for Security & Development Policy",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVJYaFdCV1ZJRkhoQWRZd1M3dVM0TENVTWFUb0MtYXl0cjVCRUZyYXpyaE9UTDIxa2VUdkJfb2RYcFJUbVpkM3FYcTB5cU1XNlIydGw5NjhZdmFjX3N3c2xaeWpuYnJGNWwzWTlHTVJqdnB5aGJBZklpTV9VZzE5YzlFaF9jRlkwb3RVT2Z5S1ZmTm05UFVHdnFlNXJ6UHJaMExiSEVB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-11-23T09:00+01:00",
+      "date": "2026-11-23",
+      "source": "Institute for Security & Development Policy",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVJYaFdCV1ZJRkhoQWRZd1M3dVM0TENVTWFUb0MtYXl0cjVCRUZyYXpyaE9UTDIxa2VUdkJfb2RYcFJUbVpkM3FYcTB5cU1XNlIydGw5NjhZdmFjX3N3c2xaeWpuYnJGNWwzWTlHTVJqdnB5aGJBZklpTV9VZzE5YzlFaF9jRlkwb3RVT2Z5S1ZmTm05UFVHdnFlNXJ6UHJaMExiSEVB?oc=5\" target=\"_blank\">ISDP China Center held the Second Hai-EU Webinar on Maritime Green Transition</a> <font color=\"#6f6f6f\">Institute for Security & Development Policy</font>",
+      "center_site": "https://isdp.eu/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "عقد مركز الصين التابع لمعهد سياسة الأمن والتنمية ندوة الويب الثانية حول الانتقال الأخضر البحري - معهد سياسة الأمن والتنمية"
     },
     {
       "center": "المركز العربي في واشنطن",
@@ -1348,20 +1390,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "من أفريقيا إلى أوكرانيا: تحقيق في أسرى الحرب الأفارقة - المعهد الفرنسي للعلاقات الدولية (IFRI)"
-    },
-    {
-      "center": "معهد الدراسات الأمنية والتنمية (ISDP)",
-      "center_short": "ISDP",
-      "title": "Niklas Swanström Participated in the 7th Symposium on Global Maritime Cooperation and Ocean Governance in Sanya - Institute for Security & Development Policy",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTE9FYnpIR3p0ckRLQ3UyTVNQbUlSSkx4X0N1UTcxOVFPalhieDlwaTZBWklwbi01anZLdHl5bnVRZVJVdTRlZkN5RUlNMFJOTmRmSVB4NU93QVpCbHpXQ2xxaV85YXRvVmN3dm53LXN6cmRaX3FNLUt1RFpwSzJvUjJ6U193SXpGd3ZCckllTnA2UlZnQ2had2xESC04N2ExWENQSDBsNmNzVl9tR2d4WWllNXNJZm9uZURMNGR6S0NWQkRyUnNkM1ZuSFBwN2FCSE9r?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-09T11:00+01:00",
-      "date": "2026-11-09",
-      "source": "Institute for Security & Development Policy",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTE9FYnpIR3p0ckRLQ3UyTVNQbUlSSkx4X0N1UTcxOVFPalhieDlwaTZBWklwbi01anZLdHl5bnVRZVJVdTRlZkN5RUlNMFJOTmRmSVB4NU93QVpCbHpXQ2xxaV85YXRvVmN3dm53LXN6cmRaX3FNLUt1RFpwSzJvUjJ6U193SXpGd3ZCckllTnA2UlZnQ2had2xESC04N2ExWENQSDBsNmNzVl9tR2d4WWllNXNJZm9uZURMNGR6S0NWQkRyUnNkM1ZuSFBwN2FCSE9r?oc=5\" target=\"_blank\">Niklas Swanström Participated in the 7th Symposium on Global Maritime Cooperation and Ocean Governance in Sanya</a> <font color=\"#6f6f6f\">Insti",
-      "center_site": "https://isdp.eu/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "شارك نيكلاس سوانستروم في الندوة السابعة حول التعاون البحري العالمي وإدارة المحيطات في سانيا - معهد سياسة الأمن والتنمية"
     },
     {
       "center": "مبادرة الإصلاح العربي",
