@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:33+01:00",
+  "updated": "2026-12-08T17:46+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 57,
+  "count": 58,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -832,6 +832,20 @@
       "title_ar": "البرنامج الإقليمي للحوار بشأن السياسة الأمنية في غرب أفريقيا - منطقة الساحل (SIPODI غرب أفريقيا - منطقة الساحل) - مؤسسة كونراد أديناور"
     },
     {
+      "center": "مؤسسة أبحاث المراقب (ORF)",
+      "center_short": "ORF",
+      "title": "India-Gulf Maritime Cooperation: Strengthening Western Indian Ocean Security - orfonline.org",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-08T08:26+01:00",
+      "date": "2026-12-08",
+      "source": "orfonline.org",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg?oc=5\" target=\"_blank\">India-Gulf Maritime Cooperation: Strengthening Western Indian Ocean Security</a> <font color=\"#6f6f6f\">orfonline.org</font>",
+      "center_site": "https://orfonline.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "التعاون البحري بين الهند ودول الخليج: تعزيز أمن غرب المحيط الهندي - orfonline.org"
+    },
+    {
       "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
       "center_short": "ISS Africa",
       "title": "Edward Phiri - ISS Africa",
@@ -1012,6 +1026,20 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الاستعداد لعام 2030: هل نسير في الاتجاه الصحيح؟"
+    },
+    {
+      "center": "مركز الأمن الأمريكي الجديد (CNAS)",
+      "center_short": "CNAS",
+      "title": "Is NATO as Strong and United as Mark Rutte Claims? - Center for a New American Security | CNAS",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXFkSnc4Q3FNdm5KdEhUV0pFT0tVaGs1WFRDckRVUkdBN2gzRlg2UDd3Y1ZJdlVYa0RkYzlEV0RiemtpWEpGTEVIMTJGeEVrMnE4aThlbE1yUTgyLTlmVnA1SHFCMzJaXzBrZl9HSnFUem5HdF81MWlHcmpCdVdONmpJVi1RdkhPblI5dWI4bUYwVzQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-01T09:00+01:00",
+      "date": "2026-12-01",
+      "source": "Center for a New American Security | CNAS",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXFkSnc4Q3FNdm5KdEhUV0pFT0tVaGs1WFRDckRVUkdBN2gzRlg2UDd3Y1ZJdlVYa0RkYzlEV0RiemtpWEpGTEVIMTJGeEVrMnE4aThlbE1yUTgyLTlmVnA1SHFCMzJaXzBrZl9HSnFUem5HdF81MWlHcmpCdVdONmpJVi1RdkhPblI5dWI4bUYwVzQ?oc=5\" target=\"_blank\">Is NATO as Strong and United as Mark Rutte Claims?</a> <font color=\"#6f6f6f\">Center for a New American Security | CNAS</font>",
+      "center_site": "https://cnas.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "هل حلف شمال الأطلسي قوي وموحّد كما يدعي مارك روته؟ - مركز الأمن الأمريكي الجديد | CNAS"
     },
     {
       "center": "تشاتام هاوس",
@@ -1236,20 +1264,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "هل سيعمل مجلس الأمن الأوروبي؟ ربما لا - معهد الدراسات الدفاعية (DIIS)"
-    },
-    {
-      "center": "مركز الأمن الأمريكي الجديد (CNAS)",
-      "center_short": "CNAS",
-      "title": "Ukraine Peace Push Turns to NATO and Donbas - Center for a New American Security | CNAS",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUndkR0hCN1YzM1NXTkhnS19CSnVBRmp5dllKbXVxTzNjRENPNGc0ZUl4cURRWWtrNVJCLUtVY09QYmdma0I1RUhhM3o4YzdYRW9mMjc0OV9Lc3NIWmtrdkx3bnlEaEpMTENXc2VQV0FnVXQyRWFHVVRIOFJqczZHYXlqcElkNV9QV3kw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-14T09:00+01:00",
-      "date": "2026-11-14",
-      "source": "Center for a New American Security | CNAS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUndkR0hCN1YzM1NXTkhnS19CSnVBRmp5dllKbXVxTzNjRENPNGc0ZUl4cURRWWtrNVJCLUtVY09QYmdma0I1RUhhM3o4YzdYRW9mMjc0OV9Lc3NIWmtrdkx3bnlEaEpMTENXc2VQV0FnVXQyRWFHVVRIOFJqczZHYXlqcElkNV9QV3kw?oc=5\" target=\"_blank\">Ukraine Peace Push Turns to NATO and Donbas</a> <font color=\"#6f6f6f\">Center for a New American Security | CNAS</font>",
-      "center_site": "https://cnas.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "تحول مساعي السلام في أوكرانيا إلى حلف شمال الأطلسي ودونباس - مركز الأمن الأمريكي الجديد | CNAS"
     },
     {
       "center": "معهد لوي",
