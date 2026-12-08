@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-08",
+  "slot": "daily",
+  "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
+  "title": "الحوصلة الإخبارية ليوم 08/12/2026",
+  "generated_at": "2026-12-08T06:03:39.119279+01:00",
+  "source_fingerprint": "c7f0004cf4d3597665e80263dbc120ea352a90f113eb6453a61983c8d1d96f0b",
+  "source_news_count": 37,
+  "candidate_audit_attempt_date": "2026-12-08",
+  "candidate_audit_completed": true,
+  "candidate_audit_fingerprint": "c7f0004cf4d3597665e80263dbc120ea352a90f113eb6453a61983c8d1d96f0b",
+  "candidate_audit_version": 3,
+  "event_enrichment_version": 4,
+  "event_enrichment_attempted": true,
+  "event_enrichment_fingerprint": "c7f0004cf4d3597665e80263dbc120ea352a90f113eb6453a61983c8d1d96f0b",
+  "event_enrichment_completed": true,
+  "event_enrichment_sources": [
+    {
+      "country": "إيران",
+      "event": "أفادت جهات إيرانية باندلاع حرائق في أربع ناقلات نفط في مضيق هرمز إثر اصطدامها بألغام بحرية.",
+      "sources": [
+        {
+          "title": "مقتل تسعة أشخاص في غارات على اليمن وحرائق بناقلات نفط في مضيق هرمز - France 24",
+          "source": "France 24",
+          "published": "Mon, 07 Dec 2026 23:19:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMi8gVBVV95cUxNc2d6T0VuQjZQLWdfMGczeHpoU25BSndNcTVfNC1MYjlYTzVMNmpJSGRfLUo4UDdSbHoyaDltTVplekVJQ1NJQTIxUm11Z3dwbFNMMmQxTDlqcVJybEpUeS0xeE1UZE1BNHVSRDlUQm4ydXYyUEc2VjNaNmZOeHFQeG5DeW5SLTdhWlp6Qm9WeE9Bb19VUDZDQmtocVdURmNjelFvUnZmT1UzYXZMNGFqdTBZM2E3YUNlcVZLczM5TUx3ejdfQmZES2w3YUprUGRfU2dXY0NBcjVtUV9ZUDRTYUxVY19aV2ktQkNVSTVaVzRrbmplRklELTVuNl9lMzBuWDJPbjF2X2hJd2VHNFJBMXV2Qm1DclNQOFJDengtSldXQ1I2OW53UmtzWWRaY3QxN3M1SzN6bWdIcnZyRkZVOWlKRFVIUWN1MmFHTWp2NHhBUTZMeVBnR04wWmpTWHVRT1U0dGEwTU1xOHRlemF1LWVrQmtNVlBRWk5FTHF3RVEwanYzZUpGb2EyakNNcDFEU0NIWjJIbDhMTWY0TVhmN1Awd3ZrTTFrb2t2R2UzUW80YzVneUkxNVJCbktMNG1laFRrejFzNHloY0NHRTNfdXJPcG95Z3cwUU16eURyQzlUWWt0YUdQMW9pOXdiSmROYnNGajdNQmF1WkluTGhZUnFHTXBndi1UZzJ1cXZZS2tZcHVURUI3TGQyU09RTVBTSjV4MHpIX0xmZ3N5dDh2dTRNcUxMLTBrY1c4ZUd1Z0NiMFppY2NxUmYxRDhmS21ienFXTnFIQ1ZHV3cxWWJyV1V5LTRrS3NvY2J5TkFvVXUtU2ZnRlBnMXFCdDNHLWxEblhfdEJIQ2pqQjZjWVZ3d201c3d4Tm90RVlkQTcyQ2JuVUV5ekF1WVhqTlAxVGtkYnZzNjZGdmxwN3daSXZnVTNzalhmbXhlXzRYcnBvRkVxcWhScjFwUVhPLTFNalhMT1d2RVQxYXU3U09CVDFSVWJR?oc=5&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "title": "إيراني.. حرائق في 4 ناقلات نفط بمضيق هرمز إثر اصطدامها بألغام بحرية - صدى البلد",
+          "source": "صدى البلد",
+          "published": "Tue, 08 Dec 2026 01:34:00 GMT",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1PQ3c5cm9ibVN6OTdoSzFQanZRZmQzd0NMT0hsRjJlRWZuUnhlTWpGb0dUSVNOamU1V2ItQjBWLXloVUhZS1Q0?oc=5&hl=en-US&gl=US&ceid=US:en"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "libya",
+      "title": "ليبيا",
+      "events": [
+        {
+          "country": "ليبيا",
+          "text": "أكد الاتحاد الإفريقي تأجيل القمة التركية الإفريقية التي كان مقرراً عقدها في ليبيا وسط إحجام أطراف عن الحضور."
+        },
+        {
+          "country": "ليبيا",
+          "text": "شهدت العاصمة طرابلس رصد تحركات لأرتال عسكرية وتشكويلات مسلحة قادمة من مدن في غرب البلاد، بالتزامن مع حالة استنفار وانتشار أمني داخل العاصمة وسط مخاوف من تجدد المواجهات المسلحة."
+        }
+      ]
+    },
+    {
+      "id": "algeria",
+      "title": "الجزائر",
+      "events": [
+        {
+          "country": "الجزائر",
+          "text": "أبدت زعيمة اليمين الفرنسي استعدادها لتطبيع العلاقات مع الجزائر ودعوة الرئيس الجزائري عبد المجيد تبون لزيارة باريس."
+        }
+      ]
+    },
+    {
+      "id": "morocco",
+      "title": "المغرب",
+      "events": []
+    },
+    {
+      "id": "africa_major",
+      "title": "الأحداث الكبرى في إفريقيا",
+      "events": [
+        {
+          "country": "جمهورية الكونغو الديمقراطية",
+          "text": "دعا الجيش الكونغولي إلى اليقظة منددًا بخطة لمهاجمة بوروندي انطلاقًا من الأراضي الكونغولية."
+        }
+      ]
+    },
+    {
+      "id": "terrorism",
+      "title": "مستجدات الإرهاب في القارة الإفريقية والعالم",
+      "events": [
+        {
+          "country": "باكستان",
+          "text": "أدان مجلس الأمن التابع للأمم المتحدة والهجوم المميت الذي شنه مسلحون على منجم ريكو ديك الباكستاني، فيما تعهد رئيس الوزراء بالعدالة بعد الهجوم."
+        }
+      ]
+    },
+    {
+      "id": "middle_east",
+      "title": "مستجدات الأوضاع في منطقة الشرق الأوسط",
+      "events": [
+        {
+          "country": "لبنان",
+          "text": "شهدت منطقة زقاق البلاط بمحيط السرايا الحكومي ببيروت مواجهات بالمفرقعات والغاز المسيل للدموع بين مناصري حزب الله والقوى الأمنية في اليوم السابع للاحتجاجات رفضاً لإحالة شحنة المتفجرات للمجلس العدلي، بالتزامن مع ترؤس الرئيس اللبناني جوزاف عون اجتماعاً أمنياً."
+        },
+        {
+          "country": "العراق",
+          "text": "أكد رئيس الحكومة العراقية أنه في حال عدم تنفيذ إقليم كردستان لقرارات الحكومة الاتحادية المتعلقة بملفات النفط والمنافذ وضبط الحدود، فإن ذلك سيتحول إلى خلاف سياسي وأمني هيكلي."
+        },
+        {
+          "country": "اليمن",
+          "text": "قُتل تسعة أشخاص في غارات جوية نسبها الحوثيون إلى السعودية على مناطق يمنية مختلفة، وأحصى المتحدث باسم القوات الحوثية العميد يحيى سريع تنفيذ 93 غارة خلال 24 ساعة طالت صنعاء وعشر محافظات."
+        },
+        {
+          "country": "اليمن",
+          "text": "أعلنت القوات الحكومية اليمنية تنفيذ عمليات واسعة ضد جماعة الحوثي أسفرت عن سقوط قتلى وجرحى وتدمير آليات عسكرية، بالتزامن مع غارات استهدفت مواقع ومسلخا للدواجن في العاصمة صنعاء."
+        },
+        {
+          "country": "السعودية",
+          "text": "أعلن التحالف بقيادة السعودية اعتراض وتدمير صاروخ باليستي أطلقته جماعة الحوثيين اليمنية باتجاه منطقة الرياض، بالتزامن مع سماع دوي انفجار قوي في العاصمة السعودية."
+        },
+        {
+          "country": "إيران",
+          "text": "أفادت جهات إيرانية باندلاع حرائق في أربع ناقلات نفط في مضيق هرمز إثر اصطدامها بألغام بحرية."
+        },
+        {
+          "country": "إسرائيل",
+          "text": "كشفت تقارير صحفية عن مساع لرئيس جهاز الأمن العام الإسرائيلي الشاباك ديفيد زيني لإنشاء شعبة جديدة لمراقبة المواطنين العرب وسط إسرائيل."
+        }
+      ]
+    },
+    {
+      "id": "international_orgs",
+      "title": "التطورات الكبرى للمنظمات الدولية",
+      "events": [
+        {
+          "country": "الأمم المتحدة",
+          "text": "امتنعت الولايات المتحدة وروسيا عن التصويت على قرار أممي جديد يدين الهجمات على المستشفيات أثناء النزاعات ويطالب بوقفها."
+        },
+        {
+          "country": "الأمم المتحدة",
+          "text": "أحرزت المرشحة الإماراتية لانا نسيبة تقدماً في سباق اختيار الأمين العام للأمم المتحدة خلال الاقتراع الاسترشادي العاشر في مجلس الأمن بارتفاع الأصوات المشجعة لترشحها وانخفاض عدد الدول المعترضة، وسط اعتزام المجلس إجراء الاستطلاع الحادي عشر هذا الأسبوع."
+        },
+        {
+          "country": "الأمم المتحدة",
+          "text": "دعت المبعوثة الأممية إلى ميانمار جولي بيشوب مجلس الأمن إلى التحرك لتنفيذ حكم العدل الدولية بشأن إبادة الروهينغا، محذّرة من استمرار العنف والإفلات من العقاب."
+        }
+      ]
+    },
+    {
+      "id": "world_major",
+      "title": "الأحداث الكبرى في بقية دول العالم",
+      "events": [
+        {
+          "country": "أوروبا",
+          "text": "عززت قوات الناتو بقيادة كندا في إستونيا MNB-LVA قدرات بقاء المدرعات على الجانب الشرقي للحلف، وسط توقيع إستونيا وفرنسا اتفاقيات لتعميق التعاون الدفاعي، وتوقعات بارتفاع الإنفاق العسكري الأوروبي."
+        },
+        {
+          "country": "ألمانيا",
+          "text": "أعاد الجيش الألماني تشكيل قوات الدفاع الجوي التابعة للقوات البرية التي جرى حلها قبل أكثر من 14 عاماً بهدف التصدي لهجمات الطائرات المسيّرة والصواريخ."
+        },
+        {
+          "country": "الولايات المتحدة",
+          "text": "أرجأ مجلس الشيوخ الأمريكي التصويت الأولي على مشروع قانون لتجنب إغلاق وشيك للحكومة الأمريكية، في ظل استمرار العمليات العسكرية في مواجهة إيران والخلافات بين الحزبين بشأن التمويل."
+        },
+        {
+          "country": "الولايات المتحدة",
+          "text": "كشف البنتاغون عن حاجة الجيش الأمريكي إلى 45 مليار دولار لتعويض النقص في مخزون الذخائر وسط خلافات حادة في الكونغرس بشأن التمويل الإضافي."
+        }
+      ]
+    }
+  ]
+}
