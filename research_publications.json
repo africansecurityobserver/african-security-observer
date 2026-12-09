@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T03:40+01:00",
+  "updated": "2026-12-09T19:59+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 59,
+  "count": 56,
   "publications": [
     {
       "center": "مركز إفريقيا للدراسات الاستراتيجية",
@@ -648,20 +648,6 @@
       "relevance_tier": 2,
       "relevance_label": "ليبيا والجزائر",
       "title_ar": "إلى أي مدى ستنتشر الحرب في أوكرانيا؟ كييف تستهدف السفن الروسية في ليبيا"
-    },
-    {
-      "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
-      "center_short": "RUSI",
-      "title": "Times Radio - Ukraine sinks a Russian warship in Libya - Royal United Services Institute (RUSI)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNDhmTkRncFRVb1U4Z2ZvOWFubExpNmJkUUJOQ2hyUXNsMUtqTmk4RnJRa1VfQ28xdUF3SUREbTFWNXVUNlBpMTh0aTVRMDhCdFFsQTBOSm02T2FhMG5lUUs0T09IWGhZUDZ5azJqSFI1eGo4RXFjS3dzNnlBZFdkNGpaUzNMSHJVWmE3d3R4dk1CcE9DNHp0alJNWXpXdw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-23T09:00+01:00",
-      "date": "2026-11-23",
-      "source": "Royal United Services Institute (RUSI)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQNDhmTkRncFRVb1U4Z2ZvOWFubExpNmJkUUJOQ2hyUXNsMUtqTmk4RnJRa1VfQ28xdUF3SUREbTFWNXVUNlBpMTh0aTVRMDhCdFFsQTBOSm02T2FhMG5lUUs0T09IWGhZUDZ5azJqSFI1eGo4RXFjS3dzNnlBZFdkNGpaUzNMSHJVWmE3d3R4dk1CcE9DNHp0alJNWXpXdw?oc=5\" target=\"_blank\">Times Radio - Ukraine sinks a Russian warship in Libya</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
-      "center_site": "https://rusi.org/",
-      "relevance_tier": 2,
-      "relevance_label": "ليبيا والجزائر",
-      "title_ar": "تايمز راديو - أوكرانيا تغرق سفينة حربية روسية في ليبيا - المعهد الملكي للخدمات المتحدة (RUSI)"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -830,6 +816,19 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "الأسواق غير المشروعة وتداخلها مع النزاعات في منطقة الساحل الوسطى - المبادرة العالمية لمكافحة الجريمة المنظمة عبر الوطنية (GI-TOC)"
+    },
+    {
+      "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
+      "center_short": "RUSI",
+      "title": "Putin's war and the future of NATO - Royal United Services Institute (RUSI)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRk16SnVkSGQzUWJwTDJodXIwcE5hQnlJMWNSdVAzLS16WXVCQU52UlhNbGVNQlVKOHJuV3paQjdxUFpTVDhjMjdvYjkyV3lXdmVwaW9xcHFScjNSVWRhbmFjdEU3S0hkeHF4NFVFS0tVZzNHNHJENVNYbmRSd3YwdVpn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-09T17:29+01:00",
+      "date": "2026-12-09",
+      "source": "Royal United Services Institute (RUSI)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNRk16SnVkSGQzUWJwTDJodXIwcE5hQnlJMWNSdVAzLS16WXVCQU52UlhNbGVNQlVKOHJuV3paQjdxUFpTVDhjMjdvYjkyV3lXdmVwaW9xcHFScjNSVWRhbmFjdEU3S0hkeHF4NFVFS0tVZzNHNHJENVNYbmRSd3YwdVpn?oc=5\" target=\"_blank\">Putin's war and the future of NATO</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
+      "center_site": "https://rusi.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
     },
     {
       "center": "مؤسسة كونراد أديناور",
@@ -1390,48 +1389,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الحرب \"الباردة\" الجديدة: الثلاجات المخترقة تكشف عن ثغرات أمنية في البنية التحتية"
-    },
-    {
-      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
-      "center_short": "UNIDIR",
-      "title": "2024 Training on Norms, International Law and Cyberspace: Cybersecurity in international law",
-      "url": "https://unidir.org/video/cybersecurity-in-international-law/",
-      "published": "2026-11-09T17:02+01:00",
-      "date": "2026-11-09",
-      "source": "UNIDIR",
-      "description": "",
-      "center_site": "https://unidir.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "2024 التدريب على القواعد والقانون الدولي والفضاء الإلكتروني: الأمن السيبراني في القانون الدولي"
-    },
-    {
-      "center": "المعهد الفرنسي للعلاقات الدولية (IFRI)",
-      "center_short": "IFRI",
-      "title": "From Africa to Ukraine: An Investigation into African Prisoners of War - l'Institut français des relations internationales (IFRI)",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnRxc1JjSEhjVFFUUjU4QzQ2WWN6WHlna2VhVDZKS3Vhdkk0djBRR2h1VzVTSzdJUVhPSVlmamhpNURiWS12S2JvSHlZUWhvUU8zVDN5Y0J3dV9lVmczMy11bERPbUNpSlpMR0JaUHpoOTNuNFRRbWZNN0xGbUJRcTBYUUJhTVh3?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-09T12:52+01:00",
-      "date": "2026-11-09",
-      "source": "l'Institut français des relations internationales (IFRI)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbnRxc1JjSEhjVFFUUjU4QzQ2WWN6WHlna2VhVDZKS3Vhdkk0djBRR2h1VzVTSzdJUVhPSVlmamhpNURiWS12S2JvSHlZUWhvUU8zVDN5Y0J3dV9lVmczMy11bERPbUNpSlpMR0JaUHpoOTNuNFRRbWZNN0xGbUJRcTBYUUJhTVh3?oc=5\" target=\"_blank\">From Africa to Ukraine: An Investigation into African Prisoners of War</a> <font color=\"#6f6f6f\">l'Institut français des relations internationales (IFRI)</font>",
-      "center_site": "https://ifri.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "من أفريقيا إلى أوكرانيا: تحقيق في أسرى الحرب الأفارقة - المعهد الفرنسي للعلاقات الدولية (IFRI)"
-    },
-    {
-      "center": "مبادرة الإصلاح العربي",
-      "center_short": "Arab Reform Initiative",
-      "title": "Who Gets to Explain the War? Institutional Risk and the Politics of Expertise on the Middle East and North Africa - Arab Reform Initiative",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMGNwbzVuNEZYWHdMNGxxYnNNTG5JclBaZ0kwSVJ2WU1ZRVZ5NW9hZ2ttMXhQUTlGc1lGa0pkUHdKTXZDcW1qclE2aHdZTlBkQjVGYmJ6c2h5aWlaRU5iUUYxTkkwczh3RGJEcnZlUjJ5dkN2RjBubzVOWC1QS3RaYXZtR2JwWDEzb2RqMzd0RmFCOU1oTDlvcFFfcHVIYjVPZms1czRhdmlQU21Rd2lnTHlPSTlTZ3hQeDVPbm5jWkxfdUk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-09T09:00+01:00",
-      "date": "2026-11-09",
-      "source": "Arab Reform Initiative",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMGNwbzVuNEZYWHdMNGxxYnNNTG5JclBaZ0kwSVJ2WU1ZRVZ5NW9hZ2ttMXhQUTlGc1lGa0pkUHdKTXZDcW1qclE2aHdZTlBkQjVGYmJ6c2h5aWlaRU5iUUYxTkkwczh3RGJEcnZlUjJ5dkN2RjBubzVOWC1QS3RaYXZtR2JwWDEzb2RqMzd0RmFCOU1oTDlvcFFfcHVIYjVPZms1czRhdmlQU21Rd2lnTHlPSTlTZ3hQeDVPbm5jWkxfdUk?oc=5\" target=\"_blank\">Who Gets to Explain the War? Institutional Risk and the Politics of Expertise on the Middle East and North Africa</a> <font color=\"#6f6f6f\">Arab Reform Initiative</",
-      "center_site": "https://arab-reform.net/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "من يحق له تفسير الحرب؟ المخاطر المؤسسية وسياسات الخبرة بشأن الشرق الأوسط وشمال أفريقيا - مبادرة الإصلاح العربي"
     }
   ]
 }
