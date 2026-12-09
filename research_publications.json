@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:46+01:00",
+  "updated": "2026-12-09T03:40+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,8 +605,22 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 58,
+  "count": 59,
   "publications": [
+    {
+      "center": "مركز إفريقيا للدراسات الاستراتيجية",
+      "center_short": "Africa Center for Strategic Studies",
+      "title": "Growing Militarization of the Chad–Sudan–Libya Borderlands Contributes to Expanding Security Threat in the Central Sahara - Africa Center for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldrNHMxTkZjcXU2N3V5QVRJWnNGNk55b2pDTGFFX1pBb090alF2X3p5SEMxNHdNYzBFZ3dRVWI5bWVhVzdvOXRVQ2tPdWlqNFQxM1BrOEhTd3dIVmRkcUNsY1hNQ2hLUE9ydDF6dFBjTXN3TDlyamx3SDhiZkxMRjBn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-08T23:10+01:00",
+      "date": "2026-12-08",
+      "source": "Africa Center for Strategic Studies",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldrNHMxTkZjcXU2N3V5QVRJWnNGNk55b2pDTGFFX1pBb090alF2X3p5SEMxNHdNYzBFZ3dRVWI5bWVhVzdvOXRVQ2tPdWlqNFQxM1BrOEhTd3dIVmRkcUNsY1hNQ2hLUE9ydDF6dFBjTXN3TDlyamx3SDhiZkxMRjBn?oc=5\" target=\"_blank\">Growing Militarization of the Chad–Sudan–Libya Borderlands Contributes to Expanding Security Threat in the Central Sahara</a> <font color=\"#6f6f6f\">Africa Center for Strategic Studies</font>",
+      "center_site": "https://africacenter.org/",
+      "relevance_tier": 2,
+      "relevance_label": "ليبيا والجزائر",
+      "title_ar": "التصعيد العسكري المتزايد في المناطق الحدودية بين تشاد والسودان وليبيا يساهم في توسيع نطاق التهديد الأمني في وسط الصحراء - المركز الأفريقي للدراسات الاستراتيجية"
+    },
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
       "center_short": "ACLED",
@@ -820,16 +834,16 @@
     {
       "center": "مؤسسة كونراد أديناور",
       "center_short": "Konrad Adenauer Stiftung",
-      "title": "Regional Programme Security Policy Dialogue West Africa - Sahel (SIPODI West Africa - Sahel) - Konrad-Adenauer-Stiftung",
-      "url": "https://news.google.com/rss/articles/CBMisARBVV95cUxQRWdNX21ZTkJaSm1pQjFNdHNfa3RDZE9EOXpCYUJNNzhrSTk5ZnBlcUJtVGtwYmE3QU90M2stVHZ5WVFrX0x0dWFFNVF4eU8tWXdFWjJ3d25xT1ZVSW05ZzVPb0tnaDlibjFDaWtOR291WjdjaThlajRZSlNfbzFzM01HMVdDY2pxelNaaVpfVGpzNlhaU1ZkdVVrNF9oU2I2ekQ3aE1JS1gyRHp4aTBHRENNWWVvSm02a2VwSlRVQUljcUJYSGdOM3VCQ191THowMlU3VGFYT2ZpX2RMNHFibGIwcWN3VkwzOUd1TWQ1SkwydU5wUTJvU3BudVkxRG5fRWhwbjJZcW01S3RWOHNmeVktS1plWVVCRnVzS09LY1FxTHNZUzZWaUVPb2JLeFlzZ0Z5M09LZlM1dFRDX2lraW5yMHJOQkt5LXNhSVMxWDljT0RIVkVVNUZNQUN3OVVTUXE3b1pUdWh4WEpUN2d0Ynk2RThPSXZTRk53djROSTlYY2d5S2NiY1JPUm5TaEFwa2hLLWUtUFY3bVRCNTQzY2VxSElrUGRsZkdkcUtZMElDcmZtMkNqX0w3dWQ4QjFNYk93dWpzUV9PM2VEanFBSHA4SE95d2FDZTlRY0RuV0QyVXhQMUVmRlZNS3RpZXlfT1RYSldHTmJZMEkyQlFwSklUanBHQTZKbmE0VUZUdUxrZGVaei1TTnlQSWRFWHdTTlVCNnZZY2NfTVVBMEJWVg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-13T00:14+01:00",
-      "date": "2026-11-13",
+      "title": "BELARUS AND UKRAINE IN THE CONTEXT OF EUROPEAN SECURITY: PERSPECTIVES FROM “WITHIN” AND “WITHOUT” - Konrad-Adenauer-Stiftung",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMHg4OWxZbWhkR2c2RjhrNzZVY1VCczI5bHU2MjlsY3lFYjBuS1pNLU9hYzBOcmJtX0J5UWlZM1Z3VnJHNjVEYWxzRGNmQk5BbXJ2WmNrMVpTblFIbzA0QUpHWWJHblp6MWZENHl4R3drbU1hbkowQldNUE9MWUwxcmlMZFdiTFlsZmctNFRvQ1Rkc1NaMmhRSnhfVnRYNEtQNFBvTUhFUVZwS3ROVVZxejVFaldyMTRvdG0xZG9kXzc5bHRZa1ZIRk1SVnhZVXBOb3BxbGQ5cnNDNlR4RW5TempuVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-08T17:16+01:00",
+      "date": "2026-12-08",
       "source": "Konrad-Adenauer-Stiftung",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisARBVV95cUxQRWdNX21ZTkJaSm1pQjFNdHNfa3RDZE9EOXpCYUJNNzhrSTk5ZnBlcUJtVGtwYmE3QU90M2stVHZ5WVFrX0x0dWFFNVF4eU8tWXdFWjJ3d25xT1ZVSW05ZzVPb0tnaDlibjFDaWtOR291WjdjaThlajRZSlNfbzFzM01HMVdDY2pxelNaaVpfVGpzNlhaU1ZkdVVrNF9oU2I2ekQ3aE1JS1gyRHp4aTBHRENNWWVvSm02a2VwSlRVQUljcUJYSGdOM3VCQ191THowMlU3VGFYT2ZpX2RMNHFibGIwcWN3VkwzOUd1TWQ1SkwydU5wUTJvU3BudVkxRG5fRWhwbjJZcW01S3RWOHNmeVktS1plWVVCRnVzS09LY1FxTHNZUzZWaUVPb2JLeFlzZ0Z5M09LZlM1dFRDX2lraW5yMHJOQkt5LXNhSVMxWD",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMHg4OWxZbWhkR2c2RjhrNzZVY1VCczI5bHU2MjlsY3lFYjBuS1pNLU9hYzBOcmJtX0J5UWlZM1Z3VnJHNjVEYWxzRGNmQk5BbXJ2WmNrMVpTblFIbzA0QUpHWWJHblp6MWZENHl4R3drbU1hbkowQldNUE9MWUwxcmlMZFdiTFlsZmctNFRvQ1Rkc1NaMmhRSnhfVnRYNEtQNFBvTUhFUVZwS3ROVVZxejVFaldyMTRvdG0xZG9kXzc5bHRZa1ZIRk1SVnhZVXBOb3BxbGQ5cnNDNlR4RW5TempuVQ?oc=5\" target=\"_blank\">BELARUS AND UKRAINE IN THE CONTEXT OF EUROPEAN SECURITY: PERSPECTIVES FROM “WITHIN” AND “WITHOUT”</a> <font color=\"#6f6f6",
       "center_site": "https://kas.de/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "البرنامج الإقليمي للحوار بشأن السياسة الأمنية في غرب أفريقيا - منطقة الساحل (SIPODI غرب أفريقيا - منطقة الساحل) - مؤسسة كونراد أديناور"
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "بيلاروسيا وأوكرانيا في سياق الأمن الأوروبي: وجهات نظر من \"الداخل\" و\"الخارج\" - مؤسسة كونراد أديناور"
     },
     {
       "center": "مؤسسة أبحاث المراقب (ORF)",
