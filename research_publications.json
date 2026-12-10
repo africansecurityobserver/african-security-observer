@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T19:59+01:00",
+  "updated": "2026-12-10T09:51+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 56,
+  "count": 57,
   "publications": [
     {
       "center": "مركز إفريقيا للدراسات الاستراتيجية",
@@ -818,6 +818,20 @@
       "title_ar": "الأسواق غير المشروعة وتداخلها مع النزاعات في منطقة الساحل الوسطى - المبادرة العالمية لمكافحة الجريمة المنظمة عبر الوطنية (GI-TOC)"
     },
     {
+      "center": "مجلس العلاقات الخارجية",
+      "center_short": "CFR",
+      "title": "A Conversation With Senator Elizabeth Warren - Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GbHdGdmZmQTdlQ09DeVZ2MVVmYTlFMDEtTXlRZ0RSd0pPQ2JoaHA3N0tjVkpRR1AtREphcmI0X085dFFlNnl4eGE3aE5PdTZUOWh5V3YxOXlSX0lOZ2hqb19pSkljODNNUTFPcjFUd0d1cGRoLTdKb25B?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-09T21:08+01:00",
+      "date": "2026-12-09",
+      "source": "Council on Foreign Relations",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1GbHdGdmZmQTdlQ09DeVZ2MVVmYTlFMDEtTXlRZ0RSd0pPQ2JoaHA3N0tjVkpRR1AtREphcmI0X085dFFlNnl4eGE3aE5PdTZUOWh5V3YxOXlSX0lOZ2hqb19pSkljODNNUTFPcjFUd0d1cGRoLTdKb25B?oc=5\" target=\"_blank\">A Conversation With Senator Elizabeth Warren</a> <font color=\"#6f6f6f\">Council on Foreign Relations</font>",
+      "center_site": "https://cfr.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "محادثة مع السيناتورة إليزابيث وارن - مجلس العلاقات الخارجية"
+    },
+    {
       "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
       "center_short": "RUSI",
       "title": "Putin's war and the future of NATO - Royal United Services Institute (RUSI)",
@@ -828,7 +842,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNRk16SnVkSGQzUWJwTDJodXIwcE5hQnlJMWNSdVAzLS16WXVCQU52UlhNbGVNQlVKOHJuV3paQjdxUFpTVDhjMjdvYjkyV3lXdmVwaW9xcHFScjNSVWRhbmFjdEU3S0hkeHF4NFVFS0tVZzNHNHJENVNYbmRSd3YwdVpn?oc=5\" target=\"_blank\">Putin's war and the future of NATO</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
       "center_site": "https://rusi.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "حرب بوتين ومستقبل الناتو - المعهد الملكي للخدمات المتحدة (RUSI)"
     },
     {
       "center": "مؤسسة كونراد أديناور",
@@ -843,6 +858,20 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "بيلاروسيا وأوكرانيا في سياق الأمن الأوروبي: وجهات نظر من \"الداخل\" و\"الخارج\" - مؤسسة كونراد أديناور"
+    },
+    {
+      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "center_short": "FIIA",
+      "title": "The anatomy of war economy: How European societies can prepare, adapt and endure - FIIA - Finnish Institute of International Affairs",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTnRyc09KUnN4dWxLLW1SdWh6ZlE1cF9fa3NXNGNCbjh3LXVraTljUVlxMnBCbk1JT2MzbENPY2huTl84S2RXVHN1Zk8zU21IaUZKUEh1TWlDalFTMWxWeUNXYnRocnpp?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-08T08:31+01:00",
+      "date": "2026-12-08",
+      "source": "FIIA - Finnish Institute of International Affairs",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTnRyc09KUnN4dWxLLW1SdWh6ZlE1cF9fa3NXNGNCbjh3LXVraTljUVlxMnBCbk1JT2MzbENPY2huTl84S2RXVHN1Zk8zU21IaUZKUEh1TWlDalFTMWxWeUNXYnRocnpp?oc=5\" target=\"_blank\">The anatomy of war economy: How European societies can prepare, adapt and endure</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
+      "center_site": "https://fiia.fi/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "تشريح اقتصاد الحرب: كيف يمكن للمجتمعات الأوروبية أن تستعد وتتكيف وتصمد - المعهد الفنلندي للشؤون الدولية (FIIA)"
     },
     {
       "center": "مؤسسة أبحاث المراقب (ORF)",
@@ -1375,20 +1404,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الاستعداد للحرب 2030: سيناريو: تعزيز استعداد المملكة المتحدة وحلف شمال الأطلسي - مؤسسة راند"
-    },
-    {
-      "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
-      "center_short": "ASPI",
-      "title": "The new ‘cold’ war: hacked fridges reveal infrastructure-security gaps",
-      "url": "https://www.aspistrategist.org.au/the-new-cold-war-hacked-fridges-reveal-infrastructure-security-gaps/",
-      "published": "2026-11-10T04:55+01:00",
-      "date": "2026-11-10",
-      "source": "ASPI",
-      "description": "A wave of cyberattacks on European supermarkets last week exposed a vulnerability that extends well beyond refrigeration. For Australia, the national security challenge is protecting the interconnected critical infrastructure systems that sustain our economy, essential ...",
-      "center_site": "https://aspistrategist.org.au/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الحرب \"الباردة\" الجديدة: الثلاجات المخترقة تكشف عن ثغرات أمنية في البنية التحتية"
     }
   ]
 }
