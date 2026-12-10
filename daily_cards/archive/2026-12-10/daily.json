@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 10/12/2026",
-  "generated_at": "2026-12-10T06:58:04.752575+01:00",
-  "source_fingerprint": "bcb0adebdcf6ee8c8688c5966606521dc51d2232e1ba7b993ce8794ff06b9ee7",
-  "source_news_count": 59,
+  "generated_at": "2026-12-10T08:55:59.604359+01:00",
+  "source_fingerprint": "c972c35663c5022d11bc2c8fafb35b84d4814dd44c44ca45fc65bf330f174c44",
+  "source_news_count": 82,
   "candidate_audit_attempt_date": "2026-12-10",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "bcb0adebdcf6ee8c8688c5966606521dc51d2232e1ba7b993ce8794ff06b9ee7",
+  "candidate_audit_fingerprint": "c972c35663c5022d11bc2c8fafb35b84d4814dd44c44ca45fc65bf330f174c44",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "bcb0adebdcf6ee8c8688c5966606521dc51d2232e1ba7b993ce8794ff06b9ee7",
+  "event_enrichment_fingerprint": "c972c35663c5022d11bc2c8fafb35b84d4814dd44c44ca45fc65bf330f174c44",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -24,7 +24,12 @@
     {
       "id": "algeria",
       "title": "الجزائر",
-      "events": []
+      "events": [
+        {
+          "country": "الجزائر",
+          "text": "نشرت صحيفة المساء تقريراً تحليلياً حول تنويع الجزائر لمسارات التعاون العسكري."
+        }
+      ]
     },
     {
       "id": "morocco",
@@ -48,7 +53,12 @@
     {
       "id": "terrorism",
       "title": "مستجدات الإرهاب في القارة الإفريقية والعالم",
-      "events": []
+      "events": [
+        {
+          "country": "نيجيريا",
+          "text": "طلبت نيجيريا مساعدة الولايات المتحدة وسط تزايد العنف الجهادي والهجمات القاتلة التي تستهدف المسيحيين."
+        }
+      ]
     },
     {
       "id": "middle_east",
@@ -64,7 +74,7 @@
         },
         {
           "country": "اليمن",
-          "text": "أفادت مصادر إعلامية حوثية بمقتل 15 شخصاً على الأقل وإصابة العشرات جراء غارات جوية سعودية استهدفت صنعاء وتعز، تزامناً مع تبني الحوثيين استهداف برج المملكة في الرياض بهجوم أسفر عن إصابة 13 شخصاً."
+          "text": "أفادت مصادر إعلامية حوثية بمقتل 15 شخصاً على الأقل وإصابة العشرات جراء غارات جوية سعودية استهدفت صنعاء وتعز والحديدة وذمار، تزامناً مع تبني الحوثيين استهداف برج المملكة في الرياض بهجوم أسفر عن إصابة 13 شخصاً."
         },
         {
           "country": "السعودية",
@@ -101,6 +111,10 @@
         {
           "country": "كولومبيا",
           "text": "نجا الرئيس الكولومبي أبيلاردو دي لا إسبرييا من هجوم بطائرة مسيّرة استهدف مروحيته في إقليم نارينيو جنوب غربي البلاد، مما أسفر عن مقتل شخص وإصابة آخر بجروح."
+        },
+        {
+          "country": "أوكرانيا",
+          "text": "أسفرت غارة روسية استهدفت مركزاً تجارياً في مدينة تشيرنيهيف شمال أوكرانيا عن مقتل شخص وإصابة أكثر من 30 آخرين."
         },
         {
           "country": "الولايات المتحدة",
