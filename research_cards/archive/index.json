@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:37:45+01:00",
+  "updated": "2026-12-11T18:08:20+01:00",
   "years": [
     {
       "year": "2026",
@@ -7,6 +7,16 @@
         {
           "month": "12",
           "cards": [
+            {
+              "date": "2026-12-10",
+              "title": "Why Jordan’s conference on the laws of war matters",
+              "subject": "Why Jordan’s conference on the laws of war matters",
+              "path": "2026-12/20261210_9c5a0b013abb.json",
+              "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
+              "source_title": "Why Jordan’s conference on the laws of war matters",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
             {
               "date": "2026-12-08",
               "title": "التصعيد العسكري المتزايد في المناطق الحدودية بين تشاد والسودان وليبيا يساهم في توسيع نطاق التهديد الأمني في وسط الصحراء - المركز الأفريقي للدراسات الاستراتيجية",
