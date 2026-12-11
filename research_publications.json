@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T09:51+01:00",
+  "updated": "2026-12-11T05:26+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -706,20 +706,6 @@
       "title_ar": "بدون مراقبي الأمم المتحدة، يواجه الصحراء الغربية خطر التصعيد العسكري - معهد الدراسات الأمنية في أفريقيا"
     },
     {
-      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
-      "center_short": "UNIDIR",
-      "title": "Enhancing Oversight of Firearms Provided to West African Civilian Auxiliary Security Groups - UNIDIR",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUUZFdm5BdDBoeHJJNXQ5YXhPZGN6VzU5YXVLajJMcmlvbEtkbFhKSzVteGhKXzRkSzZ1bVBMVFVycWVEVGpmVHBqOUFZYjNtNnVZa0lfcEg5SkVYanVac3F2UFJlOG1lX3NDSm9zUE01U3FkYzktWUlWMWEyVXlPUkUtNlJ1Y1NFSnc1YlZJVGw5dXVWbl9nalNiSTJWYWUyOHJqN1hZMzZEMHpwT0RsUUR1bWpZRmVsUlItVnBseUpNOC03Ry1oY2Z4VjZydw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-30T15:29+01:00",
-      "date": "2026-11-30",
-      "source": "UNIDIR",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPUUZFdm5BdDBoeHJJNXQ5YXhPZGN6VzU5YXVLajJMcmlvbEtkbFhKSzVteGhKXzRkSzZ1bVBMVFVycWVEVGpmVHBqOUFZYjNtNnVZa0lfcEg5SkVYanVac3F2UFJlOG1lX3NDSm9zUE01U3FkYzktWUlWMWEyVXlPUkUtNlJ1Y1NFSnc1YlZJVGw5dXVWbl9nalNiSTJWYWUyOHJqN1hZMzZEMHpwT0RsUUR1bWpZRmVsUlItVnBseUpNOC03Ry1oY2Z4VjZydw?oc=5\" target=\"_blank\">Enhancing Oversight of Firearms Provided to West African Civilian Auxiliary Security Groups</a> <font color=\"#6f6f6f\">UNIDIR</font>",
-      "center_site": "https://unidir.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "تعزيز الرقابة على الأسلحة النارية المقدمة إلى الجماعات الأمنية المدنية المساعدة في غرب أفريقيا - معهد الأمم المتحدة لبحوث نزع السلاح (UNIDIR)"
-    },
-    {
       "center": "المعهد الدولي لمكافحة الإرهاب (ICT)",
       "center_short": "ICT",
       "title": "The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview - International Institute for Counter-Terrorism",
@@ -816,6 +802,32 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "الأسواق غير المشروعة وتداخلها مع النزاعات في منطقة الساحل الوسطى - المبادرة العالمية لمكافحة الجريمة المنظمة عبر الوطنية (GI-TOC)"
+    },
+    {
+      "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
+      "center_short": "ASPI",
+      "title": "Why Jordan’s conference on the laws of war matters",
+      "url": "https://www.aspistrategist.org.au/why-jordans-conference-on-the-laws-of-war-matters/",
+      "published": "2026-12-10T20:00+01:00",
+      "date": "2026-12-10",
+      "source": "ASPI",
+      "description": "It has not been a good year for the law of armed conflict, otherwise known as international humanitarian law (IHL). In an opinion piece this month, Australian Foreign Minister Senator Penny Wong and Mirjana Spoljaric, ...",
+      "center_site": "https://aspistrategist.org.au/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
+      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
+      "center_short": "UNIDIR",
+      "title": "Weapons and Ammunition Management in Africa Insight: 2025 Update",
+      "url": "https://unidir.org/publication/weapons-and-ammunition-management-in-africa-insight-2025-update/",
+      "published": "2026-12-10T14:11+01:00",
+      "date": "2026-12-10",
+      "source": "UNIDIR",
+      "description": "",
+      "center_site": "https://unidir.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -1156,16 +1168,15 @@
     {
       "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
       "center_short": "BIPSS",
-      "title": "From Border Controls to Battle Zones: The New Risks of Global Labor Migration",
-      "url": "https://bipss.org.bd/from-border-controls-to-battle-zones-the-new-risks-of-global-labor-migration/",
-      "published": "2026-11-24T05:27+01:00",
+      "title": "From Border Controls To Battle Zones: The New Risks Of Global Labor Migration - Bangladesh Institute Of Peace And Security Studies | BIPSS",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHJEUU1KWXlLLVd1aUxSb1YzUWF0WU51ajdWQkxiZ0FoS0JvWjZyUnFlTzVlZzlPa1RXVE9fMFFhVXpEeGh0SnRZUGlCSGdsOW0wSHU2U050T3YyMktiX1luRXhFS1Zzalh1VFA1NDQwX2xRdEJQdFVja3J6d09CemF2YmdLSmZEWjc0VkJiUlVHVjNPN2xhRWtlTm8ydFk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-11-24T05:38+01:00",
       "date": "2026-11-24",
-      "source": "BIPSS",
-      "description": "BIPSS Research Assistant Jannatul Toba examines how global labour migration is increasingly shaped by border restrictions, political interests, security concerns and geopolitical conflicts. Toba highlights the contradiction between destination countries’ dependence on foreign labour and their increasingly restrictive approaches towards migrant populations, questioning why workers who contribute to economic stability are often denied adequate protection …",
+      "source": "Bangladesh Institute Of Peace And Security Studies | BIPSS",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHJEUU1KWXlLLVd1aUxSb1YzUWF0WU51ajdWQkxiZ0FoS0JvWjZyUnFlTzVlZzlPa1RXVE9fMFFhVXpEeGh0SnRZUGlCSGdsOW0wSHU2U050T3YyMktiX1luRXhFS1Zzalh1VFA1NDQwX2xRdEJQdFVja3J6d09CemF2YmdLSmZEWjc0VkJiUlVHVjNPN2xhRWtlTm8ydFk?oc=5\" target=\"_blank\">From Border Controls To Battle Zones: The New Risks Of Global Labor Migration</a> <font color=\"#6f6f6f\">Bangladesh Institute Of Peace And Security Studies | BIPSS</font>",
       "center_site": "https://bipss.org.bd/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "من ضوابط الحدود إلى مناطق القتال: المخاطر الجديدة للهجرة العالمية للعمالة"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
     },
     {
       "center": "المجلس الأطلسي",
@@ -1390,20 +1401,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الإرهاب في عام 2040: كيفية التصدي للحرب غير المتكافئة في عالم مترابط للغاية"
-    },
-    {
-      "center": "مؤسسة RAND",
-      "center_short": "RAND",
-      "title": "Ready for War 2030: A Scenario: Bolstering the UK and NATO's Preparedness - RAND",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzNQa01QbHVsQmlxdGx2WnBfemNOclhsQktvN3JpWVNhT2dCYUs2T0Y5cXhCdy16UjFBMS0zS3pEN3hLd0xtZU9wWWluSG9qTFczYnVqak9NRjI4anZIV2hpRk5jbHAwSEUxcXFpdkxTbThxaEtXTEJqWWd3Zml2Wk5mVl8zYUJHaEZwQV9oT0N1eFBaR2dN?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-11T03:48+01:00",
-      "date": "2026-11-11",
-      "source": "RAND",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzNQa01QbHVsQmlxdGx2WnBfemNOclhsQktvN3JpWVNhT2dCYUs2T0Y5cXhCdy16UjFBMS0zS3pEN3hLd0xtZU9wWWluSG9qTFczYnVqak9NRjI4anZIV2hpRk5jbHAwSEUxcXFpdkxTbThxaEtXTEJqWWd3Zml2Wk5mVl8zYUJHaEZwQV9oT0N1eFBaR2dN?oc=5\" target=\"_blank\">Ready for War 2030: A Scenario: Bolstering the UK and NATO's Preparedness</a> <font color=\"#6f6f6f\">RAND</font>",
-      "center_site": "https://rand.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الاستعداد للحرب 2030: سيناريو: تعزيز استعداد المملكة المتحدة وحلف شمال الأطلسي - مؤسسة راند"
     }
   ]
 }
