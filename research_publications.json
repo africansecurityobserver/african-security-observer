@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T22:59+01:00",
+  "updated": "2026-12-12T13:20+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 58,
+  "count": 57,
   "publications": [
     {
       "center": "مركز إفريقيا للدراسات الاستراتيجية",
@@ -814,7 +814,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0dVY1ZnekpzbjNfa1Eza21tY2ZyZVVWNGhjVnBMWGtTUWNIazdBWVRlTjMyYl9FTkdlVHozMXRsNl9PQkhYY19CR3YwR0FuOU02VXE3MTJWRWVhTEhVNjFTTUhqUW5UUnh1Y0F2VWxJSjlyOGt2YjI1a1RsaVJSQUZnU2NFNGgyd05RZFdzRjJiR3NCRU1rZUhSa2cwcFZQMEctNGlaNmFXcXBBYnFJMnlEYlVLaVdhMFFZN2E3czVobWhqV1lqMTlBVEVqUTZ5TnVfVGxTRUZ6UE90UTk1MU1wZVNLUTQwMkswMGpUVm50OW1EbDZJeUlRTXJHWXNJRzJPMlpqYmRhczJfQTRFRnhtM1FtRS1FQVpQRktCUVp5U1NWYmdJVWh6QnQzZ2s0TE5QRTA3RWZQZ0VyRHVlcGh2Zmg?oc=5\" target=\"",
       "center_site": "https://isdp.eu/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "نقلت قناة ChannelNews Asia (باللغة الإندونيسية) عن جينيفيف دونيلون-ماي قولها إن الصين تعزز شبكتها للبيع بالتجزئة التعاونية التي يعود تاريخها إلى عقود لتعزيز مرونة سلسلة التوريد والأمن الغذائي - معهد سياسة الأمن والتنمية"
     },
     {
       "center": "المجلس الأطلسي",
@@ -827,7 +828,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa01Vdy1DelduX2xHWGdTdGZWMHhWbTllUmM1clZRSWJfWlk4Ry1EUURtangyb0ZrWmE4QjYxRnFqN2I4RDA3RFZSU1pIQnJORnhPT1EtWUFHcFpjZXhqeHBXRUhNQktEaTJ4RzZIdGdhbi1pbHNYZzVnaXlmWU92UENRWi1lLVdBekFlN0lvdml5RHlSVHZqSXJBa1hGbUV2NWR2LURUMWRjb05idExVb3hJQmoxZE5mZlc5X2lXOGFsVHBUQ1I5T0tGTHJMajRQcUJmTEVzMmc3RTVJc2szRGJwMA?oc=5\" target=\"_blank\">US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress</a> <font color=\"#",
       "center_site": "https://atlanticcouncil.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "السيناتور الأمريكي كريس كونز: إصلاح العلاقات التجارية مع الحلفاء هو \"المهمة الأولى\" للكونغرس الجديد - المجلس الأطلسي"
     },
     {
       "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
@@ -840,7 +842,8 @@
       "description": "",
       "center_site": "https://unidir.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "رؤى حول إدارة الأسلحة والذخائر في أفريقيا: تحديث 2024"
     },
     {
       "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
@@ -853,7 +856,8 @@
       "description": "It has not been a good year for the law of armed conflict, otherwise known as international humanitarian law (IHL). In an opinion piece this month, Australian Foreign Minister Senator Penny Wong and Mirjana Spoljaric, ...",
       "center_site": "https://aspistrategist.org.au/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "لماذا يُعدّ مؤتمر الأردن بشأن قوانين الحرب مهمًا؟"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -894,7 +898,8 @@
       "description": "Maksym Beznosiuk, a regional expert for Europe at ACLED, suggested attacking critical infrastructure across Europe could have a knock-on impact on the UK’s economy.",
       "center_site": "https://acleddata.com/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "كيف يمكن لروسيا استخدام الحرب الهجينة ضد الأسواق المالية البريطانية"
     },
     {
       "center": "مؤسسة كونراد أديناور",
@@ -1201,7 +1206,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHJEUU1KWXlLLVd1aUxSb1YzUWF0WU51ajdWQkxiZ0FoS0JvWjZyUnFlTzVlZzlPa1RXVE9fMFFhVXpEeGh0SnRZUGlCSGdsOW0wSHU2U050T3YyMktiX1luRXhFS1Zzalh1VFA1NDQwX2xRdEJQdFVja3J6d09CemF2YmdLSmZEWjc0VkJiUlVHVjNPN2xhRWtlTm8ydFk?oc=5\" target=\"_blank\">From Border Controls To Battle Zones: The New Risks Of Global Labor Migration</a> <font color=\"#6f6f6f\">Bangladesh Institute Of Peace And Security Studies | BIPSS</font>",
       "center_site": "https://bipss.org.bd/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "من ضوابط الحدود إلى مناطق القتال: المخاطر الجديدة للهجرة العالمية للعمالة - معهد بنغلاديش للدراسات المتعلقة بالسلام والأمن | BIPSS"
     },
     {
       "center": "المجلس الأطلسي",
@@ -1398,20 +1404,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "التوترات بين الأرجنتين والمملكة المتحدة بشأن جزر فوكلاند المتنازع عليها تتصاعد"
-    },
-    {
-      "center": "معهد جنيف للسياسات الأمنية (GCSP)",
-      "center_short": "GCSP",
-      "title": "Terrorism in 2040 : How to Counter Asymmetric Warfare in a Hyperconnected World",
-      "url": "https://www.gcsp.ch/publications/terrorism-2040-how-counter-asymmetric-warfare-hyperconnected-world",
-      "published": "2026-11-12T12:27+01:00",
-      "date": "2026-11-12",
-      "source": "GCSP",
-      "description": "<span>Terrorism in 2040 : How to Counter Asymmetric Warfare in a Hyperconnected World </span> <span><span>Antoine</span></span> <span><time datetime=\"2026-11-12T12:27:33+01:00\" title=\"Thursday, November 12, 2026 - 12:27\">Thu, 11/12/2026 - 12:27</time> </span> <div>External publications</div> <div>Global</div> <div><p>Bringing together contributions from internationally recognised experts, this research explores how terrorism may evolve by 2040 and examines the emerging challenges facing NATO and",
-      "center_site": "https://gcsp.ch/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الإرهاب في عام 2040: كيفية التصدي للحرب غير المتكافئة في عالم مترابط للغاية"
     }
   ]
 }
