@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:12:06.024103+00:00",
+  "updated": "2026-12-13T13:45:22.194290+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -14143,16 +14143,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 13/12/2026",
-      "generated_at": "2026-12-13T10:09:15.144621+01:00",
-      "source_fingerprint": "4a7ebd23ba38705b38b837268653d3f7c58bc1083f2cc5941a25259accabc241",
-      "source_news_count": 52,
+      "generated_at": "2026-12-13T14:44:36.846619+01:00",
+      "source_fingerprint": "a6e1746dd49b9b7f76356c04b1d03ae91b872eba2f90b067491238f87bb7ed43",
+      "source_news_count": 71,
       "candidate_audit_attempt_date": "2026-12-13",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "4a7ebd23ba38705b38b837268653d3f7c58bc1083f2cc5941a25259accabc241",
+      "candidate_audit_fingerprint": "a6e1746dd49b9b7f76356c04b1d03ae91b872eba2f90b067491238f87bb7ed43",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "4a7ebd23ba38705b38b837268653d3f7c58bc1083f2cc5941a25259accabc241",
+      "event_enrichment_fingerprint": "a6e1746dd49b9b7f76356c04b1d03ae91b872eba2f90b067491238f87bb7ed43",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -14163,6 +14163,10 @@
             {
               "country": "ليبيا",
               "text": "أشار تقرير تحليلي إلى أن زيارة الفريق صدام حفتر إلى روما قد تؤسس لدور إيطالي أقوى في دعم الاستقرار بليبيا."
+            },
+            {
+              "country": "ليبيا",
+              "text": "وصل وزير الخارجية الإيراني إلى ليبيا في أول زيارة منذ 17 عاما."
             },
             {
               "country": "ليبيا",
@@ -14204,6 +14208,10 @@
             {
               "country": "السودان",
               "text": "نفى قائد قوات الدعم السريع محمد حمدان دقلو تورطه في الفظائع بمدينة الفاشر، محملاً الجيش السوداني المسؤولية."
+            },
+            {
+              "country": "أوغندا",
+              "text": "أمرت قيادة قوات الدفاع الأوغندية بالانسحاب الفوري للأفراد العسكريين من الصومال."
             }
           ]
         },
@@ -14218,6 +14226,10 @@
             {
               "country": "إسرائيل",
               "text": "كشفت هيئة البث الإسرائيلية أن الحكومة الجديدة برئاسة غادي آيزنكوت تعكف على إعداد خطة شاملة لمكافحة ما وصف بـ\"الإرهاب اليهودي\" تتضمن إعادة العمل بالاعتقالات الإدارية بحق المستوطنين المتطرفين."
+            },
+            {
+              "country": "لبنان",
+              "text": "تسلّم لبنان مبادرة أمريكية لدعم الجيش وحصر السلاح تشترط تصنيف حزب الله منظمة إرهابية."
             }
           ]
         },
