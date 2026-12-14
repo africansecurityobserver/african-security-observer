@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-14T00:05:57+01:00",
+  "updated": "2026-12-14T17:22:31+01:00",
   "cards": [
+    {
+      "id": "be6d5d2a7b5c",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "ستعمل القوى العالمية على تحديد مناطق نفوذ حول نقاط الاختناق والموانئ",
+      "source_title": "Global powers will carve out spheres of influence around chokepoints and ports",
+      "subject": "ستعمل القوى العالمية على تحديد مناطق نفوذ حول نقاط الاختناق والموانئ",
+      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+      "date": "2026-12-14",
+      "published": "2026-12-14T15:03+01:00",
+      "region": "قضايا عالمية قد تؤثر في تونس",
+      "summary": "نشرت مركز تحليل البيانات المتعلقة بالنزاعات المسلحة يوم 2026-12-14T15:03+01:00 مقالاً بعنوان \"Global powers will carve out spheres of influence around chokepoints and ports\" تناولت فيه توجه القوى العالمية نحو ترسخ مناطق النفوذ والسيطرة حول الموانئ ونقاط الاختناق البحرية الاستراتيجية وتداعيات ذلك على الأمن العالمي، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. توسع نفوذ القوى الكبرى وصراع السيطرة البحرية",
+          "text": "- تواصل القوى الكبرى رسم مناطق نفوذ واضحة لها حول العالم، حيث عززت الولايات المتحدة سيطرتها على نصف الكرة الغربي عبر إطار درع الأمريكتين الذي تم إضفاء الصفة الرسمية عليه في سبتمبر 2026.\n- تقوم الصين بخطوات مماثلة لتوسيع نفوذها حول تايوان وفي بحر الصين الجنوبي، بالتزامن مع تواصل الصراع المفتوح والمحتدم على مضيق هرمز والبحر الأحمر خلال العام المقبل.\n- تتجه طموحات الصين نحو العالمية من خلال توجيه استثماراتها نحو أكبر بناء بحري وقت السلم في التاريخ الحديث بأسطول يفوق البحرية الأمريكية بأكثر من خمسة وثلاثين بالمائة.\n- تعتبر دولة الإمارات العربية المتحدة قوة ثانية نشطة للغاية في الاستثمار بالموانئ، حيث تتبع والصين أنماطاً متطابقة تركز على شبكات التجارة واللوجستيات العالمية."
+        },
+        {
+          "heading": "2. دوافع استثمار الموانئ وارتباطها بالمعادن الحرجة",
+          "text": "- تمنح الاستثمار في الموانئ لكل من الصين والإمارات استقلالاً استراتيجياً متزايداً وتوفر لشركائهما خيارات أمنية بديلة بعيداً عن شركائهم الغربيين التقليدية.\n- تربط الصين بشكل خاص قروضها ودعمها المالي المقدم للسيطرة البحرية باستثمارات موازية في أمنها الخاص لا سيما الحصول على المعادن الحرجة.\n- يشكل القرب الجغرافي من نقاط الاختناق البحرية مؤشراً قوياً على أماكن ضخ الأموال، وترتفع الأنشطة البحرية لكل من الصين والإمارات بشكل حاد فور الانتهاء من بناء المرافق.\n- أظهرت المنافسة البحرية أهمية السيطرة على الموانئ ومضائق الاختناق نظراً لكون الهجمات على السفن قد ارتفعت بأكثر من ثمانية أضعاف في العام الماضي مقارنة بالعام السابق."
+        },
+        {
+          "heading": "3. النقاط الساخنة العالمية وبؤر التوتر الجيوسياسي",
+          "text": "- تواجه كوبا تهديدات مستمرة من الإدارة الأمريكية تشمل احتمال فرض الحجر الصحي البحري أو شن ضربات واضطرابات داخلية واسعة النطاق بسبب أزمة الغذاء والطاقة.\n- تتعامل الصين مع تايوان وفق جدولها الزمني الخاص، ومن المرجح قيام خفر السواحل الصيني بفرض حجر صحي بدلاً من إعلان حصار رسمي لتجنب التدخل الخارجي.\n- تتزايد احتكاكات الصين العسكرية مع الفلبين في شعاب سكاربورو وجزر سبراتلي ومضيق لوزون، مما قد يدفعه للاستعانة بتحالفه مع الولايات المتحدة التي تظل مساعدة غير مرجحة.\n- يعد البحر الأحمر المنطقة الأكثر اشتعالاً في بداية عام 2027، متضمناً صراعات نشطة بين الحوثيين والمملكة العربية السعودية وحلفائها إلى جانب توترات القرن الإفريقي."
+        },
+        {
+          "heading": "4. مخاطر البنية التحتية وانتشار اقتصاد النزاعات",
+          "text": "- تستمر الجهات المسلحة والدول في تنفيذ هجمات مكلفة تستهدف البنية التحتية المدنية ومرافق الطاقة مما يعرض المدنيين لمخاطر متزايدة خلال العام القادم.\n- تؤدي هجمات التخريب المتوقعة إلى وقوع إصابات إضافية وزيادة احتمالية إغلاق المطارات والموانئ بسبب عمليات التوغل بالطائرات المسيرة وتنامي التهديدات بالقنابل.\n- تستغل المجموعات المختلفة أسواق العمل المرتبطة بالنزاعات لتنفيذ أعمال العنف عبر أربعة أسواق تشمل الانتخابات والريع غير المشروع واقتصادات الحرب وبروكسيات الرعاية.\n- يساعد فهم كيفية تفاعل الأهداف المرتبطة بالسيطرة والخصائص الطبوغرافية للمخاطر على تحسين القدرة على التنبؤ بمستويات العنف والصراعات المتوقعة."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تؤكد النشرية الصادرة عن مركز تحليل البيانات المتعلقة بالنزاعات المسلحة على تصاعد الصراع الدولي حول السيطرة على الموانئ ونقاط الاختناق البحرية الاستراتيجية الكبرى مثل البحر الأحمر ومضيق باب المندب وقناة السويس. وبالنظر إلى موقع تونس الجغرافي المتميز في حوض البحر الأبيض المتوسط وقربها المباشر من بؤر التوتر الإقليمية في شمال إفريقيا والقرن الإفريقي والشرق الأوسط، فإن هذه التحولات الاستراتيجية تفرض عليها مراقبة دقيقة لتداعيات عسكرة الممرات البحرية واضطرابات سلاسل الإمداد العالمية. لا توجد صلة مباشرة بالتهديدات العسكرية المباشرة لتونس في نص التقرير، غير أن تداعيات الاضطرابات في الموانئ ومضائق التجارة الدولية قد تؤثر على الأمن الاقتصادي وتدفقات الطاقة والتجارة البحرية، مما يقتضي من صانع القرار التونسي انتهاج سياسات مرنة وحيادية لحماية المصالح الوطنية الحيوية دون الانخراط في استقطابات القوى الكبرى."
+        }
+      ],
+      "sources": [
+        {
+          "title": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED) — Global powers will carve out spheres of influence around chokepoints and ports",
+          "url": "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports"
+        },
+        {
+          "title": "إعادة نشر مرخصة للنشرية — Premium Times",
+          "url": "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports#content"
+        }
+      ],
+      "source_url": "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports",
+      "source_original_url": "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports#content",
+      "path": "2026-12/20261214_be6d5d2a7b5c.json"
+    },
     {
       "id": "9c5a0b013abb",
       "kind": "research_center",
@@ -92,6 +140,54 @@
       "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldrNHMxTkZjcXU2N3V5QVRJWnNGNk55b2pDTGFFX1pBb090alF2X3p5SEMxNHdNYzBFZ3dRVWI5bWVhVzdvOXRVQ2tPdWlqNFQxM1BrOEhTd3dIVmRkcUNsY1hNQ2hLUE9ydDF6dFBjTXN3TDlyamx3SDhiZkxMRjBn?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source_original_url": "https://africacenter.org/publication/militarization-chad-sudan-libya-sahara/",
       "path": "2026-12/20261208_13ebba2ec699.json"
+    },
+    {
+      "id": "a6daa48d5929",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان",
+      "source_title": "French-Egyptian pilgrim Amr Abdelfattah sentenced to nine years under counter-terrorism law after Hajj arrest - MENA Rights Group",
+      "subject": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان",
+      "center": "مجموعة حقوق الشرق الأوسط وشمال إفريقيا",
+      "date": "2026-12-07",
+      "published": "2026-12-07T17:12+01:00",
+      "region": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "summary": "نشرت مجموعة حقوق الشرق الأوسط وشمال إفريقيا يوم 2026-12-07T17:12:49+01:00 مقالاً بعنوان \"French-Egyptian pilgrim Amr Abdelfattah sentenced to nine years under counter-terrorism law after Hajj arrest\" تناولت فيه قضية المهندس المصري الفرنسي عمرو عبد الفتاح الذي اعتقل أثناء أداء الحج وحكم عليه بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. ظروف الاعتقال وملابسات التوقيف في مكة المكرمة",
+          "text": "- سافر المهندس الباحث في مجال الحاسوب عمرو عبد الفتاح، وهو يحمل الجنسيتين الفرنسية والمصرية، إلى المملكة العربية السعودية عبر تأشيرة سياحية صالحة برفقة زوجته لأداء فريضة الحج في مايو 2024.\n- لجأ المعني إلى وسيط أوصت به عائلته للحصول على تصريح الحج المطلوب مقابل مال، ليتبين لاحقاً أثناء تفتيش روتيني بالقرب من المسجد الحرام في مكة بتاريخ 16 يونيو 2024 أن التصريح غير صالح.\n- بادر عبد الفتاح بتسليم السلطات بيانات الاتصال الخاص بالوسيط باعتباره ضحية احتيال، غير أن الشرطي تعامل بعنف شديد وأهانه، وتم اقتياده إلى مركز شرطة أجياد بدلاً من السماح له بتقديم شكوى.\n- تم توقيفه احتجازياً دون مذكرة توقيف أو إفادة بأسباب الاعتقال، مع حرمانه التام من الوصول إلى محام أو مترجم أو التواصل مع عائلته منذ اللحظات الأولى لاحتجازه."
+        },
+        {
+          "heading": "2. الانتهاكات الجسيمة وظروف الاحتجاز القاسية في سجن ذهبان",
+          "text": "- نُقل عبد الفتاح في 17 يونيو 2024 إلى سجن ذهبان المركزي في مدينة جدة حيث لا يزال يقبع قيد الاحتجاز وسط ظروف قاسية للغاية ومخالفة للمواثيق الدولية.\n- تعرض مراراً لأشكال مختلفة من العنف البدني والنفسي، بما في ذلك اعتداء وحشي من قبل ستة ضباط ملثمين في ديسمبر 2024 أدى إلى فقدانه الوعي وتطلب نقلاً عاجلاً للمستشفى في يوليو 2025.\n- وُضع المعتقل في الحبس الانفرادي عدة مرات، وعانى من الاحتجاز بمعزل تام عن العالم الخارجي لمدة ثمانية أشهر كاملة امتدت بين أغسطس 2025 وأبريل 2026.\n- حُرم بشكل كامل من زيارات العائلة منذ اعتقاله الأول، إضافة إلى حرمانه لشهور طويلة من الرعاية الطبية والنفسية اللازمة لحالته الصحية المتدهورة جراء الاعتداءات."
+        },
+        {
+          "heading": "3. المحاكمة أمام المحكمة الجزائية المتخصصة وغياب الضمانات",
+          "text": "- مثل عبد الفتاح لأول مرة أمام المحكمة الجزائية المتخصصة في الرياض بتاريخ 26 مايو 2025، أي بعد مرور 344 يوماً كاملاً على تاريخ اعتقاله التعسفي.\n- واجه تهماً فضفاضة شملت إهانة الحكومة ورئيس دولة، وانتهاك اللوائح الأمنية بالمسجد الحرام، وإخفاء الوسيط، ومخالفة شروط التأشيرة، إضافة إلى تمجيد الإرهاب وفق المادة 34.\n- استندت التهم الموجهة إليه بشكل أساسي إلى أقواله المنتزعة دون حضور محام وإلى تقارير ضباط الشرطة المتورطين في عملية التفتيش والاعتقال التعسفي.\n- عقدت جلسات المحاكمة عبر تقنية الفيديو كونفرنس مع قطع مكبر الصوت أو الميكروفون الخاص به، مع استمرار السلطات في منع محاميه السعودي وأعضاء القنصلية الفرنسية من لقائه."
+        },
+        {
+          "heading": "4. تطورات الحكم القضائي والتحركات الحقوقية الدولية والدبلوماسية",
+          "text": "- صدر حكم ابتدائي ضده في نهاية يوليو 2026 يقضي بالسجن لمدة ثمانية أشهر، ودون إبلاغه رسمياً بالحكم، مما اضطره لتقديم الاستئناف بنفسه ودون مساعدة قانونية.\n- ظهر في سبتمبر 2026 أمام محكمة الاستئناف الجزائية المتخصصة دون محام، وبقيت طلباته بتعيين محام وإرسال نسخ الحكم لزوجته والقنصلية الفرنسية دون أي رد.\n- شهدت جلسة 11 نوفمبر 2026 أمام محكمة الاستئناف مرافقة سريعة ودون محام، ليتم إصدار حكم نهائي برفع العقوبة إلى السجن لمدة تسع سنوات كاملة بحقه.\n- تقدمت مجموعة حقوق الشرق الأوسط وشمال إفريقيا ومنظمات حقوقية أخرى برفقة المحامية جوليا باسيل في 13 نوفمبر 2026 بملف قضيته رسمياً إلى الفريق العامل المعني بالاحتجاز التعسفي التابع للأمم المتحدة."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تضيء هذه النشرية على المخاطر القانونية والجسيمة التي تواجه الأفراد مزدوجي الجنسية أو الوافدين عند وقوعهم في إشكالات تنظيمية بالحج والعمرة في السعودية وتحولها لقضايا أمن قومي. بالنظر إلى الواقع في تونس، فإن العلاقة المباشرة بهذا الملف محدودة للغاية ولا تمثل تهديداً مباشراً للأمن القومي التونسي أو مصالحه الاستراتيجية المباشرة. ومع ذلك، تقدم الحالة مؤشراً استراتيجياً هاما حول مدى تشديد القوانين المتعلقة بمكافحة الإرهاب وتوظيفها في سياق التنظيمات الدينية والمواسم الكبرى، وهو ما يجب على الدبلوماسية التونسية أخذه بعين الاعتبار عند تقديم الإرشادات الاستباقية لمواطنيها المسافرين للخارج بغرض الحج والعمرة لتجنب الوقوع في شبكات الوسطاء والثغرات القانونية."
+        }
+      ],
+      "sources": [
+        {
+          "title": "مجموعة حقوق الشرق الأوسط وشمال إفريقيا — French-Egyptian pilgrim Amr Abdelfattah sentenced to nine years under counter-terrorism law after Hajj arrest - MENA Rights Group",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNjM4dHlESjZYZGYtVVN5WmpaajN4RFpCLUlpV0x1TGhrOEtIWThVVVUtcXkwVjJMd1o3SDlxcE5hNzRIUUlHX2ktb010WGItd3UtRkJsNXZKcnBCYTBkYUdqYThpcElHQTBUOWI0cWJNb1VuUjhKb1pySFJ5ODNad0hvWkUtYmJ5dDZON05keVV5Vmt0VFJOMDhPdzlRajhQSlA2WHdYeWFRTkZ2YTcyYWdORDB3a1hpbXJqaHFiSFFpQU1feGc4b3FxR3d4clZNeUtwNTN3?oc=5&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "title": "إعادة نشر مرخصة للنشرية — Premium Times",
+          "url": "https://menarights.org/case/french-egyptian-pilgrim-amr-abdelfattah-sentenced-to-eight-years-under-counter-terrorism-law-after-hajj-arrest/"
+        }
+      ],
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNjM4dHlESjZYZGYtVVN5WmpaajN4RFpCLUlpV0x1TGhrOEtIWThVVVUtcXkwVjJMd1o3SDlxcE5hNzRIUUlHX2ktb010WGItd3UtRkJsNXZKcnBCYTBkYUdqYThpcElHQTBUOWI0cWJNb1VuUjhKb1pySFJ5ODNad0hvWkUtYmJ5dDZON05keVV5Vmt0VFJOMDhPdzlRajhQSlA2WHdYeWFRTkZ2YTcyYWdORDB3a1hpbXJqaHFiSFFpQU1feGc4b3FxR3d4clZNeUtwNTN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source_original_url": "https://menarights.org/case/french-egyptian-pilgrim-amr-abdelfattah-sentenced-to-eight-years-under-counter-terrorism-law-after-hajj-arrest/",
+      "path": "2026-12/20261207_a6daa48d5929.json"
     },
     {
       "id": "a63d69fb2859",
@@ -1791,7 +1887,9 @@
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEJJbC1ScjZZYXFjal9OSEtheWhSN2pTWTlwUFMzUHJEMXRiOWt4QWVESEJocVlWVmI2TV9GdFRiOXRGNDdiRzR3Xzc0QmZBV1VGZFc2VDhmV2lZcXdhX19FQUVJVXdfZWtNWldJNnZCdXk5cnVSRS1OZHJsUnk2MUxHSFMzNDQ",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQNDhmTkRncFRVb1U4Z2ZvOWFubExpNmJkUUJOQ2hyUXNsMUtqTmk4RnJRa1VfQ28xdUF3SUREbTFWNXVUNlBpMTh0aTVRMDhCdFFsQTBOSm02T2FhMG5lUUs0T09IWGhZUDZ5azJqSFI1eGo4RXFjS3dzNnlBZFdkNGpaUzNMSHJVWmE3d3R4dk1CcE9DNHp0alJNWXpXdw",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldrNHMxTkZjcXU2N3V5QVRJWnNGNk55b2pDTGFFX1pBb090alF2X3p5SEMxNHdNYzBFZ3dRVWI5bWVhVzdvOXRVQ2tPdWlqNFQxM1BrOEhTd3dIVmRkcUNsY1hNQ2hLUE9ydDF6dFBjTXN3TDlyamx3SDhiZkxMRjBn",
-    "https://www.aspistrategist.org.au/why-jordans-conference-on-the-laws-of-war-matters"
+    "https://www.aspistrategist.org.au/why-jordans-conference-on-the-laws-of-war-matters",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNjM4dHlESjZYZGYtVVN5WmpaajN4RFpCLUlpV0x1TGhrOEtIWThVVVUtcXkwVjJMd1o3SDlxcE5hNzRIUUlHX2ktb010WGItd3UtRkJsNXZKcnBCYTBkYUdqYThpcElHQTBUOWI0cWJNb1VuUjhKb1pySFJ5ODNad0hvWkUtYmJ5dDZON05keVV5Vmt0VFJOMDhPdzlRajhQSlA2WHdYeWFRTkZ2YTcyYWdORDB3a1hpbXJqaHFiSFFpQU1feGc4b3FxR3d4clZNeUtwNTN3",
+    "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports"
   ],
   "failed_urls": {
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoLXF5ZjlDQWhEcnRsdG1DQ2VEYjFMbkZyR2MwSXAwQm04dnQtLXA1ZDFxRUY5OVcyb04xRU9mVmZPQ1ZGY0g1a2J4UWxOUm1PU19KclZWWjA2SVFlaDNVV1k0XzE": "2026-11-17T22:19:08+01:00",
@@ -1835,13 +1933,12 @@
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdkMwdVJyVVF2bW0wWGdNb3VMOXdlTDkzekRFdXduT21lQ18wcHY1S05scDdTZXA1RnNUV1R1QzRTbW82V2Y0Y2ZDSEZBbDhiZXpWVEttOTdiYkU5aC0zdWdPaWljNEFSSnByenBzejd1WWdQaU9MZFNfSzlKZVBBZGU5Q1RSNDZyRHdDZ3NqSXVHVUM2dmh6TmU0V29yVHhIRkZjdzhZNmh1RjNYYlg2NEZrRU5GNGwtRjBOQXhfOEVoSzhYdmgtUG5Db0ZoR0lwUkQtclBITXMyY0xHTHpTVU93": "2026-12-01T15:07:24+01:00",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU41YzBLV2xQd3hwWENaY2xZeURQTmtRX1BXV0tvdm5yTDk2QWpHQUVzb3FYclRNV2VwcXg5aUR3V3czYkJRcVotUno3aUI1cU84VFlRRzBBZFZ2QVI0VzBkdkpKWDFnZkxwWkozd2J2cG1qeVdhQnRVY3ZSTzJYNWFzOWRkZ0NKaW45dzNOYw": "2026-11-27T10:00:52+01:00",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVtTG9uZkxUOG1DQl9KbHoyX3dXWDR4aFpCczRFWkFMcmxTV1dlUmVfZUhxUXFwMDl4NGlCTXpLc19HT1VIalJMT3JhRkdla0lRTzUyTVJBYWU3UUR0dlhyVUozbGpOR1Z2YkxIMXJsOVFtY1VVa0NBR0lCeWRZa2xtU21NSGlidW9jdjAyampJeXlVdzdOaE1LdzBvdzlvWjU3M2ltaVRKbEo0Snkw": "2026-11-27T10:01:07+01:00",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFpEdnRFS0w5N245Z2pzdnJJb1owWHZFeFdVR2o3V3M4MklVMThHNWNXTlROVmFqNWZKbWkxaVhGSzdLeW45aE9RQ0hzWjE5RmplM1JjRWtna0h1eHNZZ19ESk5PMUlNVmlleXhiYl9wVFNDN3hzU21SSWI0M09Nanh4ZmVDa3hTRmFudUhPSTFsT1RPODI3dw": "2026-12-13T06:22:05+01:00",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFpEdnRFS0w5N245Z2pzdnJJb1owWHZFeFdVR2o3V3M4MklVMThHNWNXTlROVmFqNWZKbWkxaVhGSzdLeW45aE9RQ0hzWjE5RmplM1JjRWtna0h1eHNZZ19ESk5PMUlNVmlleXhiYl9wVFNDN3hzU21SSWI0M09Nanh4ZmVDa3hTRmFudUhPSTFsT1RPODI3dw": "2026-12-14T17:19:46+01:00",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxONU84SkVFQjRNTEM2WENOZ2lNeVg1RWpWQTdCaXVWY1lHR3pERlhtYXFmdHN5MjVQRjhUek5tMXFYdkk4cXJqdm13ZUhJalFJcnJjRkpFbElhUGxyamc2YjloRjNodDBvSk04M01iMVhwT0pVNkpCNExIR2IwcGlHb0NsTUhkZWVkQmdiNFhIUmwzVlRVOUhBVWRGTTFjVjNtMUU5N2s5N3hoaEJNWnZtQ1FIb1dRWS12TlVuOVlB": "2026-12-01T15:09:18+01:00",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQk50cXdIWHdxNExMQU1iZzlFYnZVM25OelVNS296OFM4VEE1MDBVVk1zV0FLTVM2TlZ1M0JPWjdiWFNRZGhuTDlvNEVsTnNscjB2cHRCc2taU0lFeU12OWxCR0dCazRNOU1uR0lDSkNTSXlOOUtKZld3NDlKX2pBNk9YNzU2YzBYaEpnNFlEUXJhR2Vab05SWnFJRjF3Y2g1X2VscWFVYlRYRGllY0NRY1ZXZW4xVkZ2OFE": "2026-12-01T15:09:21+01:00",
     "https://www.defensepriorities.org/opinion/america-and-europe-will-not-agree-on-ukraine": "2026-12-07T11:31:55+01:00",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSi1WSXFyV0hCMG1iUmJBcFRIQkhFelhBbS1BTDczYVhnWGNEYmdrUHBuWktFSEZUNlJWcThRZVFBSUFqMXBJazdVcklSZnpPZzRqUHJFbDFlZkZXcmx1SVl4R0VheXZESWFVazBNWHdHVjhLWTQxZlR3a2dYYXhuTDlZZnFBdU0": "2026-12-07T11:32:04+01:00",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1RNd2VMRkh2QnRDTWVyeXJEbFBNRldyTlMzRWpBM29HSXU3MmxVRFZYNk51aWdsZmFIMEFDX3Z1dkt4d2g2TEtNRl9MbzhOOG9uVGk5VC1aa21SNmVZSERjclNjUGozaEtKMzVJcVhvN09sTHpka2R5Y3FWbHdUOTVEZ2ItSzhkaUtWY2xBdFd0NTAtWmRXR2NlWTBWU1g0WUZTVEtoUElRYkpNQTdwb1NVeEY3YmM": "2026-12-06T10:27:21+01:00",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNjM4dHlESjZYZGYtVVN5WmpaajN4RFpCLUlpV0x1TGhrOEtIWThVVVUtcXkwVjJMd1o3SDlxcE5hNzRIUUlHX2ktb010WGItd3UtRkJsNXZKcnBCYTBkYUdqYThpcElHQTBUOWI0cWJNb1VuUjhKb1pySFJ5ODNad0hvWkUtYmJ5dDZON05keVV5Vmt0VFJOMDhPdzlRajhQSlA2WHdYeWFRTkZ2YTcyYWdORDB3a1hpbXJqaHFiSFFpQU1feGc4b3FxR3d4clZNeUtwNTN3": "2026-12-13T06:22:27+01:00",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg": "2026-12-08T20:45:04+01:00",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRk16SnVkSGQzUWJwTDJodXIwcE5hQnlJMWNSdVAzLS16WXVCQU52UlhNbGVNQlVKOHJuV3paQjdxUFpTVDhjMjdvYjkyV3lXdmVwaW9xcHFScjNSVWRhbmFjdEU3S0hkeHF4NFVFS0tVZzNHNHJENVNYbmRSd3YwdVpn": "2026-12-10T05:34:26+01:00",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GbHdGdmZmQTdlQ09DeVZ2MVVmYTlFMDEtTXlRZ0RSd0pPQ2JoaHA3N0tjVkpRR1AtREphcmI0X085dFFlNnl4eGE3aE5PdTZUOWh5V3YxOXlSX0lOZ2hqb19pSkljODNNUTFPcjFUd0d1cGRoLTdKb25B": "2026-12-11T01:37:30+01:00",

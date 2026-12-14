@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:05:57+01:00",
+  "updated": "2026-12-14T17:22:31+01:00",
   "years": [
     {
       "year": "2026",
@@ -7,6 +7,16 @@
         {
           "month": "12",
           "cards": [
+            {
+              "date": "2026-12-14",
+              "title": "ستعمل القوى العالمية على تحديد مناطق نفوذ حول نقاط الاختناق والموانئ",
+              "subject": "ستعمل القوى العالمية على تحديد مناطق نفوذ حول نقاط الاختناق والموانئ",
+              "path": "2026-12/20261214_be6d5d2a7b5c.json",
+              "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+              "source_title": "Global powers will carve out spheres of influence around chokepoints and ports",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
             {
               "date": "2026-12-10",
               "title": "Why Jordan’s conference on the laws of war matters",
@@ -24,6 +34,16 @@
               "path": "2026-12/20261208_13ebba2ec699.json",
               "center": "مركز إفريقيا للدراسات الاستراتيجية",
               "source_title": "Growing Militarization of the Chad–Sudan–Libya Borderlands Contributes to Expanding Security Threat in the Central Sahara - Africa Center for Strategic Studies",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان",
+              "subject": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان",
+              "path": "2026-12/20261207_a6daa48d5929.json",
+              "center": "مجموعة حقوق الشرق الأوسط وشمال إفريقيا",
+              "source_title": "French-Egyptian pilgrim Amr Abdelfattah sentenced to nine years under counter-terrorism law after Hajj arrest - MENA Rights Group",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
