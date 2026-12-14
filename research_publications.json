@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T00:50+01:00",
+  "updated": "2026-12-14T18:30+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -650,20 +650,6 @@
       "title_ar": "إلى أي مدى ستنتشر الحرب في أوكرانيا؟ كييف تستهدف السفن الروسية في ليبيا"
     },
     {
-      "center": "مجلس العلاقات الخارجية",
-      "center_short": "CFR",
-      "title": "Latest News – Instability in Libya | Global Conflict Tracker - Council on Foreign Relations",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnI5UzFpU2pnUmJKSkY1Q293NFBBbVBobzctYlJWLWsyUlctdkdXQVJVWDc4aXVNTlJnc093UzB1T05NbWZzZXFWZW4wRXo3SmM1aUlNWUZXREhKQU9TZGpEVHY2THQ1dE9tRE9TZEhSenhEaFZ2dG12eHZ4TGZVbw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-23T06:00+01:00",
-      "date": "2026-11-23",
-      "source": "Council on Foreign Relations",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPdnI5UzFpU2pnUmJKSkY1Q293NFBBbVBobzctYlJWLWsyUlctdkdXQVJVWDc4aXVNTlJnc093UzB1T05NbWZzZXFWZW4wRXo3SmM1aUlNWUZXREhKQU9TZGpEVHY2THQ1dE9tRE9TZEhSenhEaFZ2dG12eHZ4TGZVbw?oc=5\" target=\"_blank\">Latest News – Instability in Libya | Global Conflict Tracker</a> <font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "center_site": "https://cfr.org/",
-      "relevance_tier": 2,
-      "relevance_label": "ليبيا والجزائر",
-      "title_ar": "آخر الأخبار – عدم الاستقرار في ليبيا | Global Conflict Tracker - مجلس العلاقات الخارجية"
-    },
-    {
       "center": "مبادرة الإصلاح العربي",
       "center_short": "Arab Reform Initiative",
       "title": "Algeria and the U.S.-Israeli War Against Iran - Arab Reform Initiative",
@@ -720,20 +706,6 @@
       "title_ar": "ديناميكيات مكافحة انتشار المنظمات الإسلامية المتطرفة في منطقة الساحل – لمحة عامة عن الوضع - المعهد الدولي لمكافحة الإرهاب"
     },
     {
-      "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
-      "center_short": "BIPSS",
-      "title": "When Peacekeeping Ends Without Peace: What the Closure of MINURSO Means for the Future of UN Conflict Management",
-      "url": "https://bipss.org.bd/when-peacekeeping-ends-without-peace-what-the-closure-of-minurso-means-for-the-future-of-un-conflict-management/",
-      "published": "2026-11-26T09:43+01:00",
-      "date": "2026-11-26",
-      "source": "BIPSS",
-      "description": "BIPSS Research Associate Mohosina Mostofa Mity examined in this commentary the 35-year journey of the United Nations Mission for the Referendum in Western Sahara (MINURSO), assessing its contributions, limitations and eventual closure. The commentary explores how the mission helped contain tensions and maintain an international presence but failed to deliver the promised referendum or a …",
-      "center_site": "https://bipss.org.bd/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "عندما تنتهي عمليات حفظ السلام دون تحقيق السلام: ما الذي تعنيه إنهاء بعثة الأمم المتحدة للاستفتاء في الصحراء الغربية (المينورسو) لمستقبل إدارة النزاعات في الأمم المتحدة"
-    },
-    {
       "center": "المعهد الدولي للدراسات الاستراتيجية (IISS)",
       "center_short": "IISS",
       "title": "The Sahel’s juntas and the further decline of Western security partnerships - The International Institute for Strategic Studies",
@@ -776,18 +748,18 @@
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
     },
     {
-      "center": "مؤسسة كونراد أديناور",
-      "center_short": "Konrad Adenauer Stiftung",
-      "title": "Events - Regional Programme Security Policy for West Africa - Sahel - Konrad-Adenauer-Stiftung",
-      "url": "https://news.google.com/rss/articles/CBMivwRBVV95cUxNRWhmQzJaYkZPNktMMHRqMm1VS2gwRVNOSmViQUZ3TlA2d1l1dnJici1yenJodUhyR25RdUU4b0pUUWJBWVFDd2NCQjhHcE9DVWkxNjFma2JrZjFxdGdPcUhhbmtjSVFkdzZUTGZfWnI0WVZiLTFVeVhlSmlUVEV3YnFjZzBBOWpjREx0blgyR0tPWkxWS1RZNTRETW5lbDZTT3IzMUlBbVlmMHBfZlVMcVhUSDk3Y3dldzBDMTVhWGF0SzZvTW1fd3Y3Z1ZFYUVnaTlPUUVBeHZSSnhNSmJTQ18yR2RDTmVQaG1jb1BWbHU1MXRXU0VYb05JSW1ya1lxMVQ0WXpERmdpaURFTmEyY2NDcGNBdE1yLURYc1R2WGRvbzRQcURIa2FvWERJd005NVBxb3ZUR21zWkRKekNRSS1ybFVwLURDQ1BLS2xjSHYxZlRUckdKZXBpX3F2U1lzcHlUQ0NtbzcyeTFMWDdBZDBnRTVnd296WUxkd3FkY01TRmNoWUZFMTl0SmtRcWlKQ3NrcmhTSHpET1Bya2w4NjVpdjBBR0Y3ZEVJWGJfLUhUNEFlM0kzLW9ZRmVoOEFCR3hTWEw5NkZyMUREZkdaOHlUZjhnWUdVS3NFaGRGRGFUd3NaWkUzVmpGV21BVHBXT1U2S2MzcFQtcFFMTE5oMzVlbnJUeTBXdm9ocXBQNFVFd1ZfR3JRcHcyelI3SklpdDBoVFM5U01qbTlUZHRoMEVveUpzUkJodV9Tbk4tVQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-14T12:55+01:00",
-      "date": "2026-11-14",
-      "source": "Konrad-Adenauer-Stiftung",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivwRBVV95cUxNRWhmQzJaYkZPNktMMHRqMm1VS2gwRVNOSmViQUZ3TlA2d1l1dnJici1yenJodUhyR25RdUU4b0pUUWJBWVFDd2NCQjhHcE9DVWkxNjFma2JrZjFxdGdPcUhhbmtjSVFkdzZUTGZfWnI0WVZiLTFVeVhlSmlUVEV3YnFjZzBBOWpjREx0blgyR0tPWkxWS1RZNTRETW5lbDZTT3IzMUlBbVlmMHBfZlVMcVhUSDk3Y3dldzBDMTVhWGF0SzZvTW1fd3Y3Z1ZFYUVnaTlPUUVBeHZSSnhNSmJTQ18yR2RDTmVQaG1jb1BWbHU1MXRXU0VYb05JSW1ya1lxMVQ0WXpERmdpaURFTmEyY2NDcGNBdE1yLURYc1R2WGRvbzRQcURIa2FvWERJd005NVBxb3ZUR21zWkRKekNRSS1ybFVwLURDQ1BLS2xjSH",
-      "center_site": "https://kas.de/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "الفعاليات - البرنامج الإقليمي لسياسة الأمن لغرب أفريقيا - منطقة الساحل - مؤسسة كونراد أденаور"
+      "center": "مجلس العلاقات الخارجية",
+      "center_short": "CFR",
+      "title": "Preventing Regional War in the Horn of Africa",
+      "url": "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa",
+      "published": "2026-12-14T17:23+01:00",
+      "date": "2026-12-14",
+      "source": "CFR",
+      "description": "Sudan’s civil war risks drawing proxy groups and neighboring states into a wider conflict across the Horn of Africa. EJ Hogendoorn, nonresident senior fellow at the Atlantic Council’s Africa Center, recommends that the United States press external backers to end their support for the combatants while working to contain spillover.",
+      "center_site": "https://cfr.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "منع نشوب حرب إقليمية في القرن الأفريقي"
     },
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -802,6 +774,48 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "ستعمل القوى العالمية على تحديد مناطق نفوذ حول نقاط الاختناق والموانئ"
+    },
+    {
+      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
+      "center_short": "ISS Africa",
+      "title": "Africa must act fast to regulate autonomous weapons - ISS Africa",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTBNSmYzWmpfRGxsSzRzYTFXOVhCSndvLS1NZ0JodS00OWtRQ3RyLU5SWkVrTHBydXJSdDFRbExMaHFfQjgyWnNLcFU4Ykx1SXFSLWVTY28tYVJ1NzR0RzI4a2szNy1DUk5uX2xGYWczeVVBSE1iWGRiS21SWnJoMmUzNmFSd3k0aTJOLWZoRzVyNEhVTk15Yjh2UVk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-14T14:35+01:00",
+      "date": "2026-12-14",
+      "source": "ISS Africa",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTBNSmYzWmpfRGxsSzRzYTFXOVhCSndvLS1NZ0JodS00OWtRQ3RyLU5SWkVrTHBydXJSdDFRbExMaHFfQjgyWnNLcFU4Ykx1SXFSLWVTY28tYVJ1NzR0RzI4a2szNy1DUk5uX2xGYWczeVVBSE1iWGRiS21SWnJoMmUzNmFSd3k0aTJOLWZoRzVyNEhVTk15Yjh2UVk?oc=5\" target=\"_blank\">Africa must act fast to regulate autonomous weapons</a> <font color=\"#6f6f6f\">ISS Africa</font>",
+      "center_site": "https://issafrica.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "يجب على أفريقيا أن تتصرف بسرعة لتنظيم الأسلحة المستقلة - معهد الدراسات الأمنية في أفريقيا"
+    },
+    {
+      "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
+      "center_short": "BIPSS",
+      "title": "The New Geopolitics of Chokepoints: How Countriesare Weaponizing Global Connectivity",
+      "url": "https://bipss.org.bd/the-new-geopolitics-of-chokepoints-how-countriesare-weaponizing-global-connectivity/",
+      "published": "2026-12-14T07:32+01:00",
+      "date": "2026-12-14",
+      "source": "BIPSS",
+      "description": "BIPSS Research Associate Mohosina Mostofa Mity examines in this commenatary how global chokepoints are becoming instruments of geopolitical power, allowing states to influence trade, energy supplies, technology and international connectivity. She explores how maritime routes, critical supply chains, digital infrastructure and climate-related pressures are creating new forms of strategic vulnerability for countries around the world. …",
+      "center_site": "https://bipss.org.bd/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "الجغرافيا السياسية الجديدة للنقاط الحرجة: كيف تسعى البلدان إلى تسليح الترابط العالمي"
+    },
+    {
+      "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
+      "center_short": "ISSI",
+      "title": "ACDC News and Views Decemeber 3 – December 9",
+      "url": "https://issi.org.pk/acdc-news-and-views-decemeber-3-december-9/",
+      "published": "2026-12-14T06:56+01:00",
+      "date": "2026-12-14",
+      "source": "ISSI",
+      "description": "1. US hopes to move soon on defense licensing mechanism for partners https://www.reuters.com/world/asia-pacific/us-hopes-move-soon-defense-licensing-mechanism-partners-2026-12-03/ 2. Pentagon turns cybersecurity focus to weapons systems, operational technology https://www.militarytimes.com/news/pentagon-congress/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/ 3. US Army officials want unique ‘data backbone’ to power NATO eastern defense https://www.defens",
+      "center_site": "https://issi.org.pk/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "أخبار وآراء ACDC للفترة من 3 ديسمبر إلى 9 ديسمبر"
     },
     {
       "center": "معهد الدراسات الأمنية والتنمية (ISDP)",
@@ -928,20 +942,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "التعاون البحري بين الهند ودول الخليج: تعزيز أمن غرب المحيط الهندي - orfonline.org"
-    },
-    {
-      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
-      "center_short": "ISS Africa",
-      "title": "Edward Phiri - ISS Africa",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84Tm0xczFBV1BIUUFPMjR1cjJlWTQ1Tmw2bHBvLWFvV20wVXZlV3hBeTc1Sl9aUktwMWZLVTZjeVpWRFBBcmIySmpmbTVxdEktdkRz?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-07T22:07+01:00",
-      "date": "2026-12-07",
-      "source": "ISS Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE84Tm0xczFBV1BIUUFPMjR1cjJlWTQ1Tmw2bHBvLWFvV20wVXZlV3hBeTc1Sl9aUktwMWZLVTZjeVpWRFBBcmIySmpmbTVxdEktdkRz?oc=5\" target=\"_blank\">Edward Phiri</a> <font color=\"#6f6f6f\">ISS Africa</font>",
-      "center_site": "https://issafrica.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "إدوارد فيري - معهد الدراسات الأمنية في أفريقيا"
     },
     {
       "center": "معهد هدسون",
