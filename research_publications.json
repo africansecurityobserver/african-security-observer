@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:38+01:00",
+  "updated": "2026-12-14T00:50+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 53,
+  "count": 51,
   "publications": [
     {
       "center": "مركز إفريقيا للدراسات الاستراتيجية",
@@ -790,18 +790,18 @@
       "title_ar": "الفعاليات - البرنامج الإقليمي لسياسة الأمن لغرب أفريقيا - منطقة الساحل - مؤسسة كونراد أденаور"
     },
     {
-      "center": "المبادرة العالمية لمكافحة الجريمة المنظمة العابرة للحدود",
-      "center_short": "Global Initiative",
-      "title": "Illicit markets and their intersection with conflict in the central Sahel - Global Initiative against Transnational Organized Crime (GI-TOC)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVE1BenNqWW5GMEdIYVZhNGpCNEh2X3RkUXJaUDFVaFh2YmpGOEVTbzVfNVdOcnQzNVRwQWR5bS00WUhfd0ZacmRwWVZkQnpQeHgwNFZsdGUzZmMwMFVYQzBuTElQajdfSG0yNWtFdExCcnRpeDlKcjB1NmRhZVBJSnlwQ0QzS0RDN1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-13T12:31+01:00",
-      "date": "2026-11-13",
-      "source": "Global Initiative against Transnational Organized Crime (GI-TOC)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOVE1BenNqWW5GMEdIYVZhNGpCNEh2X3RkUXJaUDFVaFh2YmpGOEVTbzVfNVdOcnQzNVRwQWR5bS00WUhfd0ZacmRwWVZkQnpQeHgwNFZsdGUzZmMwMFVYQzBuTElQajdfSG0yNWtFdExCcnRpeDlKcjB1NmRhZVBJSnlwQ0QzS0RDN1E?oc=5\" target=\"_blank\">Illicit markets and their intersection with conflict in the central Sahel</a> <font color=\"#6f6f6f\">Global Initiative against Transnational Organized Crime (GI-TOC)</font>",
-      "center_site": "https://globalinitiative.net/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "الأسواق غير المشروعة وتداخلها مع النزاعات في منطقة الساحل الوسطى - المبادرة العالمية لمكافحة الجريمة المنظمة عبر الوطنية (GI-TOC)"
+      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+      "center_short": "ACLED",
+      "title": "Global powers will carve out spheres of influence around chokepoints and ports",
+      "url": "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports",
+      "published": "2026-12-14T15:03+01:00",
+      "date": "2026-12-14",
+      "source": "ACLED",
+      "description": "In the coming year, maritime competition and control will matter more for security and geopolitical and geoeconomic power than at any time in recent memory.",
+      "center_site": "https://acleddata.com/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "ستعمل القوى العالمية على تحديد مناطق نفوذ حول نقاط الاختناق والموانئ"
     },
     {
       "center": "معهد الدراسات الأمنية والتنمية (ISDP)",
@@ -886,20 +886,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "حرب بوتين ومستقبل الناتو - المعهد الملكي للخدمات المتحدة (RUSI)"
-    },
-    {
-      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
-      "center_short": "ACLED",
-      "title": "How Russia could use hybrid warfare against Britain’s financial markets",
-      "url": "https://acleddata.com/media-citation/how-russia-could-use-hybrid-warfare-against-britains-financial-markets",
-      "published": "2026-12-09T12:08+01:00",
-      "date": "2026-12-09",
-      "source": "ACLED",
-      "description": "Maksym Beznosiuk, a regional expert for Europe at ACLED, suggested attacking critical infrastructure across Europe could have a knock-on impact on the UK’s economy.",
-      "center_site": "https://acleddata.com/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "كيف يمكن لروسيا استخدام الحرب الهجينة ضد الأسواق المالية البريطانية"
     },
     {
       "center": "مؤسسة كونراد أديناور",
@@ -1334,20 +1320,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "هل سيعمل مجلس الأمن الأوروبي؟ ربما لا - معهد الدراسات الدفاعية (DIIS)"
-    },
-    {
-      "center": "معهد لوي",
-      "center_short": "Lowy Institute",
-      "title": "Why the Arctic cannot replace the Middle East’s shipping lanes - Lowy Institute",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUFvMURzR1JXYk5LUmxXTkhVdlkzU1ltQjlmQmRIUXlzQ25IU2VhWkRZc2x6dVByQlhGNGgtY0ZsOFBiN0x0WFBJSGZ1RktFRXVudXZiaEEybzJuTlhSUDN1RHhwdVF2UXE3TGFWaG5WcmZCeE9DT29vNmJaRFhFalVHMGtEUEc0T18zWUptQ0VLRTNKSkFfOEJHS05WejdJVURYX1BrNzJ3QUZL?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-13T09:00+01:00",
-      "date": "2026-11-13",
-      "source": "Lowy Institute",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPdUFvMURzR1JXYk5LUmxXTkhVdlkzU1ltQjlmQmRIUXlzQ25IU2VhWkRZc2x6dVByQlhGNGgtY0ZsOFBiN0x0WFBJSGZ1RktFRXVudXZiaEEybzJuTlhSUDN1RHhwdVF2UXE3TGFWaG5WcmZCeE9DT29vNmJaRFhFalVHMGtEUEc0T18zWUptQ0VLRTNKSkFfOEJHS05WejdJVURYX1BrNzJ3QUZL?oc=5\" target=\"_blank\">Why the Arctic cannot replace the Middle East’s shipping lanes</a> <font color=\"#6f6f6f\">Lowy Institute</font>",
-      "center_site": "https://lowyinstitute.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "لماذا لا يمكن للمنطقة القطبية الشمالية أن تحل محل مسارات الشحن في الشرق الأوسط - معهد لوي"
     }
   ]
 }
