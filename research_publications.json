@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:30+01:00",
+  "updated": "2026-12-15T15:58+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 51,
+  "count": 52,
   "publications": [
     {
       "center": "مركز إفريقيا للدراسات الاستراتيجية",
@@ -696,7 +696,7 @@
       "center_short": "ICT",
       "title": "The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview - International Institute for Counter-Terrorism",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXYwMVEzV2dEYnUzUnRwREc2VzhoUEZSVVZGaTFKU0E3QWotbUpHdXdMV05sZmN0MmJNR19rRm5BV1lkT0FKbzFXdkUyczlHSkZsUzVta2ZlTzM4RFdCMmZBLUxWdEN1ZWZNSGdudW1vRHk3bUdnckw0VW1ZRGk5ek1KZm16Y1VFbEx6djZDWkc5QWtsRTJuOUJ0R2NhLWJpQ2RnZEYzaG8wYTVrdU1jbjkxS21uWTJUR1RQbTY4WnJBRDVv?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-30T08:51+01:00",
+      "published": "2026-11-30T09:00+01:00",
       "date": "2026-11-30",
       "source": "International Institute for Counter-Terrorism",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXYwMVEzV2dEYnUzUnRwREc2VzhoUEZSVVZGaTFKU0E3QWotbUpHdXdMV05sZmN0MmJNR19rRm5BV1lkT0FKbzFXdkUyczlHSkZsUzVta2ZlTzM4RFdCMmZBLUxWdEN1ZWZNSGdudW1vRHk3bUdnckw0VW1ZRGk5ek1KZm16Y1VFbEx6djZDWkc5QWtsRTJuOUJ0R2NhLWJpQ2RnZEYzaG8wYTVrdU1jbjkxS21uWTJUR1RQbTY4WnJBRDVv?oc=5\" target=\"_blank\">The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview</a> <font color=\"#6f6f6f\">International Institute for ",
@@ -746,6 +746,62 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
+    },
+    {
+      "center": "مؤسسة كارنيغي للسلام الدولي",
+      "center_short": "Carnegie Endowment",
+      "title": "Testing the Case for a European Security Council - Carnegie Endowment for International Peace",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ?oc=5",
+      "published": "2026-12-15T14:18+01:00",
+      "date": "2026-12-15",
+      "source": "Carnegie Endowment for International Peace",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ?oc=5\" target=\"_blank\">Testing the Case for a European Security Council</a> <font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
+      "center_site": "https://carnegieendowment.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "اختبار جدوى إنشاء مجلس أمن أوروبي - مؤسسة كارنيغي للسلام الدولي"
+    },
+    {
+      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
+      "center_short": "UNIDIR",
+      "title": "Weapons and Ammunition Management Country Insight: Central African Republic",
+      "url": "https://unidir.org/publication/weapons-and-ammunition-management-country-insight-central-african-republic/",
+      "published": "2026-12-15T12:51+01:00",
+      "date": "2026-12-15",
+      "source": "UNIDIR",
+      "description": "",
+      "center_site": "https://unidir.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "نظرة عامة على البلد في مجال إدارة الأسلحة والذخائر: جمهورية أفريقيا الوسطى"
+    },
+    {
+      "center": "معهد اليابان للشؤون الدولية (JIIA)",
+      "center_short": "JIIA",
+      "title": "Workshop on Geopolitical Risks to Supply Chains and International Cooperation - 公益財団法人日本国際問題研究所",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPSGNhYTk3ZXdpWk12aXE2MVhrTkxHRmhCand5ekFnQ3FuMThEOXlqdHFRWk1VNXdTTXpPRXFrd0ZEVE1FU2h6SzZEbjgtR2MzSUVvb05iZTFJS3JkLUtPT1JPLURkdjg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-15T07:54+01:00",
+      "date": "2026-12-15",
+      "source": "公益財団法人日本国際問題研究所",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPSGNhYTk3ZXdpWk12aXE2MVhrTkxHRmhCand5ekFnQ3FuMThEOXlqdHFRWk1VNXdTTXpPRXFrd0ZEVE1FU2h6SzZEbjgtR2MzSUVvb05iZTFJS3JkLUtPT1JPLURkdjg?oc=5\" target=\"_blank\">Workshop on Geopolitical Risks to Supply Chains and International Cooperation</a> <font color=\"#6f6f6f\">公益財団法人日本国際問題研究所</font>",
+      "center_site": "https://jiia.or.jp/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "ورشة عمل حول المخاطر الجيوسياسية التي تهدد سلاسل التوريد والتعاون الدولي - 公益財団法人日本国際問題研究所"
+    },
+    {
+      "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
+      "center_short": "RUSI",
+      "title": "CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture - Royal United Services Institute (RUSI)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGM0VHFTS3kzSWFuajEybTU2OUtqQWVKY1ZuY1FoSng5Q05SRHAyb2t2SGFxazNyemhLcTJVQl9MMFhnQXVld2U2QVpNaDkyUVUyWm5ZXzhfdGF0Tm1KbENIc3FVYWc2R0kxeTlRLTBXR3F4ZGI1bjIxcmRRZFc4RS1tbkFSMGNEbzM5NUZyTk16T0ZWckRxY2hTbTZJdURoQkRudnlBTkNVSmM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-14T21:21+01:00",
+      "date": "2026-12-14",
+      "source": "Royal United Services Institute (RUSI)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGM0VHFTS3kzSWFuajEybTU2OUtqQWVKY1ZuY1FoSng5Q05SRHAyb2t2SGFxazNyemhLcTJVQl9MMFhnQXVld2U2QVpNaDkyUVUyWm5ZXzhfdGF0Tm1KbENIc3FVYWc2R0kxeTlRLTBXR3F4ZGI1bjIxcmRRZFc4RS1tbkFSMGNEbzM5NUZyTk16T0ZWckRxY2hTbTZJdURoQkRudnlBTkNVSmM?oc=5\" target=\"_blank\">CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
+      "center_site": "https://rusi.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "رئيس أركان الدفاع يحذر من الضغط الروسي على أوكرانيا وحلف شمال الأطلسي في عام 2027 في محاضرة للمعهد الملكي للخدمات المتحدة (RUSI) - المعهد الملكي للخدمات المتحدة (RUSI)"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -846,20 +902,6 @@
       "title_ar": "السيناتور الأمريكي كريس كونز: إصلاح العلاقات التجارية مع الحلفاء هو \"المهمة الأولى\" للكونغرس الجديد - المجلس الأطلسي"
     },
     {
-      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
-      "center_short": "UNIDIR",
-      "title": "Weapons and Ammunition Management in Africa Insight: 2024 Update",
-      "url": "https://unidir.org/publication/weapons-and-ammunition-management-in-africa-insight-2024-update/",
-      "published": "2026-12-11T11:26+01:00",
-      "date": "2026-12-11",
-      "source": "UNIDIR",
-      "description": "",
-      "center_site": "https://unidir.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "رؤى حول إدارة الأسلحة والذخائر في أفريقيا: تحديث 2024"
-    },
-    {
       "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
       "center_short": "ASPI",
       "title": "Why Jordan’s conference on the laws of war matters",
@@ -886,20 +928,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "محادثة مع السيناتورة إليزابيث وارن - مجلس العلاقات الخارجية"
-    },
-    {
-      "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
-      "center_short": "RUSI",
-      "title": "Putin's war and the future of NATO - Royal United Services Institute (RUSI)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRk16SnVkSGQzUWJwTDJodXIwcE5hQnlJMWNSdVAzLS16WXVCQU52UlhNbGVNQlVKOHJuV3paQjdxUFpTVDhjMjdvYjkyV3lXdmVwaW9xcHFScjNSVWRhbmFjdEU3S0hkeHF4NFVFS0tVZzNHNHJENVNYbmRSd3YwdVpn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-09T17:29+01:00",
-      "date": "2026-12-09",
-      "source": "Royal United Services Institute (RUSI)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNRk16SnVkSGQzUWJwTDJodXIwcE5hQnlJMWNSdVAzLS16WXVCQU52UlhNbGVNQlVKOHJuV3paQjdxUFpTVDhjMjdvYjkyV3lXdmVwaW9xcHFScjNSVWRhbmFjdEU3S0hkeHF4NFVFS0tVZzNHNHJENVNYbmRSd3YwdVpn?oc=5\" target=\"_blank\">Putin's war and the future of NATO</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
-      "center_site": "https://rusi.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "حرب بوتين ومستقبل الناتو - المعهد الملكي للخدمات المتحدة (RUSI)"
     },
     {
       "center": "مؤسسة كونراد أديناور",
@@ -1026,20 +1054,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "خمس طرق تغير بها الدفاع الأوروبي منذ غزو روسيا لأوكرانيا - المجلس الأطلسي"
-    },
-    {
-      "center": "مؤسسة كارنيغي للسلام الدولي",
-      "center_short": "Carnegie Endowment",
-      "title": "Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure - Carnegie Endowment for International Peace",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-03T18:28+01:00",
-      "date": "2026-12-03",
-      "source": "Carnegie Endowment for International Peace",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmR3a2NkNFY4UmhhSjFQX0FNa2JLMjJCUVI4RURyc1RxQ2dMalVXNW0wNGtsbUxVaUFSZTBwbmR3SGhfWkZEb1hidDQtY1BzYm5XWlZsX1NnZElQc2xNQmZxN2xJZ0V0b0lwOTV2NjhFRXVfUXRYaG0tUmdLMUppS0ZIengtY2NadVY4NlkzT1gxMlYtbGRoV3Vzb2lIYlNmZEthX0tPZUJXRjVRWFVUX2s5Nm1qVDB0?oc=5\" target=\"_blank\">Load-Bearing: A Resilience Agenda for AI Use in Critical Infrastructure</a> <font color=\"#6f6f6f\">Carnegie Endowment for International Peace</font>",
-      "center_site": "https://carnegieendowment.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "تحمل الأحمال: أجندة المرونة لاستخدام الذكاء الاصطناعي في البنية التحتية الحيوية - مؤسسة كارنيغي للسلام الدولي"
     },
     {
       "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
