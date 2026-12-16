@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:10:17.229101+00:00",
+  "updated": "2026-12-16T07:29:52.570809+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -14694,16 +14694,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 16/12/2026",
-      "generated_at": "2026-12-16T07:09:32.070933+01:00",
-      "source_fingerprint": "b0489a1ebcbbe1b5b0b3d3ac67de89872eea7d0628cd1b205d1dbaef0d1d55e4",
-      "source_news_count": 39,
+      "generated_at": "2026-12-16T08:29:40.335096+01:00",
+      "source_fingerprint": "e76e68a0f0f70b0e2d6302a6de385eb0074ec1a8d314e0c27d6e19bb01629761",
+      "source_news_count": 40,
       "candidate_audit_attempt_date": "2026-12-16",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "b0489a1ebcbbe1b5b0b3d3ac67de89872eea7d0628cd1b205d1dbaef0d1d55e4",
+      "candidate_audit_fingerprint": "e76e68a0f0f70b0e2d6302a6de385eb0074ec1a8d314e0c27d6e19bb01629761",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "b0489a1ebcbbe1b5b0b3d3ac67de89872eea7d0628cd1b205d1dbaef0d1d55e4",
+      "event_enrichment_fingerprint": "e76e68a0f0f70b0e2d6302a6de385eb0074ec1a8d314e0c27d6e19bb01629761",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
