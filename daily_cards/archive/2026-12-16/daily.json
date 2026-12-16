@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 16/12/2026",
-  "generated_at": "2026-12-16T18:12:59.497125+01:00",
-  "source_fingerprint": "971c21c514128a1b8ed53a9dc6be81ec82897524aa9616cad202c4011e1de8ae",
+  "generated_at": "2026-12-16T19:13:42.540141+01:00",
+  "source_fingerprint": "0c717f73123896c13cd039d699ee7b4058224f853c282be713dff68fdcb9215b",
   "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-16",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "971c21c514128a1b8ed53a9dc6be81ec82897524aa9616cad202c4011e1de8ae",
+  "candidate_audit_fingerprint": "0c717f73123896c13cd039d699ee7b4058224f853c282be713dff68fdcb9215b",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "971c21c514128a1b8ed53a9dc6be81ec82897524aa9616cad202c4011e1de8ae",
+  "event_enrichment_fingerprint": "0c717f73123896c13cd039d699ee7b4058224f853c282be713dff68fdcb9215b",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -34,11 +34,19 @@
         },
         {
           "country": "ليبيا",
+          "text": "شهد الهلال النفطي شرق ليبيا اشتباكات عنيفة للسيطرة على المنطقه."
+        },
+        {
+          "country": "ليبيا",
           "text": "اقترحت الولايات المتحدة الأمريكية بيع أسلحة عسكرية لليبيا بقيمة 6 مليارات دولار، مما أثار مخاوف عميقة بشأن سوء الاستخدام."
         },
         {
           "country": "ليبيا",
           "text": "اقترحت إدارة الرئيس الأمريكي دونالد ترامب بيع طائرات عسكرية ومعدات إلى ليبيا في صفقة قد تصل قيمتها إلى 6 مليارات دولار، مما أثار مخاوف عميقة في الكونغرس الأمريكي بشأن احتمال سوء الاستخدام ومشاركة المعدات مع أطراف مرتبطة بروسيا."
+        },
+        {
+          "country": "ليبيا",
+          "text": "أعلنت وزارة الخارجية السورية استعادة طائرة عسكرية من ليبيا."
         }
       ]
     },
@@ -149,6 +157,10 @@
         {
           "country": "الإمارات",
           "text": "أكد المستشار الدبلوماسي لرئيس دولة الإمارات أنور قرقاش أن هندسة الأمن الإقليمي تبدأ بتعزيز القدرات الذاتية واستعادة الثقة بمنظومة مجلس التعاون الخليجي مع احترام الحق السيادي لكل دولة."
+        },
+        {
+          "country": "مصر",
+          "text": "وقّعت مصر وتركيا خريطة طريق للتعاون في مجالات الصناعات الدفاعية."
         },
         {
           "country": "إيران",
