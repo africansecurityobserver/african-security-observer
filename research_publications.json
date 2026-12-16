@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T15:58+01:00",
+  "updated": "2026-12-16T09:04+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -608,20 +608,6 @@
   "count": 52,
   "publications": [
     {
-      "center": "مركز إفريقيا للدراسات الاستراتيجية",
-      "center_short": "Africa Center for Strategic Studies",
-      "title": "Growing Militarization of the Chad–Sudan–Libya Borderlands Contributes to Expanding Security Threat in the Central Sahara - Africa Center for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldrNHMxTkZjcXU2N3V5QVRJWnNGNk55b2pDTGFFX1pBb090alF2X3p5SEMxNHdNYzBFZ3dRVWI5bWVhVzdvOXRVQ2tPdWlqNFQxM1BrOEhTd3dIVmRkcUNsY1hNQ2hLUE9ydDF6dFBjTXN3TDlyamx3SDhiZkxMRjBn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-08T23:10+01:00",
-      "date": "2026-12-08",
-      "source": "Africa Center for Strategic Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNbldrNHMxTkZjcXU2N3V5QVRJWnNGNk55b2pDTGFFX1pBb090alF2X3p5SEMxNHdNYzBFZ3dRVWI5bWVhVzdvOXRVQ2tPdWlqNFQxM1BrOEhTd3dIVmRkcUNsY1hNQ2hLUE9ydDF6dFBjTXN3TDlyamx3SDhiZkxMRjBn?oc=5\" target=\"_blank\">Growing Militarization of the Chad–Sudan–Libya Borderlands Contributes to Expanding Security Threat in the Central Sahara</a> <font color=\"#6f6f6f\">Africa Center for Strategic Studies</font>",
-      "center_site": "https://africacenter.org/",
-      "relevance_tier": 2,
-      "relevance_label": "ليبيا والجزائر",
-      "title_ar": "التصعيد العسكري المتزايد في المناطق الحدودية بين تشاد والسودان وليبيا يساهم في توسيع نطاق التهديد الأمني في وسط الصحراء - المركز الأفريقي للدراسات الاستراتيجية"
-    },
-    {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
       "center_short": "ACLED",
       "title": "Is Libya being drawn further into the war between Russia and Ukraine? - ACLED",
@@ -662,6 +648,20 @@
       "relevance_tier": 2,
       "relevance_label": "ليبيا والجزائر",
       "title_ar": "الجزائر والحرب الأمريكية الإسرائيلية ضد إيران - مبادرة الإصلاح العربي"
+    },
+    {
+      "center": "مركز إفريقيا للدراسات الاستراتيجية",
+      "center_short": "Africa Center for Strategic Studies",
+      "title": "Operationalizing Unclassified Information Fusion for Counterterrorism in Coastal West Africa - Africa Center for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOFBkTHpMQk9ZS3JESjdiOUoyTnhoeFl3R3YxZ0ZxeDM5R0g4emxmQTBmUHRTa1FYRFJib00zcFBHcGNmTUROcTRhRVlDSVVPNk1HbWJuaEJraGF0MUlNMlNBdlphMnZwTHFybg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-15T16:59+01:00",
+      "date": "2026-12-15",
+      "source": "Africa Center for Strategic Studies",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOFBkTHpMQk9ZS3JESjdiOUoyTnhoeFl3R3YxZ0ZxeDM5R0g4emxmQTBmUHRTa1FYRFJib00zcFBHcGNmTUROcTRhRVlDSVVPNk1HbWJuaEJraGF0MUlNMlNBdlphMnZwTHFybg?oc=5\" target=\"_blank\">Operationalizing Unclassified Information Fusion for Counterterrorism in Coastal West Africa</a> <font color=\"#6f6f6f\">Africa Center for Strategic Studies</font>",
+      "center_site": "https://africacenter.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "تفعيل دمج المعلومات غير المصنفة لأغراض مكافحة الإرهاب في غرب أفريقيا الساحلي - المركز الأفريقي للدراسات الاستراتيجية"
     },
     {
       "center": "مجموعة حقوق الشرق الأوسط وشمال إفريقيا",
@@ -748,6 +748,20 @@
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
     },
     {
+      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
+      "center_short": "UNIDIR",
+      "title": "Weapons and Ammunition Management in Africa Insight: 2022 Update",
+      "url": "https://unidir.org/publication/weapons-and-ammunition-management-in-africa-insight-2022-update/",
+      "published": "2026-12-15T20:53+01:00",
+      "date": "2026-12-15",
+      "source": "UNIDIR",
+      "description": "",
+      "center_site": "https://unidir.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "نظرة ثاقبة على إدارة الأسلحة والذخائر في أفريقيا: تحديث 2022"
+    },
+    {
       "center": "مؤسسة كارنيغي للسلام الدولي",
       "center_short": "Carnegie Endowment",
       "title": "Testing the Case for a European Security Council - Carnegie Endowment for International Peace",
@@ -760,20 +774,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "اختبار جدوى إنشاء مجلس أمن أوروبي - مؤسسة كارنيغي للسلام الدولي"
-    },
-    {
-      "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
-      "center_short": "UNIDIR",
-      "title": "Weapons and Ammunition Management Country Insight: Central African Republic",
-      "url": "https://unidir.org/publication/weapons-and-ammunition-management-country-insight-central-african-republic/",
-      "published": "2026-12-15T12:51+01:00",
-      "date": "2026-12-15",
-      "source": "UNIDIR",
-      "description": "",
-      "center_site": "https://unidir.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "نظرة عامة على البلد في مجال إدارة الأسلحة والذخائر: جمهورية أفريقيا الوسطى"
     },
     {
       "center": "معهد اليابان للشؤون الدولية (JIIA)",
@@ -794,8 +794,8 @@
       "center_short": "RUSI",
       "title": "CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture - Royal United Services Institute (RUSI)",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGM0VHFTS3kzSWFuajEybTU2OUtqQWVKY1ZuY1FoSng5Q05SRHAyb2t2SGFxazNyemhLcTJVQl9MMFhnQXVld2U2QVpNaDkyUVUyWm5ZXzhfdGF0Tm1KbENIc3FVYWc2R0kxeTlRLTBXR3F4ZGI1bjIxcmRRZFc4RS1tbkFSMGNEbzM5NUZyTk16T0ZWckRxY2hTbTZJdURoQkRudnlBTkNVSmM?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-14T21:21+01:00",
-      "date": "2026-12-14",
+      "published": "2026-12-15T01:54+01:00",
+      "date": "2026-12-15",
       "source": "Royal United Services Institute (RUSI)",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGM0VHFTS3kzSWFuajEybTU2OUtqQWVKY1ZuY1FoSng5Q05SRHAyb2t2SGFxazNyemhLcTJVQl9MMFhnQXVld2U2QVpNaDkyUVUyWm5ZXzhfdGF0Tm1KbENIc3FVYWc2R0kxeTlRLTBXR3F4ZGI1bjIxcmRRZFc4RS1tbkFSMGNEbzM5NUZyTk16T0ZWckRxY2hTbTZJdURoQkRudnlBTkNVSmM?oc=5\" target=\"_blank\">CDS Warns of Russian Pressure on Ukraine and NATO in 2027 at RUSI Lecture</a> <font color=\"#6f6f6f\">Royal United Services Institute (RUSI)</font>",
       "center_site": "https://rusi.org/",
