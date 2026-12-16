@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T09:04+01:00",
+  "updated": "2026-12-16T19:57+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 52,
+  "count": 54,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -746,6 +746,62 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
+    },
+    {
+      "center": "مجلس العلاقات الخارجية",
+      "center_short": "CFR",
+      "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
+      "url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
+      "published": "2026-12-16T19:00+01:00",
+      "date": "2026-12-16",
+      "source": "CFR",
+      "description": "Commerce Secretary Howard Lutnick will face questions from senators on Thursday, as Congress investigates how AI chips reached China, and how many. The answer runs through Commerce’s 2025 decision not to enforce anti-smuggling rules, and fixing it will take more than the rule the department issued in November.",
+      "center_site": "https://cfr.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "كيف حصلت الصين على رقاقات الذكاء الاصطناعي الخاضعة للرقابة على الصادرات - وكيف يمكن إيقافها"
+    },
+    {
+      "center": "تشاتام هاوس",
+      "center_short": "Chatham House",
+      "title": "Africa Aware: Are Nigeria’s institutions ready to deliver a credible election? - Chatham House",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-16T16:54+01:00",
+      "date": "2026-12-16",
+      "source": "Chatham House",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U?oc=5\" target=\"_blank\">Africa Aware: Are Nigeria’s institutions ready to deliver a credible election?</a> <font color=\"#6f6f6f\">Chatham House</font>",
+      "center_site": "https://chathamhouse.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "أفريقيا واعية: هل مؤسسات نيجيريا جاهزة لإجراء انتخابات ذات مصداقية؟ - تشاتام هاوس"
+    },
+    {
+      "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
+      "center_short": "ECFR",
+      "title": "Rage bait: How information warfare is undermining peace efforts in Africa - European Council on Foreign Relations",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0?oc=5",
+      "published": "2026-12-16T12:30+01:00",
+      "date": "2026-12-16",
+      "source": "European Council on Foreign Relations",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0?oc=5\" target=",
+      "center_site": "https://ecfr.eu/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "إثارة الغضب: كيف تقوّض الحرب الإعلامية جهود السلام في أفريقيا - المجلس الأوروبي للعلاقات الخارجية"
+    },
+    {
+      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "center_short": "FIIA",
+      "title": "Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-16T08:49+01:00",
+      "date": "2026-12-16",
+      "source": "FIIA - Finnish Institute of International Affairs",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct?oc=5\" target=\"_blank\">Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
+      "center_site": "https://fiia.fi/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)"
     },
     {
       "center": "المعهد الدولي لنزع السلاح (UNIDIR)",
@@ -916,20 +972,6 @@
       "title_ar": "لماذا يُعدّ مؤتمر الأردن بشأن قوانين الحرب مهمًا؟"
     },
     {
-      "center": "مجلس العلاقات الخارجية",
-      "center_short": "CFR",
-      "title": "A Conversation With Senator Elizabeth Warren - Council on Foreign Relations",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GbHdGdmZmQTdlQ09DeVZ2MVVmYTlFMDEtTXlRZ0RSd0pPQ2JoaHA3N0tjVkpRR1AtREphcmI0X085dFFlNnl4eGE3aE5PdTZUOWh5V3YxOXlSX0lOZ2hqb19pSkljODNNUTFPcjFUd0d1cGRoLTdKb25B?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-09T21:08+01:00",
-      "date": "2026-12-09",
-      "source": "Council on Foreign Relations",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1GbHdGdmZmQTdlQ09DeVZ2MVVmYTlFMDEtTXlRZ0RSd0pPQ2JoaHA3N0tjVkpRR1AtREphcmI0X085dFFlNnl4eGE3aE5PdTZUOWh5V3YxOXlSX0lOZ2hqb19pSkljODNNUTFPcjFUd0d1cGRoLTdKb25B?oc=5\" target=\"_blank\">A Conversation With Senator Elizabeth Warren</a> <font color=\"#6f6f6f\">Council on Foreign Relations</font>",
-      "center_site": "https://cfr.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "محادثة مع السيناتورة إليزابيث وارن - مجلس العلاقات الخارجية"
-    },
-    {
       "center": "مؤسسة كونراد أديناور",
       "center_short": "Konrad Adenauer Stiftung",
       "title": "BELARUS AND UKRAINE IN THE CONTEXT OF EUROPEAN SECURITY: PERSPECTIVES FROM “WITHIN” AND “WITHOUT” - Konrad-Adenauer-Stiftung",
@@ -942,6 +984,20 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "بيلاروسيا وأوكرانيا في سياق الأمن الأوروبي: وجهات نظر من \"الداخل\" و\"الخارج\" - مؤسسة كونراد أديناور"
+    },
+    {
+      "center": "المعهد الفرنسي للعلاقات الدولية (IFRI)",
+      "center_short": "IFRI",
+      "title": "European Defense: Between Nascent Momentum and Illusion - l'Institut français des relations internationales (IFRI)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEVET0t1X0hnOW96N2gzZ1VVeXJ3Yk4wMHlrN254cjFMYzZTM0YtdHZLWWJMOWlVT3ZaSk5NS0xPTC1LMmpVaS1udm1xZDhIaGxjNy1ieERpeVppS3c4VHlhQkdBVXpBN0NjTEhGQ2dOeXNXQkV0TWt2Nk9KQ0VzMDVrTm96dnZyakk3SFFacUZiQ2JKa2J0VzBzT21zeE9HeV9yUHpneXRYVS1QSUx4NW00YzJ1T1U?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-08T13:00+01:00",
+      "date": "2026-12-08",
+      "source": "l'Institut français des relations internationales (IFRI)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOMEVET0t1X0hnOW96N2gzZ1VVeXJ3Yk4wMHlrN254cjFMYzZTM0YtdHZLWWJMOWlVT3ZaSk5NS0xPTC1LMmpVaS1udm1xZDhIaGxjNy1ieERpeVppS3c4VHlhQkdBVXpBN0NjTEhGQ2dOeXNXQkV0TWt2Nk9KQ0VzMDVrTm96dnZyakk3SFFacUZiQ2JKa2J0VzBzT21zeE9HeV9yUHpneXRYVS1QSUx4NW00YzJ1T1U?oc=5\" target=\"_blank\">European Defense: Between Nascent Momentum and Illusion</a> <font color=\"#6f6f6f\">l'Institut français des relations internationales (IFRI)</font>",
+      "center_site": "https://ifri.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "الدفاع الأوروبي: بين الزخم الناشئ والوهم - المعهد الفرنسي للعلاقات الدولية (IFRI)"
     },
     {
       "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
@@ -1054,20 +1110,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "خمس طرق تغير بها الدفاع الأوروبي منذ غزو روسيا لأوكرانيا - المجلس الأطلسي"
-    },
-    {
-      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
-      "center_short": "FIIA",
-      "title": "Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1FlOWczUDEwamJoS3dXa2hYZHIzUkcxaHRTNWlHQ0pLRVVZM0hTX3IzVzlJZXN5c3RSdldZSU9QWkZLcFZ1UnNWeG9kUkI0a3JDQTVnZ3ctamdybkFsNHhvNmJrWVF5NnhEaGVGelV2N0pvVUlCX0hYMDBOU2ZJaE80bE8?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-03T07:46+01:00",
-      "date": "2026-12-03",
-      "source": "FIIA - Finnish Institute of International Affairs",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1FlOWczUDEwamJoS3dXa2hYZHIzUkcxaHRTNWlHQ0pLRVVZM0hTX3IzVzlJZXN5c3RSdldZSU9QWkZLcFZ1UnNWeG9kUkI0a3JDQTVnZ3ctamdybkFsNHhvNmJrWVF5NnhEaGVGelV2N0pvVUlCX0hYMDBOU2ZJaE80bE8?oc=5\" target=\"_blank\">Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats</a> <font color=\"#6f6f6f\">FIIA - Finnish Institute of International Affairs</font>",
-      "center_site": "https://fiia.fi/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)"
     },
     {
       "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
@@ -1320,20 +1362,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "معاهدة تعترف بأننا بحاجة إلى الفلبين في استراتيجية الصين"
-    },
-    {
-      "center": "المعهد الدنماركي للدراسات الدولية (DIIS)",
-      "center_short": "DIIS",
-      "title": "Will a European Security Council work? Probably not - DIIS",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkt0V3U2MFFfQ2w1dDVpOU95WWlRNXo5U1RnNFN4QWotMFU5OFdJaTdvMFNmazYzak5BWl91ZlNHQ1RHNFZjOWk1S2JENHlvR3lqSTQwMF9RSmR2QzhoYTRLVFVUY19iYVVYRDZ5Qk92alZzQXZvTFI5d1RlWDJZN0xjajM5Snp1bHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-16T11:38+01:00",
-      "date": "2026-11-16",
-      "source": "DIIS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkt0V3U2MFFfQ2w1dDVpOU95WWlRNXo5U1RnNFN4QWotMFU5OFdJaTdvMFNmazYzak5BWl91ZlNHQ1RHNFZjOWk1S2JENHlvR3lqSTQwMF9RSmR2QzhoYTRLVFVUY19iYVVYRDZ5Qk92alZzQXZvTFI5d1RlWDJZN0xjajM5Snp1bHc?oc=5\" target=\"_blank\">Will a European Security Council work? Probably not</a> <font color=\"#6f6f6f\">DIIS</font>",
-      "center_site": "https://diis.dk/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "هل سيعمل مجلس الأمن الأوروبي؟ ربما لا - معهد الدراسات الدفاعية (DIIS)"
     }
   ]
 }
