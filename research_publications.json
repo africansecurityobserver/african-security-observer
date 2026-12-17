@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T19:57+01:00",
+  "updated": "2026-12-17T02:25+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 54,
+  "count": 55,
   "publications": [
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -748,6 +748,19 @@
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
     },
     {
+      "center": "صندوق مارشال الألماني (GMF)",
+      "center_short": "GMF",
+      "title": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
+      "url": "https://www.gmfus.org/event/protecting-critical-infrastructure-against-hybrid-threats-part-ii-ukraines-experience",
+      "published": "2026-12-16T22:12+01:00",
+      "date": "2026-12-16",
+      "source": "GMF",
+      "description": "<span class=\"field field--name-title field--type-string field--label-hidden\">Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery</span> <span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>sdolin</span></span> <span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T16:12:23-05:00\" title=\"Wednesday, December 16, ",
+      "center_site": "https://gmfus.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
       "center": "مجلس العلاقات الخارجية",
       "center_short": "CFR",
       "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
@@ -766,14 +779,13 @@
       "center_short": "Chatham House",
       "title": "Africa Aware: Are Nigeria’s institutions ready to deliver a credible election? - Chatham House",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-16T16:54+01:00",
+      "published": "2026-12-16T17:40+01:00",
       "date": "2026-12-16",
       "source": "Chatham House",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U?oc=5\" target=\"_blank\">Africa Aware: Are Nigeria’s institutions ready to deliver a credible election?</a> <font color=\"#6f6f6f\">Chatham House</font>",
       "center_site": "https://chathamhouse.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "أفريقيا واعية: هل مؤسسات نيجيريا جاهزة لإجراء انتخابات ذات مصداقية؟ - تشاتام هاوس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
     },
     {
       "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
