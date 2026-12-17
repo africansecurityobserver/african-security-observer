@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-17T08:44:14+01:00",
+  "updated": "2026-12-17T19:39:36+01:00",
   "cards": [
+    {
+      "id": "fd754a48b755",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري - أفرو باروميتر",
+      "source_title": "AD1256: Nigeria’s democracy faces crisis of confidence as opposition to military rule wanes - Afrobarometer",
+      "subject": "AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري - أفرو باروميتر",
+      "center": "أفروباروميتر",
+      "date": "2026-12-17",
+      "published": "2026-12-17T11:51+01:00",
+      "region": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "summary": "نشرت أفروباروميتر يوم 17 ديسمبر 2026 مقالاً بعنوان \"AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري\" تناولت فيه تراجع الدعم الشعبي للديمقراطية في نيجيريا وأزمة الثقة المتزايدة في ظل التحديات الاقتصادية والأمنية، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. تراجع الدعم الشعبي للديمقراطية في نيجيريا ومؤشرات أزمة الثقة",
+          "text": "- أظهرت استطلاعات أفروباروميتر لنصف عام 2026 أن نسبة المواطنين النيجيريين الذين يفضلون الديمقراطية انخفضت إلى 55 بالمائة، مسجلة تراجعاً بنحوَ 20 نقطة مئوية مقارنة بعام 2020.\n- يرى نحو ثلاثة أرباع المشاركين أن نيجيريا إما \"ديمقراطية تعاني من مشكلات كبرى\" بنسبة 51 بالمائة أو \"ليست ديمقراطية على الإطلاق\" بنسبة 21 بالمائة.\n- أعربت أغلبية ساحقة تصل إلى 87 بالمائة من المواطنين عن اعتقادهم بأن القادة السياسيين لا يهتمون إلا بمصالحهم الشخصية ولا يكترثون بالناس العاديين.\n- ارتفعت نسبة المواطنين الذين لا يكترثون بنوع النظام الحاكم لتتضاعف خلال العقد الماضي، مما يعكس حالة واضحة من الإحباط وفقدان الثقة بالمسار الديمقراطي."
+        },
+        {
+          "heading": "2. تآكل الرفض الشعبي للحكم العسكري والقبول المتزايد بتدخل الجيش",
+          "text": "- شهدت المعارضة للحكم العسكري تراجعاً حاداً بنسبة 24 نقطة مئوية مقارنة بعام 2022، حيث تراجعت نسبة الرفض لتصل إلى 49 بالمائة فقط.\n- يرى سبعة من كل عشرة مواطنين نيجيريين، أي ما يعادل 71 بالمائة، أن تدخل القوات المسلحة للسيطرة على الحكم يعد مشروعاً عندما يسيء القادة المنتخبون استخدام السلطة.\n- يعتقد أكثر من 40 بالمائة من المستجيبين أن حكومة غير منتخبة قد تكون قادرة على أداء أفضل من الحكومة المنتخبة الحالية في معالجة مشكلات البلاد الملحة.\n- قفزت نسبة المؤيدين لتولي الجيش إدارة البلاد لتصل إلى 39 بالمائة، وهو ما يقارب ثلاثة أمثال النسبة المسجلة في عام 2015 والتي لم تكن تتجاوز 14 بالمائة."
+        },
+        {
+          "heading": "3. التمسك بالمبادئ الديمقراطية الدستورية وحدود السلطة التنفيذية",
+          "text": "- يحظى الحد الأقصى لفترات الرئاسة بدعم كاسح يصل إلى 92 بالمائة من المواطنين الذين يفضلون تقييد الرئيس بولاية مرتين كحد أقصى.\n- يؤيد 80 بالمائة من المستجيبين وجوب إطاعة الرئيس الدائم للقوانين والمحاكم حتى لو كان يرى أنها خاطئة، بينما يعارض 76 بالمائة منح الرئيس حق عزل القضاة.\n- تتمسك أغلبية واضحة بدور البرلمان الوطني، حيث يرى 74 بالمائة أن الجمعية الوطنية يجب أن تتولى تشريع القوانين ويدعم 68 بالمائة رقابتها على إنفاق الأموال.\n- يرفض الغالبية العظمى من المواطنين الديكتاتورية الفردية بنسبة 84 بالمائة وحكم الحزب الواحد بنسبة 82 بالمائة، مع تمسك قوي بحرية المعارضة."
+        },
+        {
+          "heading": "4. الضغوط الاقتصادية والاضطرابات الأمنية كدوافع رئيسية لتقويض الثقة",
+          "text": "- تتزامن أزمة الثقة الديمقراطية مع مصاعب اقتصادية حادة نتجت عن إلغاء دعم الوقود في عام 2023 وتدهور الظروف المعيشية للمواطنين.\n- تعاني نيجيريا من مستويات مقلقة ومواجهات مستمرة مع أعمال العنف وانعدام الأمن، بما في ذلك تمرد بوكو حرام وقطاع الطرق وعمليات الاختطاف واسعة النطاق.\n- تؤكد البيانات أن الدعم للديمقراطية يكون أضعف بوضوح بين المواطنين الذين يقرون بتدهور الأوضاع الاقتصادية العامة والأمن في أحياءهم السكنية.\n- تسهم موجة الانقلابات العسكرية المتتالية في منطقة غرب إفريقيا ومنطقة الساحل في توفير مناخ إقليمي محفز لتراجع المناعة الشعبية ضد الحكم العسكري."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تستعرض هذه النشرية التحليلية الصادرة عن مؤسسة أفروباروميتر مؤشرات مقلقة لتراجع الثقة الديمقراطية وتآكل الرفض الشعبي للحكم العسكري في نيجيريا، وهي دولة إفريقية كبرى تؤثر استقرارها على الأمن الإقليمي. بالنسبة لتونس، فإن هذه المعطيات تؤكد مجدداً أهمية الارتباط العضوي بين الاستقرار السياسي وتحسين الظروف الاقتصادية والاجتماعية للمواطنين، حيث تشير النتائج إلى أن تفاقم الأزمات المعيشية وانعدام الأمن يضعفان مناعة المجتمعات ضد الحلول الاستبدادية والعسكرية. ورغم أن الوضع الجيوسياسي والديمقراطي في تونس يختلف في سياقه التاريخي والمؤسسي عن نيجيريا، إلا أن العبرة الاستراتيجية المستخلصة تتمثل في ضرورة الاستجابة الفعالة لمشاغل المواطنين الاقتصادية والاجتماعية لترسيخ الشرعية الديمقراطية وتحصين المؤسسات ضد أي اهتزاز في ثقة الشارع."
+        }
+      ],
+      "sources": [
+        {
+          "title": "أفروباروميتر — AD1256: Nigeria’s democracy faces crisis of confidence as opposition to military rule wanes - Afrobarometer",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVBoeWR3aDhyeDNMeUI5bHF2OTg1ZGV1SUhWTG9lTFpyR3ZCSzJFTm10SHR1aTMtN0JTN2hCWms4ZGszVTBaQ0hlVjd5VXdhbm9lM05HckltRWMtaWczVE16Mi05UV9qVkpxZ0ljbTh0NUdUakxPRjh3RDl2dnR3d2ZJY2lwUElBa250MUMzN0hMVVJHTXhVSHo3M3FhMGlIbEZQd2ppVThHRlhPUFItZ21pR3pSRVUtcm4zNUItTW9vd1IyU1A5eVJyY3Y?oc=5&hl=en-US&gl=US&ceid=US:en"
+        },
+        {
+          "title": "إعادة نشر مرخصة للنشرية — Premium Times",
+          "url": "https://www.afrobarometer.org/wp-content/uploads/2026/12/AD1256-Nigerias-democracy-faces-a-crisis-of-confidence-Afrobarometer-16dec26.pdf"
+        }
+      ],
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVBoeWR3aDhyeDNMeUI5bHF2OTg1ZGV1SUhWTG9lTFpyR3ZCSzJFTm10SHR1aTMtN0JTN2hCWms4ZGszVTBaQ0hlVjd5VXdhbm9lM05HckltRWMtaWczVE16Mi05UV9qVkpxZ0ljbTh0NUdUakxPRjh3RDl2dnR3d2ZJY2lwUElBa250MUMzN0hMVVJHTXhVSHo3M3FhMGlIbEZQd2ppVThHRlhPUFItZ21pR3pSRVUtcm4zNUItTW9vd1IyU1A5eVJyY3Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source_original_url": "https://www.afrobarometer.org/wp-content/uploads/2026/12/AD1256-Nigerias-democracy-faces-a-crisis-of-confidence-Afrobarometer-16dec26.pdf",
+      "path": "2026-12/20261217_fd754a48b755.json"
+    },
     {
       "id": "9ead780dad3d",
       "kind": "research_center",
@@ -2028,7 +2076,8 @@
     "https://acleddata.com/report/global-powers-will-carve-out-spheres-influence-around-chokepoints-and-ports",
     "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa",
     "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
-    "https://www.gmfus.org/event/protecting-critical-infrastructure-against-hybrid-threats-part-ii-ukraines-experience"
+    "https://www.gmfus.org/event/protecting-critical-infrastructure-against-hybrid-threats-part-ii-ukraines-experience",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVBoeWR3aDhyeDNMeUI5bHF2OTg1ZGV1SUhWTG9lTFpyR3ZCSzJFTm10SHR1aTMtN0JTN2hCWms4ZGszVTBaQ0hlVjd5VXdhbm9lM05HckltRWMtaWczVE16Mi05UV9qVkpxZ0ljbTh0NUdUakxPRjh3RDl2dnR3d2ZJY2lwUElBa250MUMzN0hMVVJHTXhVSHo3M3FhMGlIbEZQd2ppVThHRlhPUFItZ21pR3pSRVUtcm4zNUItTW9vd1IyU1A5eVJyY3Y"
   ],
   "failed_urls": {
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoLXF5ZjlDQWhEcnRsdG1DQ2VEYjFMbkZyR2MwSXAwQm04dnQtLXA1ZDFxRUY5OVcyb04xRU9mVmZPQ1ZGY0g1a2J4UWxOUm1PU19KclZWWjA2SVFlaDNVV1k0XzE": "2026-11-17T22:19:08+01:00",
@@ -2072,7 +2121,7 @@
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdkMwdVJyVVF2bW0wWGdNb3VMOXdlTDkzekRFdXduT21lQ18wcHY1S05scDdTZXA1RnNUV1R1QzRTbW82V2Y0Y2ZDSEZBbDhiZXpWVEttOTdiYkU5aC0zdWdPaWljNEFSSnByenBzejd1WWdQaU9MZFNfSzlKZVBBZGU5Q1RSNDZyRHdDZ3NqSXVHVUM2dmh6TmU0V29yVHhIRkZjdzhZNmh1RjNYYlg2NEZrRU5GNGwtRjBOQXhfOEVoSzhYdmgtUG5Db0ZoR0lwUkQtclBITXMyY0xHTHpTVU93": "2026-12-01T15:07:24+01:00",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWU41YzBLV2xQd3hwWENaY2xZeURQTmtRX1BXV0tvdm5yTDk2QWpHQUVzb3FYclRNV2VwcXg5aUR3V3czYkJRcVotUno3aUI1cU84VFlRRzBBZFZ2QVI0VzBkdkpKWDFnZkxwWkozd2J2cG1qeVdhQnRVY3ZSTzJYNWFzOWRkZ0NKaW45dzNOYw": "2026-11-27T10:00:52+01:00",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMnVtTG9uZkxUOG1DQl9KbHoyX3dXWDR4aFpCczRFWkFMcmxTV1dlUmVfZUhxUXFwMDl4NGlCTXpLc19HT1VIalJMT3JhRkdla0lRTzUyTVJBYWU3UUR0dlhyVUozbGpOR1Z2YkxIMXJsOVFtY1VVa0NBR0lCeWRZa2xtU21NSGlidW9jdjAyampJeXlVdzdOaE1LdzBvdzlvWjU3M2ltaVRKbEo0Snkw": "2026-11-27T10:01:07+01:00",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFpEdnRFS0w5N245Z2pzdnJJb1owWHZFeFdVR2o3V3M4MklVMThHNWNXTlROVmFqNWZKbWkxaVhGSzdLeW45aE9RQ0hzWjE5RmplM1JjRWtna0h1eHNZZ19ESk5PMUlNVmlleXhiYl9wVFNDN3hzU21SSWI0M09Nanh4ZmVDa3hTRmFudUhPSTFsT1RPODI3dw": "2026-12-16T09:59:04+01:00",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFpEdnRFS0w5N245Z2pzdnJJb1owWHZFeFdVR2o3V3M4MklVMThHNWNXTlROVmFqNWZKbWkxaVhGSzdLeW45aE9RQ0hzWjE5RmplM1JjRWtna0h1eHNZZ19ESk5PMUlNVmlleXhiYl9wVFNDN3hzU21SSWI0M09Nanh4ZmVDa3hTRmFudUhPSTFsT1RPODI3dw": "2026-12-17T19:37:54+01:00",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxONU84SkVFQjRNTEM2WENOZ2lNeVg1RWpWQTdCaXVWY1lHR3pERlhtYXFmdHN5MjVQRjhUek5tMXFYdkk4cXJqdm13ZUhJalFJcnJjRkpFbElhUGxyamc2YjloRjNodDBvSk04M01iMVhwT0pVNkpCNExIR2IwcGlHb0NsTUhkZWVkQmdiNFhIUmwzVlRVOUhBVWRGTTFjVjNtMUU5N2s5N3hoaEJNWnZtQ1FIb1dRWS12TlVuOVlB": "2026-12-01T15:09:18+01:00",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQk50cXdIWHdxNExMQU1iZzlFYnZVM25OelVNS296OFM4VEE1MDBVVk1zV0FLTVM2TlZ1M0JPWjdiWFNRZGhuTDlvNEVsTnNscjB2cHRCc2taU0lFeU12OWxCR0dCazRNOU1uR0lDSkNTSXlOOUtKZld3NDlKX2pBNk9YNzU2YzBYaEpnNFlEUXJhR2Vab05SWnFJRjF3Y2g1X2VscWFVYlRYRGllY0NRY1ZXZW4xVkZ2OFE": "2026-12-01T15:09:21+01:00",
     "https://www.defensepriorities.org/opinion/america-and-europe-will-not-agree-on-ukraine": "2026-12-07T11:31:55+01:00",
@@ -2088,6 +2137,7 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-16T09:59:18+01:00",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U": "2026-12-16T22:55:48+01:00",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0": "2026-12-17T08:43:58+01:00",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-17T08:44:07+01:00"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-17T08:44:07+01:00",
+    "https://issi.org.pk/press-release-in-house-meeting-with-parliamentary-delegation-of-the-tunisia-pakistan-parliamentary-friendship-group": "2026-12-17T19:37:06+01:00"
   }
 }
