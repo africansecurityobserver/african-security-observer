@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:55:52+01:00",
+  "updated": "2026-12-17T08:44:14+01:00",
   "years": [
     {
       "year": "2026",
@@ -14,6 +14,16 @@
               "path": "2026-12/20261216_9ead780dad3d.json",
               "center": "مجلس العلاقات الخارجية",
               "source_title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-16",
+              "title": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
+              "subject": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
+              "path": "2026-12/20261216_d960214ad4c1.json",
+              "center": "صندوق مارشال الألماني (GMF)",
+              "source_title": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
