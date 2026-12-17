@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:30+01:00",
+  "updated": "2026-12-17T18:13+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 54,
+  "count": 56,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -620,6 +620,20 @@
       "relevance_tier": 1,
       "relevance_label": "تونس مباشرة",
       "title_ar": "بيان صحفي – اجتماع داخلي مع وفد برلماني من مجموعة الصداقة البرلمانية التونسية الباكستانية"
+    },
+    {
+      "center": "صندوق مارشال الألماني (GMF)",
+      "center_short": "GMF",
+      "title": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
+      "url": "https://www.gmfus.org/event/protecting-critical-infrastructure-against-hybrid-threats-part-ii-ukraines-experience",
+      "published": "2026-12-16T22:12+01:00",
+      "date": "2026-12-16",
+      "source": "GMF",
+      "description": "<span class=\"field field--name-title field--type-string field--label-hidden\">Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery</span> <span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>sdolin</span></span> <span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T16:12:23-05:00\" title=\"Wednesday, December 16, ",
+      "center_site": "https://gmfus.org/",
+      "relevance_tier": 1,
+      "relevance_label": "تونس مباشرة",
+      "title_ar": "حماية البنية التحتية الحيوية من التهديدات الهجينة، الجزء الثاني: تجربة أوكرانيا في الحماية المادية والأطر القانونية والتعافي السريع"
     },
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -662,6 +676,20 @@
       "relevance_tier": 2,
       "relevance_label": "ليبيا والجزائر",
       "title_ar": "الجزائر والحرب الأمريكية الإسرائيلية ضد إيران - مبادرة الإصلاح العربي"
+    },
+    {
+      "center": "أفروباروميتر",
+      "center_short": "Afrobarometer",
+      "title": "AD1256: Nigeria’s democracy faces crisis of confidence as opposition to military rule wanes - Afrobarometer",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVBoeWR3aDhyeDNMeUI5bHF2OTg1ZGV1SUhWTG9lTFpyR3ZCSzJFTm10SHR1aTMtN0JTN2hCWms4ZGszVTBaQ0hlVjd5VXdhbm9lM05HckltRWMtaWczVE16Mi05UV9qVkpxZ0ljbTh0NUdUakxPRjh3RDl2dnR3d2ZJY2lwUElBa250MUMzN0hMVVJHTXhVSHo3M3FhMGlIbEZQd2ppVThHRlhPUFItZ21pR3pSRVUtcm4zNUItTW9vd1IyU1A5eVJyY3Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-17T11:51+01:00",
+      "date": "2026-12-17",
+      "source": "Afrobarometer",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVBoeWR3aDhyeDNMeUI5bHF2OTg1ZGV1SUhWTG9lTFpyR3ZCSzJFTm10SHR1aTMtN0JTN2hCWms4ZGszVTBaQ0hlVjd5VXdhbm9lM05HckltRWMtaWczVE16Mi05UV9qVkpxZ0ljbTh0NUdUakxPRjh3RDl2dnR3d2ZJY2lwUElBa250MUMzN0hMVVJHTXhVSHo3M3FhMGlIbEZQd2ppVThHRlhPUFItZ21pR3pSRVUtcm4zNUItTW9vd1IyU1A5eVJyY3Y?oc=5\" target=\"_blank\">AD1256: Nigeria’s democracy faces crisis of confidence as opposition to military rule wanes</a> <font color=\"#6f6f6f\">Afrobarometer</font>",
+      "center_site": "https://afrobarometer.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري - أفرو باروميتر"
     },
     {
       "center": "مركز إفريقيا للدراسات الاستراتيجية",
@@ -762,18 +790,32 @@
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
     },
     {
-      "center": "صندوق مارشال الألماني (GMF)",
-      "center_short": "GMF",
-      "title": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
-      "url": "https://www.gmfus.org/event/protecting-critical-infrastructure-against-hybrid-threats-part-ii-ukraines-experience",
-      "published": "2026-12-16T22:12+01:00",
-      "date": "2026-12-16",
-      "source": "GMF",
-      "description": "<span class=\"field field--name-title field--type-string field--label-hidden\">Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery</span> <span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>sdolin</span></span> <span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T16:12:23-05:00\" title=\"Wednesday, December 16, ",
-      "center_site": "https://gmfus.org/",
+      "center": "مركز الدراسات الاستراتيجية والدولية (CSIS)",
+      "center_short": "CSIS",
+      "title": "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO - CSIS | Center for Strategic and International Studies",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-17T15:43+01:00",
+      "date": "2026-12-17",
+      "source": "CSIS | Center for Strategic and International Studies",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw?oc=5\" target=\"_blank\">Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO</a> <font color=\"#6f6f6f\">CSIS | Center for Strategic and International Studies</font>",
+      "center_site": "https://csis.org/",
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "حماية البنية التحتية الحيوية من التهديدات الهجينة، الجزء الثاني: تجربة أوكرانيا في الحماية المادية والأطر القانونية والتعافي السريع"
+      "title_ar": "داخل حملة التخريب الروسية: كيف تخوض أجهزة استخبارات بوتين حربًا مع حلف شمال الأطلسي - مركز الدراسات الاستراتيجية والدولية | مركز الدراسات الاستراتيجية والدولية"
+    },
+    {
+      "center": "مجلس العلاقات الخارجية",
+      "center_short": "CFR",
+      "title": "Conflicts to Watch in 2027",
+      "url": "https://www.cfr.org/reports/conflicts-to-watch-in-2027",
+      "published": "2026-12-17T13:00+01:00",
+      "date": "2026-12-17",
+      "source": "CFR",
+      "description": "During a time of upheaval for U.S. foreign policy, experts remain highly concerned about the risks that rising levels of global conflict pose to U.S. interests. The likely continuation of the wars in Ukraine and Iran, as well as potential attacks on global commerce and critical infrastructure, are top priorities for 2027, while fears of increasing armed conflict in Latin America also marked this year’s findings.",
+      "center_site": "https://cfr.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "النزاعات التي يجب متابعتها في عام 2027"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -886,20 +928,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "رئيس أركان الدفاع يحذر من الضغط الروسي على أوكرانيا وحلف شمال الأطلسي في عام 2027 في محاضرة للمعهد الملكي للخدمات المتحدة (RUSI) - المعهد الملكي للخدمات المتحدة (RUSI)"
-    },
-    {
-      "center": "مجلس العلاقات الخارجية",
-      "center_short": "CFR",
-      "title": "Preventing Regional War in the Horn of Africa",
-      "url": "https://www.cfr.org/reports/preventing-regional-war-in-the-horn-of-africa",
-      "published": "2026-12-14T17:23+01:00",
-      "date": "2026-12-14",
-      "source": "CFR",
-      "description": "Sudan’s civil war risks drawing proxy groups and neighboring states into a wider conflict across the Horn of Africa. EJ Hogendoorn, nonresident senior fellow at the Atlantic Council’s Africa Center, recommends that the United States press external backers to end their support for the combatants while working to contain spillover.",
-      "center_site": "https://cfr.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "منع نشوب حرب إقليمية في القرن الأفريقي"
     },
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
@@ -1028,6 +1056,20 @@
       "title_ar": "الدفاع الأوروبي: بين الزخم الناشئ والوهم - المعهد الفرنسي للعلاقات الدولية (IFRI)"
     },
     {
+      "center": "مؤسسة أبحاث المراقب (ORF)",
+      "center_short": "ORF",
+      "title": "India-Gulf Maritime Cooperation: Strengthening Western Indian Ocean Security - orfonline.org",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-08T09:00+01:00",
+      "date": "2026-12-08",
+      "source": "orfonline.org",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg?oc=5\" target=\"_blank\">India-Gulf Maritime Cooperation: Strengthening Western Indian Ocean Security</a> <font color=\"#6f6f6f\">orfonline.org</font>",
+      "center_site": "https://orfonline.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "التعاون البحري بين الهند والخليج: تعزيز أمن غرب المحيط الهندي - orfonline.org"
+    },
+    {
       "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
       "center_short": "FIIA",
       "title": "The anatomy of war economy: How European societies can prepare, adapt and endure - FIIA - Finnish Institute of International Affairs",
@@ -1040,20 +1082,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "تشريح اقتصاد الحرب: كيف يمكن للمجتمعات الأوروبية أن تستعد وتتكيف وتصمد - المعهد الفنلندي للشؤون الدولية (FIIA)"
-    },
-    {
-      "center": "مؤسسة أبحاث المراقب (ORF)",
-      "center_short": "ORF",
-      "title": "India-Gulf Maritime Cooperation: Strengthening Western Indian Ocean Security - orfonline.org",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-08T08:26+01:00",
-      "date": "2026-12-08",
-      "source": "orfonline.org",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFQtTGdBbUhZY2Q1bXBIbTRsZUloOWRkRElRelM2SHI3ZmFLbHdMcUlueTNucko2MTZSLXh4YUs4R3JiOTVqZnRlWDNpWlc1eldULUs3d0c4QWlrNFAyQU1CdlRWaWI1djZYNWR3aXMwWVNDWTlHbVR3c1d4aHVFNE1vZzNrb3pkXzVVaExlSmFGMFZWWlN2QW55VjBERFdlY3FZUVZOWlBuemZhZmtxN0xzZWg?oc=5\" target=\"_blank\">India-Gulf Maritime Cooperation: Strengthening Western Indian Ocean Security</a> <font color=\"#6f6f6f\">orfonline.org</font>",
-      "center_site": "https://orfonline.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "التعاون البحري بين الهند ودول الخليج: تعزيز أمن غرب المحيط الهندي - orfonline.org"
     },
     {
       "center": "معهد هدسون",
