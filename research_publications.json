@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:13+01:00",
+  "updated": "2026-12-17T22:17+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -748,20 +748,6 @@
       "title_ar": "ديناميكيات مكافحة انتشار المنظمات الإسلامية المتطرفة في منطقة الساحل – لمحة عامة عن الوضع - المعهد الدولي لمكافحة الإرهاب"
     },
     {
-      "center": "المعهد الدولي للدراسات الاستراتيجية (IISS)",
-      "center_short": "IISS",
-      "title": "The Sahel’s juntas and the further decline of Western security partnerships - The International Institute for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVRTWlozQTJSUGJ1QTY5bGpkbk1RN3M3NnNmc3RQekJXcWt2b1FxMTZqek1ycFA4cEZXUUVnU0FXQ1JmanllVkZjeWhoOGtrczNsX0xxMVJuNEhSOXhJVk9SbjNJZ044bE5EYXBhbFNHQklhN0JweDVaNmJ2Q1ZhclI5ZTRZVHR6Tkpia1V0NUxoaEhUOGVRSjd2LWJUX0hBV0F3LVY3UkRqM0tQSWFFV1JfWFlyaDl5Y1NSVnVaSGxua1NwcC1odnAtRlE5cnpYSEE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-20T09:00+01:00",
-      "date": "2026-11-20",
-      "source": "The International Institute for Strategic Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTVRTWlozQTJSUGJ1QTY5bGpkbk1RN3M3NnNmc3RQekJXcWt2b1FxMTZqek1ycFA4cEZXUUVnU0FXQ1JmanllVkZjeWhoOGtrczNsX0xxMVJuNEhSOXhJVk9SbjNJZ044bE5EYXBhbFNHQklhN0JweDVaNmJ2Q1ZhclI5ZTRZVHR6Tkpia1V0NUxoaEhUOGVRSjd2LWJUX0hBV0F3LVY3UkRqM0tQSWFFV1JfWFlyaDl5Y1NSVnVaSGxua1NwcC1odnAtRlE5cnpYSEE?oc=5\" target=\"_blank\">The Sahel’s juntas and the further decline of Western security partnerships</a> <font color=\"#6f6f6f\">The International Institute for Strategic ",
-      "center_site": "https://iiss.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "مجالس الحكم العسكري في منطقة الساحل والمزيد من تراجع الشراكات الأمنية الغربية - المعهد الدولي للدراسات الاستراتيجية"
-    },
-    {
       "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
       "center_short": "SWP",
       "title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel - Stiftung Wissenschaft und Politik",
@@ -788,6 +774,20 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
+    },
+    {
+      "center": "المعهد الدولي للدراسات الاستراتيجية (IISS)",
+      "center_short": "IISS",
+      "title": "Déjà vu: will France quit NATO’s integrated military command again? - The International Institute for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-17T18:38+01:00",
+      "date": "2026-12-17",
+      "source": "The International Institute for Strategic Studies",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE?oc=5\" target=\"_blank\">Déjà vu: will France quit NATO’s integrated military command again?</a> <font color=\"#6f6f6f\">The International Institute for Strategic Studies</font>",
+      "center_site": "https://iiss.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "شعور مسبق: هل ستنسحب فرنسا من القيادة العسكرية المتكاملة لحلف شمال الأطلسي مرة أخرى؟ - المعهد الدولي للدراسات الاستراتيجية"
     },
     {
       "center": "مركز الدراسات الاستراتيجية والدولية (CSIS)",
