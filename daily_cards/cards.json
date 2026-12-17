@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:31:55.986276+00:00",
+  "updated": "2026-12-17T14:40:50.318961+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -14942,16 +14942,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 17/12/2026",
-      "generated_at": "2026-12-17T11:30:35.690364+01:00",
-      "source_fingerprint": "069c583cb43da628d1da35e8b9939595b5c5caa668136cd6f2a43207618efbda",
-      "source_news_count": 100,
+      "generated_at": "2026-12-17T15:39:20.729018+01:00",
+      "source_fingerprint": "7a1cd74c983cb6ab92d206a2cb509d500a7f7dcc0cf2dedc30cb8909347d0082",
+      "source_news_count": 146,
       "candidate_audit_attempt_date": "2026-12-17",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "069c583cb43da628d1da35e8b9939595b5c5caa668136cd6f2a43207618efbda",
+      "candidate_audit_fingerprint": "7a1cd74c983cb6ab92d206a2cb509d500a7f7dcc0cf2dedc30cb8909347d0082",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "069c583cb43da628d1da35e8b9939595b5c5caa668136cd6f2a43207618efbda",
+      "event_enrichment_fingerprint": "7a1cd74c983cb6ab92d206a2cb509d500a7f7dcc0cf2dedc30cb8909347d0082",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -14988,13 +14988,22 @@
             {
               "country": "الجزائر",
               "text": "أعلن الرئيس الجزائري عبد المجيد تبون عن اجتماع أمني رفيع المستوى الأسبوع المقبل لوضع خطة وحزمة تدابير صارمة لإنهاء ظاهرة تهريب الوقود والمواد التموينية."
+            },
+            {
+              "country": "الجزائر",
+              "text": "صدر في الجريدة الرسمية مرسوم تنفيذي رقم 26-395 وقعه الوزير الأول سيفي غريب يحدد مهام المجموعة الجوية للحماية المدنية وتنظيمها وسيرها كمصلحة مركزية خارجية عملياتية."
             }
           ]
         },
         {
           "id": "morocco",
           "title": "المغرب",
-          "events": []
+          "events": [
+            {
+              "country": "المغرب",
+              "text": "أشاد اليهود المغاربة بقرار الملك محمد السادس تعيين زينب بنتهيلة سفيرة للمغرب لدى إسرائيل لتعزيز مسار العلاقات والتعاون بين البلدين."
+            }
+          ]
         },
         {
           "id": "africa_major",
@@ -15013,6 +15022,10 @@
             {
               "country": "إسرائيل",
               "text": "أوقفت الشرطة الإسرائيلية 10 أشخاص خلال احتجاجات يمينية مناهضة لحكومة غادي آيزنكوت شهدت اعتداءات على سائقين عرب، في أحداث وصفها وزير الأمن القومي يائير غولان بأنها إرهاب يهودي."
+            },
+            {
+              "country": "العراق",
+              "text": "أعلن جهاز مكافحة الإرهاب العراقي ضبط 3 مستودعات تضم 181 طائرة مسيرة وصواريخ أرض-أرض على أطراف بغداد."
             }
           ]
         },
