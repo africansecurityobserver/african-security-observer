@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T19:39:36+01:00",
+  "updated": "2026-12-18T00:03:11+01:00",
   "years": [
     {
       "year": "2026",
@@ -34,6 +34,16 @@
               "path": "2026-12/20261216_d960214ad4c1.json",
               "center": "صندوق مارشال الألماني (GMF)",
               "source_title": "Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-15",
+              "title": "تفعيل دمج المعلومات غير المصنفة لأغراض مكافحة الإرهاب في غرب أفريقيا الساحلي - المركز الأفريقي للدراسات الاستراتيجية",
+              "subject": "تفعيل دمج المعلومات غير المصنفة لأغراض مكافحة الإرهاب في غرب أفريقيا الساحلي - المركز الأفريقي للدراسات الاستراتيجية",
+              "path": "2026-12/20261215_487e427cb33a.json",
+              "center": "مركز إفريقيا للدراسات الاستراتيجية",
+              "source_title": "Operationalizing Unclassified Information Fusion for Counterterrorism in Coastal West Africa - Africa Center for Strategic Studies",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
