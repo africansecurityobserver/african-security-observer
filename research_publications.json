@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T02:25+01:00",
+  "updated": "2026-12-17T09:30+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,8 +605,22 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 55,
+  "count": 54,
   "publications": [
+    {
+      "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
+      "center_short": "ISSI",
+      "title": "Press Release – In-House Meeting with Parliamentary Delegation of the Tunisia-Pakistan Parliamentary Friendship Group",
+      "url": "https://issi.org.pk/press-release-in-house-meeting-with-parliamentary-delegation-of-the-tunisia-pakistan-parliamentary-friendship-group/",
+      "published": "2026-12-17T09:03+01:00",
+      "date": "2026-12-17",
+      "source": "ISSI",
+      "description": "Press Release In-House Meeting with Parliamentary Delegation of the Tunisia-Pakistan Parliamentary Friendship Group December 17, 2026 “Tunisia and Pakistan are bound by historic relations of friendship based on mutual respect and solidarity, yet these relations hold great untapped potential.” Ms. Amel Meddeb, Member of Parliament, Coordinator of the Tunisia-Pakistan Parliamentary Friendship Group and Member of […]",
+      "center_site": "https://issi.org.pk/",
+      "relevance_tier": 1,
+      "relevance_label": "تونس مباشرة",
+      "title_ar": "بيان صحفي – اجتماع داخلي مع وفد برلماني من مجموعة الصداقة البرلمانية التونسية الباكستانية"
+    },
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
       "center_short": "ACLED",
@@ -758,7 +772,8 @@
       "description": "<span class=\"field field--name-title field--type-string field--label-hidden\">Protecting Critical Infrastructure Against Hybrid Threats, Part II: Ukraine’s Experience in Physical Protection, Legal Frameworks, and Rapid Recovery</span> <span class=\"field field--name-uid field--type-entity-reference field--label-hidden\"><span>sdolin</span></span> <span class=\"field field--name-created field--type-created field--label-hidden\"><time datetime=\"2026-12-16T16:12:23-05:00\" title=\"Wednesday, December 16, ",
       "center_site": "https://gmfus.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "حماية البنية التحتية الحيوية من التهديدات الهجينة، الجزء الثاني: تجربة أوكرانيا في الحماية المادية والأطر القانونية والتعافي السريع"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -785,7 +800,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U?oc=5\" target=\"_blank\">Africa Aware: Are Nigeria’s institutions ready to deliver a credible election?</a> <font color=\"#6f6f6f\">Chatham House</font>",
       "center_site": "https://chathamhouse.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "أفريقيا واعية: هل مؤسسات نيجيريا جاهزة لإجراء انتخابات ذات مصداقية؟ - تشاتام هاوس"
     },
     {
       "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
@@ -1052,20 +1068,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "نصيحة لحلف شمال الأطلسي إذا ما امتدت حرب روسيا في أوكرانيا"
-    },
-    {
-      "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
-      "center_short": "ISSI",
-      "title": "CAMEA Bulletin – News from Afghanistan, Middle East & Africa (December 03, 2026)",
-      "url": "https://issi.org.pk/camea-bulletin-news-from-afghanistan-middle-east-africa-december-03-2026/",
-      "published": "2026-12-07T12:41+01:00",
-      "date": "2026-12-07",
-      "source": "ISSI",
-      "description": "Afghanistan 1. Iran Launches LPG Exports to Afghanistan, Pakistan via Multimodal Transport https://thekabultribune.com/en/0009383 2. Pakistan offers condolences after Afghan school explosion, says terrorism remains ‘common threat’ https://www.dawn.com/news/2048142 3. Taliban bans women’s names on official documents in province of Afghanistan https://www.newarab.com/news/taliban-bans-womens-names-official-documents-province 4. FEWS NET: Nearly 10 Million People in Afghanistan Need Food Assistance",
-      "center_site": "https://issi.org.pk/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "نشرة كاميا – أخبار من أفغانستان والشرق الأوسط وأفريقيا (3 ديسمبر 2026)"
     },
     {
       "center": "المعهد الملكي للخدمات المتحدة (RUSI)",
@@ -1360,20 +1362,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "التخطيط لعودة: ما الذي تعنيه سياسة روسيا تجاه أفريقيا لأوروبا"
-    },
-    {
-      "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
-      "center_short": "ASPI",
-      "title": "Treaty a recognition we need Philippines in China strategy",
-      "url": "https://www.aspistrategist.org.au/treaty-a-recognition-we-need-philippines-in-china-strategy/",
-      "published": "2026-11-17T05:30+01:00",
-      "date": "2026-11-17",
-      "source": "ASPI",
-      "description": "Australia’s relationship with the Philippines is critical to Australia’s defence. The Defence Co-operation Arrangement, signed in Manila on Sunday, recognises a crucial fact: defending Australia, and particularly its dependence on maritime trade, requires a network ...",
-      "center_site": "https://aspistrategist.org.au/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "معاهدة تعترف بأننا بحاجة إلى الفلبين في استراتيجية الصين"
     }
   ]
 }
