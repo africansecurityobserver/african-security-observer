@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:09:45+01:00",
+  "updated": "2026-12-18T15:22:02+01:00",
   "cards": [
     {
       "id": "b14bf2c7ceec",
@@ -280,6 +280,50 @@
       "source_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOFBkTHpMQk9ZS3JESjdiOUoyTnhoeFl3R3YxZ0ZxeDM5R0g4emxmQTBmUHRTa1FYRFJib00zcFBHcGNmTUROcTRhRVlDSVVPNk1HbWJuaEJraGF0MUlNMlNBdlphMnZwTHFybg?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source_original_url": "https://africacenter.org/wp-content/uploads/2026/12/2026-12-OSINT-Fusion-CT-Info-Note.pdf",
       "path": "2026-12/20261215_487e427cb33a.json"
+    },
+    {
+      "id": "9dc3e80a81a3",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "نيجيريا تسجل أكثر من 15000 حالة وفاة بسبب النزاعات، وأوكرانيا فقط هي التي تتجاوزها | DW",
+      "source_title": "Nigeria records over 15,000 conflict deaths, only Ukraine more | DW",
+      "subject": "نيجيريا تسجل أكثر من 15000 حالة وفاة بسبب النزاعات، وأوكرانيا فقط هي التي تتجاوزها | DW",
+      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+      "date": "2026-12-14",
+      "published": "2026-12-14T12:29+01:00",
+      "region": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "summary": "نشرت مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED) يوم 2026-12-14T12:29+01:00 مقالاً بعنوان \"نيجيريا تسجل أكثر من 15000 حالة وفاة بسبب النزاعات، وأوكرانيا فقط هي التي تتجاوزها | DW\" تناولت فيه حصيلة الوفيات الناتجة عن النزاعات في نيجيريا وأسباب تصاعد العنف والتحديات الأمنية والسياسية المرتبطة بالانتخابات القادمة، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. حصيلة الوفيات والإحصائيات الصادمة للنزاعات في نيجيريا",
+          "text": "- سجلت نيجيريا أكثر من 15400 حالة وفاة مرتبطة بالنزاعات خلال الاثني عشر شهراً التي سبقت شهر نوفمبر، وفقاً لبيانات مرصد النزاعات العالمي.\n- تعتبر نيجيريا الدولة الثانية عالمياً من حيث عدد وفيات النزاعات في إحصاءات مرصد النزاعات العالمي متخلفة عن أوكرانيا وحدها.\n- بلغ عدد الحوادث العنفية المسجلة 7637 حادثة، وهو ما يمثل زيادة بنسبة 10.6 بالمئة مقارنة بالاثني عشر شهراً السابقة.\n- يصل إجمالي عدد الوفيات نتيجة النزاعات في نيجيريا إلى معدل يتجاوز 40 شخصاً يقتلون يومياً حسب البيانات المرصودة."
+        },
+        {
+          "heading": "2. العوامل الرئيسية المسببة لتصاعد العنف وانعدام الأمن",
+          "text": "- أرجع مرصد النزاعات العالمي الارتفاع الملحوظ في أعداد الوفيات إلى توسع التمردات الإسلامية والهجمات التي تشنها عصابات مسلحة.\n- تشهد مناطق الشمال الشرقي نشاطاً مكثفاً لجماعة بوكو حرام وتنظيم الدولة الإسلامية في ولاية غرب إفريقيا.\n- تقوم العصابات المسلحة بتنفيذ عمليات اختطاف جماعي في مناطق الشمال الغربي والمناطق الوسطى الشمالية من البلاد.\n- تتواصل الاشتباكات الدموية بين مجتمعات المزارعين والرعاة في عدة مناطق إضافية مما يساهم في تفاقم الأزمة الأمنية."
+        },
+        {
+          "heading": "3. التداعيات السياسية والانتخابية للوضع الأمني المتردي",
+          "text": "- تمثل القضية الأمنية المحور الأساسي والرئيسي للانتخابات المقررة يوم 16 يناير في نيجيريا وسط ترقب واسع.\n- يسعى الرئيس النيجيري بولا تينوبو للحصول على ولاية رئاسية ثانية بعدما فاز بمنصبه الأول متعهداً بالقضاء على انعدام الأمن.\n- تواجه الحكومة الحالية ضغوطاً سياسية متزايدة للنجاح في كبح جماح العنف المستشري في مختلف أقاليم البلاد.\n- تثير معدلات الوفيات المرتفعة تساؤلات حول فعالية الاستراتيجيات الأمنية المتبعة قبيل الاستحقاق الانتخابي."
+        },
+        {
+          "heading": "4. تقييم أداء القوى الحكومية ومخاطر الانتهاكات الميدانية",
+          "text": "- حذر المحللون من خطورة اعتماد الحكومة على عدد الإصابات والضحايا كمقياس وحيد لتحقيق الإنجازات والنجاحات.\n- أشار محللو مرصد النزاعات إلى أن هذا النهج قد يخلق بيئة متسامحة تسمح لقوات الدولة بارتكاب انتهاكات ميدانية.\n- تزداد احتمالات الانتهاكات خصوصاً في المناطق التي نجحت فيها المجموعات المسلحة غير القانونية في الاندماج مع المجتمعات المحلية.\n- يتطلب التعامل مع الجماعات المسلحة مقاربة شاملة تتجاوز الحلول العسكرية البحتة لتفادي إلحاق الضرر بالمدنيين الأبرياء."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تستخلص الخلاصة الاستراتيجية من هذه البيانات أن تفاقم النزاعات المسلحة في غرب إفريقيا واتساع رقعة الأنشطة الإرهابية مثل تلك التي تمارسها جماعات بوكو حرام وتداعياتها الأمنية في نيجيريا ومالي يشكلان ضغطاً أمنياً غير مباشر على الاستقرار الإقليمي الإفريقي، ورغم أن تونس بعيدة جغرافياً عن بؤر النزاع المباشر في غرب القارة، إلا أن تمدد الجماعات المتطرفة واستمرار هشاشة الأوضاع الأمنية في الساحل والصحراء قد يؤثران بشكل تراكمي على الأمن القومي الشامل ومسارات الهجرة والتعاون الإقليمي الإفريقي المشترك، مما يستوجب متابعة استخباراتية دقيقة لتطورات الأوضاع الأمنية في القارة."
+        }
+      ],
+      "sources": [
+        {
+          "title": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED) — Nigeria records over 15,000 conflict deaths, only Ukraine more | DW",
+          "url": "https://acleddata.com/media-citation/nigeria-records-over-15000-conflict-deaths-only-ukraine-more-dw"
+        }
+      ],
+      "source_url": "https://acleddata.com/media-citation/nigeria-records-over-15000-conflict-deaths-only-ukraine-more-dw",
+      "source_original_url": "https://acleddata.com/media-citation/nigeria-records-over-15000-conflict-deaths-only-ukraine-more-dw",
+      "path": "2026-12/20261214_9dc3e80a81a3.json"
     },
     {
       "id": "b4e0387b0a37",
@@ -2224,7 +2268,8 @@
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRVBoeWR3aDhyeDNMeUI5bHF2OTg1ZGV1SUhWTG9lTFpyR3ZCSzJFTm10SHR1aTMtN0JTN2hCWms4ZGszVTBaQ0hlVjd5VXdhbm9lM05HckltRWMtaWczVE16Mi05UV9qVkpxZ0ljbTh0NUdUakxPRjh3RDl2dnR3d2ZJY2lwUElBa250MUMzN0hMVVJHTXhVSHo3M3FhMGlIbEZQd2ppVThHRlhPUFItZ21pR3pSRVUtcm4zNUItTW9vd1IyU1A5eVJyY3Y",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOFBkTHpMQk9ZS3JESjdiOUoyTnhoeFl3R3YxZ0ZxeDM5R0g4emxmQTBmUHRTa1FYRFJib00zcFBHcGNmTUROcTRhRVlDSVVPNk1HbWJuaEJraGF0MUlNMlNBdlphMnZwTHFybg",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlhSURGZnFrYUNKNVA4ZUtBcEF2WEYtREczRDRvSFlFa2E4cENGMUhFZjIyTlh6VU5xV3l2SXJ3dW0zWDdEUmh0UXJIUG9WUVRxMGpRd0ZNUVB6QWZFUDlaMHlvZTFoaTE5QVBTT3lnSy0zbEVYVjZVTVdzSTNvX1hudWpKMndUVHlzMlhJUU1hZ3R6aHFXQ2xxUHllRUoyUmJyeHJFZXZ4eEc0a1ZvV1YzMlZmTlV3Zmtv",
-    "https://www.cfr.org/reports/conflicts-to-watch-in-2027"
+    "https://www.cfr.org/reports/conflicts-to-watch-in-2027",
+    "https://acleddata.com/media-citation/nigeria-records-over-15000-conflict-deaths-only-ukraine-more-dw"
   ],
   "failed_urls": {
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoLXF5ZjlDQWhEcnRsdG1DQ2VEYjFMbkZyR2MwSXAwQm04dnQtLXA1ZDFxRUY5OVcyb04xRU9mVmZPQ1ZGY0g1a2J4UWxOUm1PU19KclZWWjA2SVFlaDNVV1k0XzE": "2026-11-17T22:19:08+01:00",
@@ -2282,8 +2327,8 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTBNSmYzWmpfRGxsSzRzYTFXOVhCSndvLS1NZ0JodS00OWtRQ3RyLU5SWkVrTHBydXJSdDFRbExMaHFfQjgyWnNLcFU4Ykx1SXFSLWVTY28tYVJ1NzR0RzI4a2szNy1DUk5uX2xGYWczeVVBSE1iWGRiS21SWnJoMmUzNmFSd3k0aTJOLWZoRzVyNEhVTk15Yjh2UVk": "2026-12-15T15:49:35+01:00",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-16T09:59:18+01:00",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U": "2026-12-18T08:09:43+01:00",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0": "2026-12-17T08:43:58+01:00",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-17T08:44:07+01:00",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0": "2026-12-18T15:21:44+01:00",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-18T15:21:54+01:00",
     "https://issi.org.pk/press-release-in-house-meeting-with-parliamentary-delegation-of-the-tunisia-pakistan-parliamentary-friendship-group": "2026-12-17T19:37:06+01:00",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE": "2026-12-18T00:03:04+01:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw": "2026-12-18T00:03:08+01:00"

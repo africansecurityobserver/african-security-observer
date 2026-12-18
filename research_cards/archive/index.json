@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:09:45+01:00",
+  "updated": "2026-12-18T15:22:02+01:00",
   "years": [
     {
       "year": "2026",
@@ -64,6 +64,16 @@
               "path": "2026-12/20261215_487e427cb33a.json",
               "center": "مركز إفريقيا للدراسات الاستراتيجية",
               "source_title": "Operationalizing Unclassified Information Fusion for Counterterrorism in Coastal West Africa - Africa Center for Strategic Studies",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-14",
+              "title": "نيجيريا تسجل أكثر من 15000 حالة وفاة بسبب النزاعات، وأوكرانيا فقط هي التي تتجاوزها | DW",
+              "subject": "نيجيريا تسجل أكثر من 15000 حالة وفاة بسبب النزاعات، وأوكرانيا فقط هي التي تتجاوزها | DW",
+              "path": "2026-12/20261214_9dc3e80a81a3.json",
+              "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+              "source_title": "Nigeria records over 15,000 conflict deaths, only Ukraine more | DW",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
