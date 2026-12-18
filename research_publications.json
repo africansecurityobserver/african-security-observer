@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:22+01:00",
+  "updated": "2026-12-18T19:57+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 56,
+  "count": 55,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -664,18 +664,18 @@
       "title_ar": "إلى أي مدى ستنتشر الحرب في أوكرانيا؟ كييف تستهدف السفن الروسية في ليبيا"
     },
     {
-      "center": "مبادرة الإصلاح العربي",
-      "center_short": "Arab Reform Initiative",
-      "title": "Algeria and the U.S.-Israeli War Against Iran - Arab Reform Initiative",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUdodk9jU3VFV2hSWkg3ZXU0TUR6Z2JVUEV2X2ZzTHhYd3JOQnNXLUQ4c1pxNGF0Q3MzdlhUaF9Xa3VVZXJ1Tjh5OVVOMGNtSjllaXpqUE1DOGVFLXJiYTNVczltdU1pMnh4dDdCbk1LMjVmaEdEeVdMRkVuV0pURGllQ1pBdGNMM1Z3ajRR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-18T12:46+01:00",
-      "date": "2026-11-18",
-      "source": "Arab Reform Initiative",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUdodk9jU3VFV2hSWkg3ZXU0TUR6Z2JVUEV2X2ZzTHhYd3JOQnNXLUQ4c1pxNGF0Q3MzdlhUaF9Xa3VVZXJ1Tjh5OVVOMGNtSjllaXpqUE1DOGVFLXJiYTNVczltdU1pMnh4dDdCbk1LMjVmaEdEeVdMRkVuV0pURGllQ1pBdGNMM1Z3ajRR?oc=5\" target=\"_blank\">Algeria and the U.S.-Israeli War Against Iran</a> <font color=\"#6f6f6f\">Arab Reform Initiative</font>",
-      "center_site": "https://arab-reform.net/",
-      "relevance_tier": 2,
-      "relevance_label": "ليبيا والجزائر",
-      "title_ar": "الجزائر والحرب الأمريكية الإسرائيلية ضد إيران - مبادرة الإصلاح العربي"
+      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
+      "center_short": "ISS Africa",
+      "title": "Could bilateral ties renew West African security cooperation? - ISS Africa",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjBKUXdmb05OV1RCT2FVSWRHTTlwVW1FLUstRjVVNTA1RzRmeWlNdFdEVlNtUXQ5TGpxOHNxRVpGQjBfQkJ4RmF0d2RXdkttOUVnWjBFZ000RXVyeFhyQ2RESUlmVWxSYTd2SXJpNEY4bS00SW5wRUtwXzJuaEQ4VldCMm5YendLMVFxeHhSR3VJaWJxX3U5ZUx3bnQ2UUlHOExrUTFJNE0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-18T16:42+01:00",
+      "date": "2026-12-18",
+      "source": "ISS Africa",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjBKUXdmb05OV1RCT2FVSWRHTTlwVW1FLUstRjVVNTA1RzRmeWlNdFdEVlNtUXQ5TGpxOHNxRVpGQjBfQkJ4RmF0d2RXdkttOUVnWjBFZ000RXVyeFhyQ2RESUlmVWxSYTd2SXJpNEY4bS00SW5wRUtwXzJuaEQ4VldCMm5YendLMVFxeHhSR3VJaWJxX3U5ZUx3bnQ2UUlHOExrUTFJNE0?oc=5\" target=\"_blank\">Could bilateral ties renew West African security cooperation?</a> <font color=\"#6f6f6f\">ISS Africa</font>",
+      "center_site": "https://issafrica.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "هل يمكن للعلاقات الثنائية أن تجدد التعاون الأمني في غرب أفريقيا؟ - معهد دراسات الأمن في أفريقيا"
     },
     {
       "center": "أفروباروميتر",
@@ -734,20 +734,6 @@
       "title_ar": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان"
     },
     {
-      "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
-      "center_short": "ISS Africa",
-      "title": "Without UN observers, Western Sahara risks military escalation - ISS Africa",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkZMaFkwTEtsQ0lvMVlWWlV5MlFQNEQ3Y29zTXhVMGtPYndqV1Voa2N2bWtFWWVkWE4zb1p4VG01QlN1X0txZHpzMXV1bmw5SUROQmhOZEh1MkdSVWRCNnNyd0sxb1d0WkhubDkzdHZVOEZKckN4Z04xbW40R01XMzFvMDlwdFZFOVREb3RhZWFuQU55UGhzbQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-03T20:16+01:00",
-      "date": "2026-12-03",
-      "source": "ISS Africa",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkZMaFkwTEtsQ0lvMVlWWlV5MlFQNEQ3Y29zTXhVMGtPYndqV1Voa2N2bWtFWWVkWE4zb1p4VG01QlN1X0txZHpzMXV1bmw5SUROQmhOZEh1MkdSVWRCNnNyd0sxb1d0WkhubDkzdHZVOEZKckN4Z04xbW40R01XMzFvMDlwdFZFOVREb3RhZWFuQU55UGhzbQ?oc=5\" target=\"_blank\">Without UN observers, Western Sahara risks military escalation</a> <font color=\"#6f6f6f\">ISS Africa</font>",
-      "center_site": "https://issafrica.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "بدون مراقبي الأمم المتحدة، يواجه الصحراء الغربية خطر التصعيد العسكري - معهد الدراسات الأمنية في أفريقيا"
-    },
-    {
       "center": "المعهد الدولي لمكافحة الإرهاب (ICT)",
       "center_short": "ICT",
       "title": "The Dynamics of Combating the Spread of Radical Islamist Organizations in the Sahel – A Situational Overview - International Institute for Counter-Terrorism",
@@ -760,20 +746,6 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "ديناميكيات مكافحة انتشار المنظمات الإسلامية المتطرفة في منطقة الساحل – لمحة عامة عن الوضع - المعهد الدولي لمكافحة الإرهاب"
-    },
-    {
-      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
-      "center_short": "SWP",
-      "title": "Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel - Stiftung Wissenschaft und Politik",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEJJbC1ScjZZYXFjal9OSEtheWhSN2pTWTlwUFMzUHJEMXRiOWt4QWVESEJocVlWVmI2TV9GdFRiOXRGNDdiRzR3Xzc0QmZBV1VGZFc2VDhmV2lZcXdhX19FQUVJVXdfZWtNWldJNnZCdXk5cnVSRS1OZHJsUnk2MUxHSFMzNDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-18T13:06+01:00",
-      "date": "2026-11-18",
-      "source": "Stiftung Wissenschaft und Politik",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEJJbC1ScjZZYXFjal9OSEtheWhSN2pTWTlwUFMzUHJEMXRiOWt4QWVESEJocVlWVmI2TV9GdFRiOXRGNDdiRzR3Xzc0QmZBV1VGZFc2VDhmV2lZcXdhX19FQUVJVXdfZWtNWldJNnZCdXk5cnVSRS1OZHJsUnk2MUxHSFMzNDQ?oc=5\" target=\"_blank\">Reinforcing Regime Security and Authoritarian Rule: Regionalism in the Sahel</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik</font>",
-      "center_site": "https://swp-berlin.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -830,6 +802,20 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "داخل حملة التخريب الروسية: كيف تخوض أجهزة استخبارات بوتين حربًا مع حلف شمال الأطلسي - مركز الدراسات الاستراتيجية والدولية | مركز الدراسات الاستراتيجية والدولية"
+    },
+    {
+      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
+      "center_short": "SWP",
+      "title": "Between Sovereignty and Solidarity Türkiye-EU Cybersecurity Cooperation in Turbulent Times",
+      "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini",
+      "published": "2026-12-17T15:15+01:00",
+      "date": "2026-12-17",
+      "source": "SWP",
+      "description": "",
+      "center_site": "https://swp-berlin.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "بين السيادة والتضامن التعاون بين تركيا والاتحاد الأوروبي في مجال الأمن السيبراني في الأوقات المضطربة"
     },
     {
       "center": "مجلس العلاقات الخارجية",
