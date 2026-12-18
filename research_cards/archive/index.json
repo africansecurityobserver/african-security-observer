@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:03:11+01:00",
+  "updated": "2026-12-18T08:09:45+01:00",
   "years": [
     {
       "year": "2026",
@@ -7,6 +7,26 @@
         {
           "month": "12",
           "cards": [
+            {
+              "date": "2026-12-17",
+              "title": "النزاعات التي يجب متابعتها في عام 2027",
+              "subject": "النزاعات التي يجب متابعتها في عام 2027",
+              "path": "2026-12/20261217_b14bf2c7ceec.json",
+              "center": "مجلس العلاقات الخارجية",
+              "source_title": "Conflicts to Watch in 2027",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "The West must (again) reject Putin’s demands for a new European security order - Atlantic Council",
+              "subject": "The West must (again) reject Putin’s demands for a new European security order - Atlantic Council",
+              "path": "2026-12/20261217_f92b2d9b58d4.json",
+              "center": "المجلس الأطلسي",
+              "source_title": "The West must (again) reject Putin’s demands for a new European security order - Atlantic Council",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
             {
               "date": "2026-12-17",
               "title": "AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري - أفرو باروميتر",
