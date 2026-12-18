@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:33:06.285448+00:00",
+  "updated": "2026-12-18T22:23:27.699505+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -15182,16 +15182,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 18/12/2026",
-      "generated_at": "2026-12-18T21:32:48.614780+01:00",
-      "source_fingerprint": "ec2644dc8ca836749798c393a7bb364c7f4ac6bd793b7a738f27f9d1f08d99c0",
+      "generated_at": "2026-12-18T23:23:06.956699+01:00",
+      "source_fingerprint": "8eb60a6562b3dd22e2500bd42a5457cf4db98a7d7af56b6054f4fa0606506b87",
       "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-12-18",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "ec2644dc8ca836749798c393a7bb364c7f4ac6bd793b7a738f27f9d1f08d99c0",
+      "candidate_audit_fingerprint": "8eb60a6562b3dd22e2500bd42a5457cf4db98a7d7af56b6054f4fa0606506b87",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "ec2644dc8ca836749798c393a7bb364c7f4ac6bd793b7a738f27f9d1f08d99c0",
+      "event_enrichment_fingerprint": "8eb60a6562b3dd22e2500bd42a5457cf4db98a7d7af56b6054f4fa0606506b87",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -15316,6 +15316,14 @@
             {
               "country": "سوريا",
               "text": "أدى مقتل أربعة من عناصر قوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) بنيران إسرائيلية في جنوب سوريا إلى وضع حكومة غادي آيزنكوت أمام اختبار مبكر، وسط تجديد مجلس الأمن ولاية القوة ستة أشهر ودعوات أمريكية لاستئناف التفاوض بين دمشق وتل أبيب."
+            },
+            {
+              "country": "اليمن",
+              "text": "أفادت القوات الحكومية اليمنية باستمرار المواجهات العسكرية والغارات الجوية في عدة جبهات بمدينة تعز، بينما أعلن مكتب شؤون الحصار مقتل مدنيين وإصابة آخرين جراء القصف والقنص وتدمير سيارة إسعاف بطائرة مسيّرة."
+            },
+            {
+              "country": "سوريا",
+              "text": "أدى قصف إسرائيلي في هضبة الجولان إلى مقتل 4 من عناصر قوة الأمم المتحدة لمراقبة فض الاشتباك (الأندوف) وإصابة آخرين، في حادث أثار إدانات واسعة ودعوات لتحقيق عاجل."
             },
             {
               "country": "العراق",
