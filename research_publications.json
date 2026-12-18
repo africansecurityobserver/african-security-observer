@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:17+01:00",
+  "updated": "2026-12-18T03:23+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -776,6 +776,32 @@
       "title_ar": "تعزيز أمن النظام والحكم الاستبدادي: الإقليمية في منطقة الساحل - مؤسسة العلوم والسياسة (SWP)"
     },
     {
+      "center": "مجلس العلاقات الخارجية",
+      "center_short": "CFR",
+      "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
+      "url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
+      "published": "2026-12-17T23:58+01:00",
+      "date": "2026-12-17",
+      "source": "CFR",
+      "description": "Commerce Secretary Howard Lutnick will face questions from senators on Thursday, as Congress investigates how AI chips reached China, and how many. The answer runs through Commerce’s 2025 decision not to enforce anti-smuggling rules, and fixing it will take more than the rule the department issued in November.",
+      "center_site": "https://cfr.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
+      "center": "المجلس الأطلسي",
+      "center_short": "Atlantic Council",
+      "title": "The West must (again) reject Putin’s demands for a new European security order - Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlhSURGZnFrYUNKNVA4ZUtBcEF2WEYtREczRDRvSFlFa2E4cENGMUhFZjIyTlh6VU5xV3l2SXJ3dW0zWDdEUmh0UXJIUG9WUVRxMGpRd0ZNUVB6QWZFUDlaMHlvZTFoaTE5QVBTT3lnSy0zbEVYVjZVTVdzSTNvX1hudWpKMndUVHlzMlhJUU1hZ3R6aHFXQ2xxUHllRUoyUmJyeHJFZXZ4eEc0a1ZvV1YzMlZmTlV3Zmtv?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-17T22:16+01:00",
+      "date": "2026-12-17",
+      "source": "Atlantic Council",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLUlhSURGZnFrYUNKNVA4ZUtBcEF2WEYtREczRDRvSFlFa2E4cENGMUhFZjIyTlh6VU5xV3l2SXJ3dW0zWDdEUmh0UXJIUG9WUVRxMGpRd0ZNUVB6QWZFUDlaMHlvZTFoaTE5QVBTT3lnSy0zbEVYVjZVTVdzSTNvX1hudWpKMndUVHlzMlhJUU1hZ3R6aHFXQ2xxUHllRUoyUmJyeHJFZXZ4eEc0a1ZvV1YzMlZmTlV3Zmtv?oc=5\" target=\"_blank\">The West must (again) reject Putin’s demands for a new European security order</a> <font color=\"#6f6f6f\">Atlantic Council</font>",
+      "center_site": "https://atlanticcouncil.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+    },
+    {
       "center": "المعهد الدولي للدراسات الاستراتيجية (IISS)",
       "center_short": "IISS",
       "title": "Déjà vu: will France quit NATO’s integrated military command again? - The International Institute for Strategic Studies",
@@ -816,20 +842,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "النزاعات التي يجب متابعتها في عام 2027"
-    },
-    {
-      "center": "مجلس العلاقات الخارجية",
-      "center_short": "CFR",
-      "title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
-      "url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
-      "published": "2026-12-16T19:00+01:00",
-      "date": "2026-12-16",
-      "source": "CFR",
-      "description": "Commerce Secretary Howard Lutnick will face questions from senators on Thursday, as Congress investigates how AI chips reached China, and how many. The answer runs through Commerce’s 2025 decision not to enforce anti-smuggling rules, and fixing it will take more than the rule the department issued in November.",
-      "center_site": "https://cfr.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "كيف حصلت الصين على رقاقات الذكاء الاصطناعي الخاضعة للرقابة على الصادرات - وكيف يمكن إيقافها"
     },
     {
       "center": "تشاتام هاوس",
@@ -998,20 +1010,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "نقلت قناة ChannelNews Asia (باللغة الإندونيسية) عن جينيفيف دونيلون-ماي قولها إن الصين تعزز شبكتها للبيع بالتجزئة التعاونية التي يعود تاريخها إلى عقود لتعزيز مرونة سلسلة التوريد والأمن الغذائي - معهد سياسة الأمن والتنمية"
-    },
-    {
-      "center": "المجلس الأطلسي",
-      "center_short": "Atlantic Council",
-      "title": "US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress - Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa01Vdy1DelduX2xHWGdTdGZWMHhWbTllUmM1clZRSWJfWlk4Ry1EUURtangyb0ZrWmE4QjYxRnFqN2I4RDA3RFZSU1pIQnJORnhPT1EtWUFHcFpjZXhqeHBXRUhNQktEaTJ4RzZIdGdhbi1pbHNYZzVnaXlmWU92UENRWi1lLVdBekFlN0lvdml5RHlSVHZqSXJBa1hGbUV2NWR2LURUMWRjb05idExVb3hJQmoxZE5mZlc5X2lXOGFsVHBUQ1I5T0tGTHJMajRQcUJmTEVzMmc3RTVJc2szRGJwMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-11T17:22+01:00",
-      "date": "2026-12-11",
-      "source": "Atlantic Council",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa01Vdy1DelduX2xHWGdTdGZWMHhWbTllUmM1clZRSWJfWlk4Ry1EUURtangyb0ZrWmE4QjYxRnFqN2I4RDA3RFZSU1pIQnJORnhPT1EtWUFHcFpjZXhqeHBXRUhNQktEaTJ4RzZIdGdhbi1pbHNYZzVnaXlmWU92UENRWi1lLVdBekFlN0lvdml5RHlSVHZqSXJBa1hGbUV2NWR2LURUMWRjb05idExVb3hJQmoxZE5mZlc5X2lXOGFsVHBUQ1I5T0tGTHJMajRQcUJmTEVzMmc3RTVJc2szRGJwMA?oc=5\" target=\"_blank\">US Senator Chris Coons: Fixing trade relationships with allies is the ‘first job’ for the new Congress</a> <font color=\"#",
-      "center_site": "https://atlanticcouncil.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "السيناتور الأمريكي كريس كونز: إصلاح العلاقات التجارية مع الحلفاء هو \"المهمة الأولى\" للكونغرس الجديد - المجلس الأطلسي"
     },
     {
       "center": "المعهد الأسترالي للسياسة الاستراتيجية (ASPI)",
