@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:33:00+01:00",
+  "updated": "2026-12-19T18:51:48+01:00",
   "years": [
     {
       "year": "2026",
@@ -64,6 +64,16 @@
               "path": "2026-12/20261216_9ead780dad3d.json",
               "center": "مجلس العلاقات الخارجية",
               "source_title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-16",
+              "title": "إثارة الغضب: كيف تقوّض الحرب الإعلامية جهود السلام في أفريقيا - المجلس الأوروبي للعلاقات الخارجية",
+              "subject": "إثارة الغضب: كيف تقوّض الحرب الإعلامية جهود السلام في أفريقيا - المجلس الأوروبي للعلاقات الخارجية",
+              "path": "2026-12/20261216_f61f2f489e77.json",
+              "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
+              "source_title": "Rage bait: How information warfare is undermining peace efforts in Africa - European Council on Foreign Relations",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:33:00+01:00",
+  "updated": "2026-12-19T18:51:48+01:00",
   "cards": [
     {
       "id": "a1d9016b06d2",
@@ -284,6 +284,54 @@
       "source_url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
       "source_original_url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
       "path": "2026-12/20261216_9ead780dad3d.json"
+    },
+    {
+      "id": "f61f2f489e77",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "إثارة الغضب: كيف تقوّض الحرب الإعلامية جهود السلام في أفريقيا - المجلس الأوروبي للعلاقات الخارجية",
+      "source_title": "Rage bait: How information warfare is undermining peace efforts in Africa - European Council on Foreign Relations",
+      "subject": "إثارة الغضب: كيف تقوّض الحرب الإعلامية جهود السلام في أفريقيا - المجلس الأوروبي للعلاقات الخارجية",
+      "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
+      "date": "2026-12-16",
+      "published": "2026-12-16T12:30+01:00",
+      "region": "قضايا عالمية قد تؤثر في تونس",
+      "summary": "نشر المجلس الأوروبي للعلاقات الخارجية (ECFR) يوم 2026-12-16T12:30+01:00 مقالاً بعنوان \"Rage bait: How information warfare is undermining peace efforts in Africa\" تناولت فيه تأثير التضليل الصناعي والأخبار المزيفة على تفاقم الصراعات وصعوبة حلها في مناطق مثل الساحل الأفريقي وجمهورية الكونغو الديمقراطية والسودان، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. تأثير التضليل الصناعي على تعقيد الصراعات في أفريقيا",
+          "text": "- تشهد مناطق واسعة في الساحل الأفريقي وجمهورية الكونغو الديمقراطية والسودان تصاعداً خطيراً في استخدام التضليل الصناعي الموجه لتأجيج الصراعات المحلية والإقليمية بشكل مستمر.\n- تساهم شبكات الأخبار المزيفة الموجهة عبر الإنترنت في تقويض الجهود الدبلوماسية المبذولة لتحقيق السلام والاستقرار المستدام في المناطق المتضررة من النزاعات المسلحة.\n- تؤدي الحملات الإعلامية المضللة إلى تعميق الانقسامات المجتمعية وتأجيج المشاعر العاطفية السلبية مثل الغضب والكراهية بين المكونات المختلفة للمجتمعات الأفريقية.\n- تتجلى خطورة الحرب الإعلامية الحديثة في قدرتها على تعطيل مسارات التسوية السلمية وإطالة أمد الأزمات الإنسانية والسياسية في القارة الأفريقية."
+        },
+        {
+          "heading": "2. دور الحرب الإعلامية في تقويض مساعي السلام",
+          "text": "- تعمل منصات الحرب الإعلامية على استغلال الأزمات الهيكلية القائمة لتعزيز سرديات كاذبة تصعّب التوصل إلى تسويات سياسية مقبولة بين الأطراف المتصارعة.\n- تتسبب الشائعات والمعلومات المغلوطة في إفشال المبادرات الإقليمية والدولية الرامية لفرض وقف إطلاق النار وبناء ثقة متبادلة بين الفرقاء.\n- تستهدف الحملات الإعلامية الممنهجة تشويه الأطراف الساعية للتهدئة والوساطة مما يقلل من فرص نجاح الجهود الدبلوماسية السلمية.\n- تخلق بيئة المعلومات المسمومة مناخاً عاماً يرفض الحلول الوسط ويشجع على التشدد واستمرار العمليات العسكرية المدمرة."
+        },
+        {
+          "heading": "3. انتشار الحملات المضللة في بؤر التوتر الساحلي والسوداني والكونغولي",
+          "text": "- تعاني منطقة الساحل الأفريقي من هشاشة أمنية مضاعفة بسبب تداخل العمليات الإرهابية مع حملات التضليل الرقمي الموجهة ضد الحكومات والمدنيين.\n- تواجه جمهورية الكونغو الديمقراطية حرب معلومات معقدة تغذي الصراعات العرقية والموارد الطبيعية وتزيد من تعقيد الوضع الإنساني المأساوي.\n- يشهد السودان منذ اندلاع نزاعه الأخير موجات عارمة من الأخبار المفبركة التي تستقطب الرأي العام وتعيق جهود الإغاثة والوساطة الإنسانية.\n- تستغل الجهات الفاعلة وخارجية هذه البؤر الساخنة لتمرير أجندات عبر الفضاء الرقمي تضر بسيادة الاستقرار الإقليمي والأفريقي."
+        },
+        {
+          "heading": "4. تحديات مواجهة صناعة الغضب والأخبار المزيفة",
+          "text": "- تفتقر الحكومات المحلية في العديد من الدول الأفريقية المستهدفة إلى الأدوات التقنية والقدرات كافية للتصدي لحملات التضليل المتقدمة.\n- يساهم غياب التنظيم الفعال لوسائل التواصل الاجتماعي في إتاحة المجال لانتشار المحتوى التحريضي السريع الذي يستغل العواطف.\n- تتطلب مواجهة صناعة الغضب تكاتفاً دولياً وإقليمياً لتعزيز محو الأمية الرقمية وبناء قدرات التحقق من الأخبار بين الجمهور.\n- تظل الجهود المبذولة لمواجهة الحرب الإعلامية قاصرة ما لم يتم تجفيف منابع تمويل هذه الشبكات وتفكيك البنى التحتية الرقمية المؤثرة."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تخلص الدراسة إلى أن تفشي الحروب الإعلامية والتضليل الرقمي في مناطق مثل الساحل والسودان والكونغو يشكل تهديداً مباشراً للأمن والاستقرار الإقليمي الأفريقي. وبالنسبة لتونس، فإن تفاقم الاضطرابات في دول الجوار الأفريقي وتأثرها بشبكات التضليل والصراعات العابرة للحدود يفرض يقظة أمنية واستراتيجية عالية، لكون استقرار تونس مرتبطاً ارتباطاً وثيقاً بالاستقرار الإقليمي المغاربي والأفريقي، مما يحتم عليها متابعة تطورات البيئة الأمنية والإعلامية في محيطها القريب والابتعاد عن التورط في أي استقطابات رقمية قد تهدد أمنها القومي أو مصالحها الاستراتيجية الحيوية."
+        }
+      ],
+      "sources": [
+        {
+          "title": "المجلس الأوروبي للعلاقات الخارجية (ECFR) — Rage bait: How information warfare is undermining peace efforts in Africa - European Council on Foreign Relations",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0?oc=5"
+        },
+        {
+          "title": "إعادة نشر مرخصة للنشرية — Premium Times",
+          "url": "https://ecfr.eu/analysis/"
+        }
+      ],
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0?oc=5",
+      "source_original_url": "https://ecfr.eu/analysis/",
+      "path": "2026-12/20261216_f61f2f489e77.json"
     },
     {
       "id": "d960214ad4c1",
@@ -2367,7 +2415,8 @@
     "https://www.cfr.org/reports/conflicts-to-watch-in-2027",
     "https://acleddata.com/media-citation/nigeria-records-over-15000-conflict-deaths-only-ukraine-more-dw",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YkFnV09tTzVlc3BHb3hzU2dsc0xiUHhZNVNjUDlkaEl0ZVRRdjJGLUNpWjVaYmRLZWVuN2lsWmJTVFdCYnpZN1Z5QWx3V1AtVTEzazRGekVkNWFWY212eEFwOGpZalZfV3BQNnFMQVZzRWpxQkE",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NuczdLeXN1b0lrdXlUWXFHT2M3ajU3Wm9iSlNuM0VFNG5XeFliSWxzMWNxdVYzdTFMejh1N0h5MEhPR2lyNjhZT2hHQldLdmFjakxndjB6MDVVckNObzFlV011ekZtbU5fb3dZME9LTEJnX2l2bjZFUkl5TkFTY3pyaDRXalEwRlN3Ym9SNnRoUC1RTWI1M1M5VHE2dE9kWUVzeXZQc1lNaFpraEVMMktiT0pKTGhCY1d4UWM2RkE"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NuczdLeXN1b0lrdXlUWXFHT2M3ajU3Wm9iSlNuM0VFNG5XeFliSWxzMWNxdVYzdTFMejh1N0h5MEhPR2lyNjhZT2hHQldLdmFjakxndjB6MDVVckNObzFlV011ekZtbU5fb3dZME9LTEJnX2l2bjZFUkl5TkFTY3pyaDRXalEwRlN3Ym9SNnRoUC1RTWI1M1M5VHE2dE9kWUVzeXZQc1lNaFpraEVMMktiT0pKTGhCY1d4UWM2RkE",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0"
   ],
   "failed_urls": {
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoLXF5ZjlDQWhEcnRsdG1DQ2VEYjFMbkZyR2MwSXAwQm04dnQtLXA1ZDFxRUY5OVcyb04xRU9mVmZPQ1ZGY0g1a2J4UWxOUm1PU19KclZWWjA2SVFlaDNVV1k0XzE": "2026-11-17T22:19:08+01:00",
@@ -2423,10 +2472,9 @@
     "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0dVY1ZnekpzbjNfa1Eza21tY2ZyZVVWNGhjVnBMWGtTUWNIazdBWVRlTjMyYl9FTkdlVHozMXRsNl9PQkhYY19CR3YwR0FuOU02VXE3MTJWRWVhTEhVNjFTTUhqUW5UUnh1Y0F2VWxJSjlyOGt2YjI1a1RsaVJSQUZnU2NFNGgyd05RZFdzRjJiR3NCRU1rZUhSa2cwcFZQMEctNGlaNmFXcXBBYnFJMnlEYlVLaVdhMFFZN2E3czVobWhqV1lqMTlBVEVqUTZ5TnVfVGxTRUZ6UE90UTk1MU1wZVNLUTQwMkswMGpUVm50OW1EbDZJeUlRTXJHWXNJRzJPMlpqYmRhczJfQTRFRnhtM1FtRS1FQVpQRktCUVp5U1NWYmdJVWh6QnQzZ2s0TE5QRTA3RWZQZ0VyRHVlcGh2Zmg": "2026-12-14T00:05:43+01:00",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa01Vdy1DelduX2xHWGdTdGZWMHhWbTllUmM1clZRSWJfWlk4Ry1EUURtangyb0ZrWmE4QjYxRnFqN2I4RDA3RFZSU1pIQnJORnhPT1EtWUFHcFpjZXhqeHBXRUhNQktEaTJ4RzZIdGdhbi1pbHNYZzVnaXlmWU92UENRWi1lLVdBekFlN0lvdml5RHlSVHZqSXJBa1hGbUV2NWR2LURUMWRjb05idExVb3hJQmoxZE5mZlc5X2lXOGFsVHBUQ1I5T0tGTHJMajRQcUJmTEVzMmc3RTVJc2szRGJwMA": "2026-12-13T06:22:40+01:00",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTBNSmYzWmpfRGxsSzRzYTFXOVhCSndvLS1NZ0JodS00OWtRQ3RyLU5SWkVrTHBydXJSdDFRbExMaHFfQjgyWnNLcFU4Ykx1SXFSLWVTY28tYVJ1NzR0RzI4a2szNy1DUk5uX2xGYWczeVVBSE1iWGRiS21SWnJoMmUzNmFSd3k0aTJOLWZoRzVyNEhVTk15Yjh2UVk": "2026-12-15T15:49:35+01:00",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-16T09:59:18+01:00",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-19T18:51:43+01:00",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U": "2026-12-19T14:32:57+01:00",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0": "2026-12-18T15:21:44+01:00",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-18T15:21:54+01:00",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-19T18:51:35+01:00",
     "https://issi.org.pk/press-release-in-house-meeting-with-parliamentary-delegation-of-the-tunisia-pakistan-parliamentary-friendship-group": "2026-12-19T00:03:10+01:00",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE": "2026-12-19T07:54:44+01:00",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw": "2026-12-19T07:54:47+01:00",
