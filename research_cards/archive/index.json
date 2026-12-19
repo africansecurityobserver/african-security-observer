@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:54:51+01:00",
+  "updated": "2026-12-19T14:33:00+01:00",
   "years": [
     {
       "year": "2026",
@@ -14,6 +14,16 @@
               "path": "2026-12/20261218_a1d9016b06d2.json",
               "center": "مركز إفريقيا للدراسات الاستراتيجية",
               "source_title": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo - Africa Center for Strategic Studies",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "لماذا وصف أحد أعضاء مجلس الشيوخ لوتنيك بأنه \"عبء على أمننا القومي\"؟ | هذه هي أمريكا - مركز الأمن الأمريكي الجديد | CNAS",
+              "subject": "لماذا وصف أحد أعضاء مجلس الشيوخ لوتنيك بأنه \"عبء على أمننا القومي\"؟ | هذه هي أمريكا - مركز الأمن الأمريكي الجديد | CNAS",
+              "path": "2026-12/20261217_6ffa24541c41.json",
+              "center": "مركز الأمن الأمريكي الجديد (CNAS)",
+              "source_title": "Why Did a Senator Call Lutnick a ‘Liability to Our National Security’? | This Is America - Center for a New American Security | CNAS",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
