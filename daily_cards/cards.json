@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:36:43.658904+00:00",
+  "updated": "2026-12-19T19:52:52.330358+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -15418,16 +15418,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 19/12/2026",
-      "generated_at": "2026-12-19T20:36:27.336869+01:00",
-      "source_fingerprint": "bed831d1786540383178186ba33181fefc0a6b3e56e7d9e80ba36dfe827ab0f0",
+      "generated_at": "2026-12-19T20:50:53.826034+01:00",
+      "source_fingerprint": "bd133e3b1ff03ea0d3490d0c9f085d2ce53d9f9a4eb8a2358a976ab678498a5d",
       "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-12-19",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "bed831d1786540383178186ba33181fefc0a6b3e56e7d9e80ba36dfe827ab0f0",
+      "candidate_audit_fingerprint": "bd133e3b1ff03ea0d3490d0c9f085d2ce53d9f9a4eb8a2358a976ab678498a5d",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "bed831d1786540383178186ba33181fefc0a6b3e56e7d9e80ba36dfe827ab0f0",
+      "event_enrichment_fingerprint": "bd133e3b1ff03ea0d3490d0c9f085d2ce53d9f9a4eb8a2358a976ab678498a5d",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -15437,7 +15437,7 @@
           "events": [
             {
               "country": "ليبيا",
-              "text": "تساءلت تقارير إعلامية عن طبيعة صفقة طائرات عسكرية أمريكية بقيمة ستة مليارات دولار."
+              "text": "أثارت تقارير إعلامية تساؤلات حول طبيعة صفقة طائرات عسكرية أمريكية بقيمة ستة مليارات دولار."
             },
             {
               "country": "ليبيا",
