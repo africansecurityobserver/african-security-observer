@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 19/12/2026",
-  "generated_at": "2026-12-19T08:06:06.431580+01:00",
-  "source_fingerprint": "fd9ba9cc77c0eaab09f196467b044627045b4254718254067e1a53d52c81df85",
-  "source_news_count": 66,
+  "generated_at": "2026-12-19T11:52:19.860343+01:00",
+  "source_fingerprint": "cf1653f5f4ba940f865fb0f7454475e69418267a28612a1643c5d692b3a92376",
+  "source_news_count": 82,
   "candidate_audit_attempt_date": "2026-12-19",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "fd9ba9cc77c0eaab09f196467b044627045b4254718254067e1a53d52c81df85",
+  "candidate_audit_fingerprint": "cf1653f5f4ba940f865fb0f7454475e69418267a28612a1643c5d692b3a92376",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "fd9ba9cc77c0eaab09f196467b044627045b4254718254067e1a53d52c81df85",
+  "event_enrichment_fingerprint": "cf1653f5f4ba940f865fb0f7454475e69418267a28612a1643c5d692b3a92376",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -91,6 +91,10 @@
         {
           "country": "إسرائيل",
           "text": "رفع الجيش الإسرائيلي مستوى التأهب في قيادة المنطقة الوسطى وعزز قواته في الضفة الغربية وفرض إغلاقات واسعة وسط تحذيرات أمنية من هجوم وشيك."
+        },
+        {
+          "country": "الولايات المتحدة",
+          "text": "أجازت الإدارة الأمريكية بيع أسلحة هجومية ثقيلة لإسرائيل بقيمة تقارب 7 مليارات دولار، متجاوزة الكونغرس عبر إخطار الأعضاء قبل عطلة الأعياد مباشرة."
         },
         {
           "country": "السعودية",
