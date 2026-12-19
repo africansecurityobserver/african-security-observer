@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:33+01:00",
+  "updated": "2026-12-20T00:05+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 55,
+  "count": 54,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -1254,16 +1254,16 @@
     {
       "center": "مركز أبحاث السياسة الخارجية النمساوي (oiip)",
       "center_short": "oiip",
-      "title": "A European Security Council: Who Defines Europe? • Publikationen - Österreichisches Institut für Internationale Politik",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm56cXk3WkFhNFBrT3c4OE9ZTWhXSWhrM3NHVHlPc2lGejJZYzRydHZBOTd5cU9MU3lYM29oWF9jdnNsVzBydHo4SEQ5UnFJZFExNFN0Yk5odkNMM25LbVRSb2x1WTlLWW1wNnRzN3BxSERfSDN4WFg2anRhcUdQMHNBUURaZ0RJNHc?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-24T17:28+01:00",
+      "title": "A European Security Council: Who Defines Europe? • Publications - Österreichisches Institut für Internationale Politik",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRJUkNSVEx0RUpJS2tDZE9CaTl2OF9hT183Y1FkVVZBcHdjcmwyY1lqZjhqMjJxYkcwTTU2UXpoQ2FaQ192ZENKV25JeVB2aTlMWnBjWHhLRUpwaVk3RjIyZ2lJNDBrSkphNEhqUkpWVU9DVVJSVVNFMENpZUdBZVQ5MDN6ZnhvUVdYNVlndw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-11-24T18:25+01:00",
       "date": "2026-11-24",
       "source": "Österreichisches Institut für Internationale Politik",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPTm56cXk3WkFhNFBrT3c4OE9ZTWhXSWhrM3NHVHlPc2lGejJZYzRydHZBOTd5cU9MU3lYM29oWF9jdnNsVzBydHo4SEQ5UnFJZFExNFN0Yk5odkNMM25LbVRSb2x1WTlLWW1wNnRzN3BxSERfSDN4WFg2anRhcUdQMHNBUURaZ0RJNHc?oc=5\" target=\"_blank\">A European Security Council: Who Defines Europe? • Publikationen</a> <font color=\"#6f6f6f\">Österreichisches Institut für Internationale Politik</font>",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRJUkNSVEx0RUpJS2tDZE9CaTl2OF9hT183Y1FkVVZBcHdjcmwyY1lqZjhqMjJxYkcwTTU2UXpoQ2FaQ192ZENKV25JeVB2aTlMWnBjWHhLRUpwaVk3RjIyZ2lJNDBrSkphNEhqUkpWVU9DVVJSVVNFMENpZUdBZVQ5MDN6ZnhvUVdYNVlndw?oc=5\" target=\"_blank\">A European Security Council: Who Defines Europe? • Publications</a> <font color=\"#6f6f6f\">Österreichisches Institut für Internationale Politik</font>",
       "center_site": "https://oiip.ac.at/",
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "مجلس الأمن الأوروبي: من يحدد أوروبا؟ • المنشورات - المعهد النمساوي للسياسة الدولية"
+      "title_ar": "مجلس الأمن الأوروبي: من يحدد هوية أوروبا؟ • المنشورات - المعهد النمساوي للسياسة الدولية"
     },
     {
       "center": "مركز الجزيرة للدراسات",
@@ -1362,20 +1362,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "واشنطن بوليسي ويكلي: أعضاء مجلس الشيوخ يضغطون لإزالة أحكام التعاون الدفاعي بين الولايات المتحدة وإسرائيل من قانون تفويض الدفاع الوطني - المركز العربي واشنطن العاصمة"
-    },
-    {
-      "center": "مركز الدراسات الاستراتيجية والدولية (CSIS)",
-      "center_short": "CSIS",
-      "title": "Middle Power Ties in the Gulf and Africa: The Iran War Inflection Point - CSIS | Center for Strategic and International Studies",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWkyNmN5OWxBa3VHNUtBaEJmRUUzMkEyS2xELWZWb2p1NENlYXB2aDVQcUNmcTF0emEtVVUxZGxXcDZoZnFfSWFyaURhTE1DU2NVcHFKNExRazhOVThVeGhIVzdxVlZuWlhubU9Lc0NfbzV3dHRZbEZrRU1BdDlWQktzYWFzOU0yOW1Eb3c4ZDN0U1E?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-19T22:37+01:00",
-      "date": "2026-11-19",
-      "source": "CSIS | Center for Strategic and International Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWkyNmN5OWxBa3VHNUtBaEJmRUUzMkEyS2xELWZWb2p1NENlYXB2aDVQcUNmcTF0emEtVVUxZGxXcDZoZnFfSWFyaURhTE1DU2NVcHFKNExRazhOVThVeGhIVzdxVlZuWlhubU9Lc0NfbzV3dHRZbEZrRU1BdDlWQktzYWFzOU0yOW1Eb3c4ZDN0U1E?oc=5\" target=\"_blank\">Middle Power Ties in the Gulf and Africa: The Iran War Inflection Point</a> <font color=\"#6f6f6f\">CSIS | Center for Strategic and International Studies</font>",
-      "center_site": "https://csis.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "علاقات القوى المتوسطة في الخليج وأفريقيا: نقطة التحول في الحرب الإيرانية - مركز الدراسات الاستراتيجية والدولية | مركز الدراسات الاستراتيجية والدولية"
     }
   ]
 }
