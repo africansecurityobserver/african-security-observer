@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 19/12/2026",
-  "generated_at": "2026-12-19T21:40:02.587965+01:00",
-  "source_fingerprint": "0418488231a844f5fede6e452dd68b2a14b7988e4860d4f3ad1f7423bf91207c",
+  "generated_at": "2026-12-19T23:34:13.772679+01:00",
+  "source_fingerprint": "bedae0a6edfafcc84874ea0aa0a7e48007d0eb3dc9cec8efbc98a930d12dbc2a",
   "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-19",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "0418488231a844f5fede6e452dd68b2a14b7988e4860d4f3ad1f7423bf91207c",
+  "candidate_audit_fingerprint": "bedae0a6edfafcc84874ea0aa0a7e48007d0eb3dc9cec8efbc98a930d12dbc2a",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "0418488231a844f5fede6e452dd68b2a14b7988e4860d4f3ad1f7423bf91207c",
+  "event_enrichment_fingerprint": "bedae0a6edfafcc84874ea0aa0a7e48007d0eb3dc9cec8efbc98a930d12dbc2a",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -161,6 +161,10 @@
         {
           "country": "اليمن",
           "text": "شهدت جبهات تعز ومأرب معارك متبادلة وقصفاً مكثفاً استهدف منازل المدنيين، وسط غارات جوية على صنعاء والحديدة."
+        },
+        {
+          "country": "اليمن",
+          "text": "شهدت جبهات مدينة تعز ومحافظة مأرب معارك وهجمات متبادلة بين القوات الحكومية اليمنية والحوثيين وسط غارات جوية استهدفت مواقع في العاصمة صنعاء ومحافظة الحديدة، بالتزامن مع مواصلة الحوثيين قصفهم المكثف على التجمعات السكنية ومنازل المواطنين في منطقة دبا بالأقروض بمديرية المسراخ جنوب تعز، مما أسفر عن سقوط قتلى وجرحى من المدنيين."
         },
         {
           "country": "إسرائيل",
