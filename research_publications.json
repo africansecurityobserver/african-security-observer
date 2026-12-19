@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:15+01:00",
+  "updated": "2026-12-19T19:33+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 56,
+  "count": 55,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -1376,20 +1376,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "علاقات القوى المتوسطة في الخليج وأفريقيا: نقطة التحول في الحرب الإيرانية - مركز الدراسات الاستراتيجية والدولية | مركز الدراسات الاستراتيجية والدولية"
-    },
-    {
-      "center": "المجلس الأوروبي للعلاقات الخارجية (ECFR)",
-      "center_short": "ECFR",
-      "title": "Choreographing a comeback: What Russia’s Africa policy means for Europe",
-      "url": "https://ecfr.eu/article/choreographing-a-comeback-what-russias-africa-policy-means-for-europe/",
-      "published": "2026-11-19T17:42+01:00",
-      "date": "2026-11-19",
-      "source": "ECFR",
-      "description": "The third Russia-Africa summit reflects Moscow’s global ambitions—coupling ideology with pragmatism beyond security partnerships. Europeans need to demonstrate that they are well-placed to back African-led projects and deliver reliable cooperation",
-      "center_site": "https://ecfr.eu/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "التخطيط لعودة: ما الذي تعنيه سياسة روسيا تجاه أفريقيا لأوروبا"
     }
   ]
 }
