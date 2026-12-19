@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:52:52.330358+00:00",
+  "updated": "2026-12-19T20:40:17.522210+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -15418,16 +15418,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 19/12/2026",
-      "generated_at": "2026-12-19T20:50:53.826034+01:00",
-      "source_fingerprint": "bd133e3b1ff03ea0d3490d0c9f085d2ce53d9f9a4eb8a2358a976ab678498a5d",
+      "generated_at": "2026-12-19T21:40:02.587965+01:00",
+      "source_fingerprint": "0418488231a844f5fede6e452dd68b2a14b7988e4860d4f3ad1f7423bf91207c",
       "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-12-19",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "bd133e3b1ff03ea0d3490d0c9f085d2ce53d9f9a4eb8a2358a976ab678498a5d",
+      "candidate_audit_fingerprint": "0418488231a844f5fede6e452dd68b2a14b7988e4860d4f3ad1f7423bf91207c",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "bd133e3b1ff03ea0d3490d0c9f085d2ce53d9f9a4eb8a2358a976ab678498a5d",
+      "event_enrichment_fingerprint": "0418488231a844f5fede6e452dd68b2a14b7988e4860d4f3ad1f7423bf91207c",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -15592,6 +15592,14 @@
             {
               "country": "الولايات المتحدة",
               "text": "لوّح الرئيس الأمريكي دونالد ترمب باستئناف العمليات العسكرية ضد إيران، داعياً الكونغرس لتوفير الغطاء الدفاعي اللازم."
+            },
+            {
+              "country": "لبنان",
+              "text": "دعا حزب الله إلى اعتصام في ساحة رياض الصلح وسط بيروت احتجاجاً على إحالة ملف شاحنة متفجرات ضهر البيدر إلى المجلس العدلي."
+            },
+            {
+              "country": "سوريا",
+              "text": "توغلت قوات إسرائيلية بأكثر من 10 آليات عسكرية في تل كروم بريف القنيطرة جنوبي سوريا."
             }
           ]
         },
