@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 19/12/2026",
-  "generated_at": "2026-12-19T06:14:58.960226+01:00",
-  "source_fingerprint": "b0230a465853208798092905086dab5280e271f56dbdc09fa1625a8f6ff9d303",
-  "source_news_count": 38,
+  "generated_at": "2026-12-19T06:56:43.752334+01:00",
+  "source_fingerprint": "bc8d6b99b68d918688c1ae34577699100586eeeee9d4f86ac909f090aaca96e8",
+  "source_news_count": 52,
   "candidate_audit_attempt_date": "2026-12-19",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "b0230a465853208798092905086dab5280e271f56dbdc09fa1625a8f6ff9d303",
+  "candidate_audit_fingerprint": "bc8d6b99b68d918688c1ae34577699100586eeeee9d4f86ac909f090aaca96e8",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "b0230a465853208798092905086dab5280e271f56dbdc09fa1625a8f6ff9d303",
+  "event_enrichment_fingerprint": "bc8d6b99b68d918688c1ae34577699100586eeeee9d4f86ac909f090aaca96e8",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -93,6 +93,10 @@
         {
           "country": "روسيا",
           "text": "أصدر الرئيس الروسي فلاديمير بوتين مرسوماً يقضي بزيادة القوام الرسمي للقدرات الروسية وسط اتهامات لحلف شمال الأطلسي (الناتو) بالاستعداد لخوض حرب واسعة النطاق ضد موسكو."
+        },
+        {
+          "country": "الولايات المتحدة",
+          "text": "أثار وزير الدفاع الأمريكي بيت هيغسيث موجة من الانتقادات والسخرية عقب خطاب ألقاه في مؤتمر أمريكا فيست في فينيكس اختزل فيه ركائز الدفاع عن الجمهورية الأمريكية في أربعة مبادئ."
         },
         {
           "country": "أوروبا",
