@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T19:57+01:00",
+  "updated": "2026-12-19T00:44+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 55,
+  "count": 56,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -692,20 +692,6 @@
       "title_ar": "AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري - أفرو باروميتر"
     },
     {
-      "center": "مركز إفريقيا للدراسات الاستراتيجية",
-      "center_short": "Africa Center for Strategic Studies",
-      "title": "Operationalizing Unclassified Information Fusion for Counterterrorism in Coastal West Africa - Africa Center for Strategic Studies",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOFBkTHpMQk9ZS3JESjdiOUoyTnhoeFl3R3YxZ0ZxeDM5R0g4emxmQTBmUHRTa1FYRFJib00zcFBHcGNmTUROcTRhRVlDSVVPNk1HbWJuaEJraGF0MUlNMlNBdlphMnZwTHFybg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-15T16:59+01:00",
-      "date": "2026-12-15",
-      "source": "Africa Center for Strategic Studies",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5xOFBkTHpMQk9ZS3JESjdiOUoyTnhoeFl3R3YxZ0ZxeDM5R0g4emxmQTBmUHRTa1FYRFJib00zcFBHcGNmTUROcTRhRVlDSVVPNk1HbWJuaEJraGF0MUlNMlNBdlphMnZwTHFybg?oc=5\" target=\"_blank\">Operationalizing Unclassified Information Fusion for Counterterrorism in Coastal West Africa</a> <font color=\"#6f6f6f\">Africa Center for Strategic Studies</font>",
-      "center_site": "https://africacenter.org/",
-      "relevance_tier": 3,
-      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
-      "title_ar": "تفعيل دمج المعلومات غير المصنفة لأغراض مكافحة الإرهاب في غرب أفريقيا الساحلي - المركز الأفريقي للدراسات الاستراتيجية"
-    },
-    {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
       "center_short": "ACLED",
       "title": "Nigeria records over 15,000 conflict deaths, only Ukraine more | DW",
@@ -746,6 +732,19 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "ديناميكيات مكافحة انتشار المنظمات الإسلامية المتطرفة في منطقة الساحل – لمحة عامة عن الوضع - المعهد الدولي لمكافحة الإرهاب"
+    },
+    {
+      "center": "مركز إفريقيا للدراسات الاستراتيجية",
+      "center_short": "Africa Center for Strategic Studies",
+      "title": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo - Africa Center for Strategic Studies",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YkFnV09tTzVlc3BHb3hzU2dsc0xiUHhZNVNjUDlkaEl0ZVRRdjJGLUNpWjVaYmRLZWVuN2lsWmJTVFdCYnpZN1Z5QWx3V1AtVTEzazRGekVkNWFWY212eEFwOGpZalZfV3BQNnFMQVZzRWpxQkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-18T21:20+01:00",
+      "date": "2026-12-18",
+      "source": "Africa Center for Strategic Studies",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YkFnV09tTzVlc3BHb3hzU2dsc0xiUHhZNVNjUDlkaEl0ZVRRdjJGLUNpWjVaYmRLZWVuN2lsWmJTVFdCYnpZN1Z5QWx3V1AtVTEzazRGekVkNWFWY212eEFwOGpZalZfV3BQNnFMQVZzRWpxQkE?oc=5\" target=\"_blank\">Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo</a> <font color=\"#6f6f6f\">Africa Center for Strategic Studies</font>",
+      "center_site": "https://africacenter.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -830,6 +829,19 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "النزاعات التي يجب متابعتها في عام 2027"
+    },
+    {
+      "center": "مركز الأمن الأمريكي الجديد (CNAS)",
+      "center_short": "CNAS",
+      "title": "Why Did a Senator Call Lutnick a ‘Liability to Our National Security’? | This Is America - Center for a New American Security | CNAS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NuczdLeXN1b0lrdXlUWXFHT2M3ajU3Wm9iSlNuM0VFNG5XeFliSWxzMWNxdVYzdTFMejh1N0h5MEhPR2lyNjhZT2hHQldLdmFjakxndjB6MDVVckNObzFlV011ekZtbU5fb3dZME9LTEJnX2l2bjZFUkl5TkFTY3pyaDRXalEwRlN3Ym9SNnRoUC1RTWI1M1M5VHE2dE9kWUVzeXZQc1lNaFpraEVMMktiT0pKTGhCY1d4UWM2RkE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-17T09:00+01:00",
+      "date": "2026-12-17",
+      "source": "Center for a New American Security | CNAS",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NuczdLeXN1b0lrdXlUWXFHT2M3ajU3Wm9iSlNuM0VFNG5XeFliSWxzMWNxdVYzdTFMejh1N0h5MEhPR2lyNjhZT2hHQldLdmFjakxndjB6MDVVckNObzFlV011ekZtbU5fb3dZME9LTEJnX2l2bjZFUkl5TkFTY3pyaDRXalEwRlN3Ym9SNnRoUC1RTWI1M1M5VHE2dE9kWUVzeXZQc1lNaFpraEVMMktiT0pKTGhCY1d4UWM2RkE?oc=5\" target=\"_blank\">Why Did a Senator Call Lutnick a ‘Liability to Our National Security’? | This Is America</a> <font color=\"#6f6f6f\">Center for a New American Security | CNAS</font>",
+      "center_site": "https://cnas.org/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
     },
     {
       "center": "تشاتام هاوس",
