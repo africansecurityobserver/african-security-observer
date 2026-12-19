@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:05:42+01:00",
+  "updated": "2026-12-19T07:54:51+01:00",
   "years": [
     {
       "year": "2026",
@@ -7,6 +7,16 @@
         {
           "month": "12",
           "cards": [
+            {
+              "date": "2026-12-18",
+              "title": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo - Africa Center for Strategic Studies",
+              "subject": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo - Africa Center for Strategic Studies",
+              "path": "2026-12/20261218_a1d9016b06d2.json",
+              "center": "مركز إفريقيا للدراسات الاستراتيجية",
+              "source_title": "Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo - Africa Center for Strategic Studies",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
             {
               "date": "2026-12-17",
               "title": "النزاعات التي يجب متابعتها في عام 2027",
