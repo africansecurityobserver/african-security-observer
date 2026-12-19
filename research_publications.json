@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T00:44+01:00",
+  "updated": "2026-12-19T08:57+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -744,7 +744,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFB5YkFnV09tTzVlc3BHb3hzU2dsc0xiUHhZNVNjUDlkaEl0ZVRRdjJGLUNpWjVaYmRLZWVuN2lsWmJTVFdCYnpZN1Z5QWx3V1AtVTEzazRGekVkNWFWY212eEFwOGpZalZfV3BQNnFMQVZzRWpxQkE?oc=5\" target=\"_blank\">Talking While Fighting: An Expanding Rebel Coalition and the Implications for Peace and Security in the Democratic Republic of the Congo</a> <font color=\"#6f6f6f\">Africa Center for Strategic Studies</font>",
       "center_site": "https://africacenter.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "التحدث أثناء القتال: تحالف متمرد متزايد وآثاره على السلام والأمن في جمهورية الكونغو الديمقراطية - المركز الأفريقي للدراسات الاستراتيجية"
     },
     {
       "center": "مجلس العلاقات الخارجية",
@@ -841,7 +842,8 @@
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT1NuczdLeXN1b0lrdXlUWXFHT2M3ajU3Wm9iSlNuM0VFNG5XeFliSWxzMWNxdVYzdTFMejh1N0h5MEhPR2lyNjhZT2hHQldLdmFjakxndjB6MDVVckNObzFlV011ekZtbU5fb3dZME9LTEJnX2l2bjZFUkl5TkFTY3pyaDRXalEwRlN3Ym9SNnRoUC1RTWI1M1M5VHE2dE9kWUVzeXZQc1lNaFpraEVMMktiT0pKTGhCY1d4UWM2RkE?oc=5\" target=\"_blank\">Why Did a Senator Call Lutnick a ‘Liability to Our National Security’? | This Is America</a> <font color=\"#6f6f6f\">Center for a New American Security | CNAS</font>",
       "center_site": "https://cnas.org/",
       "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس"
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "لماذا وصف أحد أعضاء مجلس الشيوخ لوتنيك بأنه \"عبء على أمننا القومي\"؟ | هذه هي أمريكا - مركز الأمن الأمريكي الجديد | CNAS"
     },
     {
       "center": "تشاتام هاوس",
