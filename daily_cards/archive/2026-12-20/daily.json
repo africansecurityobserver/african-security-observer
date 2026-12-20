@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 20/12/2026",
-  "generated_at": "2026-12-20T15:37:16.400181+01:00",
-  "source_fingerprint": "6777559808a4b7c8b80f5d503fd7959667759a43d0af6481292f542d64f38d20",
-  "source_news_count": 164,
+  "generated_at": "2026-12-20T15:59:15.236804+01:00",
+  "source_fingerprint": "648b83a0f9c3006f83b9ece107f0657f5fb803afffaf70a9feb1941dacdd97fe",
+  "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-20",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "6777559808a4b7c8b80f5d503fd7959667759a43d0af6481292f542d64f38d20",
+  "candidate_audit_fingerprint": "648b83a0f9c3006f83b9ece107f0657f5fb803afffaf70a9feb1941dacdd97fe",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "6777559808a4b7c8b80f5d503fd7959667759a43d0af6481292f542d64f38d20",
+  "event_enrichment_fingerprint": "648b83a0f9c3006f83b9ece107f0657f5fb803afffaf70a9feb1941dacdd97fe",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -23,6 +23,10 @@
         {
           "country": "ليبيا",
           "text": "أدت الاشتباكات المتواصلة إلى إغلاق مطار طرابلس مجدداً."
+        },
+        {
+          "country": "ليبيا",
+          "text": "تسبب هجوم سيبراني في انقطاع جزئي للمواقع الحكومية في ليبيا."
         }
       ]
     },
@@ -45,6 +49,10 @@
         {
           "country": "الجزائر",
           "text": "استقبل رئيس الجمهورية عبد المجيد تبون مساعد كاتب الدولة الأمريكي لشؤون الشرق الأدنى دونالد بلوم لبحث العلاقات الثنائية والتعاون الأمني."
+        },
+        {
+          "country": "الجزائر",
+          "text": "وقّع رئيس الجمهورية عبد المجيد تبون على قانون المالية لسنة 2027."
         }
       ]
     },
