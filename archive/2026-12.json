@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:40:58.342658+00:00",
+  "updated": "2026-12-20T14:58:25.602436+00:00",
   "items": [
     {
       "title": "الرئيس تبون يترأس اجتماعا لمجلس الوزراء - الجزائر الآن",
@@ -170,7 +170,7 @@
       "region": "africa"
     },
     {
-      "title": "الإرهاب: اعتقال إسلامي احتياطياً في برلين بعد عشر سنوات من الهجوم على سوق عيد الميلاد – جنوب غرب",
+      "title": "إرهاب: اعتقال إسلامي احتياطيا في برلين بعد عشر سنوات من الهجوم على سوق عيد الميلاد – جنوب غرب",
       "description": "الإرهاب: اعتقال إسلامي احتياطياً في برلين بعد عشر سنوات من الهجوم على سوق عيد الميلاد في جنوب غرب البلاد",
       "summary": "الإرهاب: اعتقال إسلامي احتياطياً في برلين بعد عشر سنوات من الهجوم على سوق عيد الميلاد في جنوب غرب البلاد",
       "original_title": "Terrorisme : un islamiste arrêté préventivement à Berlin dix ans après l’attentat du marché de Noël - Sud Ouest",
@@ -214,6 +214,18 @@
       "url": "https://www.alaraby.co.uk/economy/%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82%D8%A7%D8%AA-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%A7%D8%AC%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D9%81",
       "source": "alaraby.co.uk",
       "published": "Sun, 20 Dec 2026 14:56:15 +0200",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "تم توجيه الاتهام إلى شابين بالتخطيط لهجوم استهدف بشكل خاص صحيفة La France insoumise - Libération",
+      "description": "تم توجيه الاتهام إلى شابين بالتخطيط لهجوم استهدف بشكل خاص صحيفة La France insoumise    Libération",
+      "summary": "تم توجيه الاتهام إلى شابين بالتخطيط لهجوم استهدف بشكل خاص صحيفة La France insoumise    Libération",
+      "original_title": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise - Libération",
+      "original_description": "Deux jeunes hommes mis en examen pour un projet d’attentat qui visait notamment La France insoumise &nbsp;&nbsp; Libération",
+      "url": "https://www.liberation.fr/societe/police-justice/deux-jeunes-hommes-mis-en-examen-pour-un-projet-dattentat-qui-visait-notamment-la-france-insoumise-20261220_EVY7G26E3FA3FJN6VFPDK552SE",
+      "source": "Libération",
+      "published": "Sun, 20 Dec 2026 12:38:00 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -374,7 +386,7 @@
       "region": "world"
     },
     {
-      "title": "سجن مراهقين بتهمة وضع خطة لهجوم إرهابي يستهدف على وجه الخصوص مقر منظمة La France Insoumise - Le Monde.fr",
+      "title": "سجن مراهقين لقيامهما بوضع خطة لهجوم إرهابي يستهدف على وجه الخصوص مقر منظمة La France Insoumise - Le Monde.fr",
       "description": "سجن مراهقين بتهمة وضع خطة لهجوم إرهابي يستهدف بشكل خاص مقر صحيفة La France insoumise    Le Monde.fr",
       "summary": "سجن مراهقين بتهمة وضع خطة لهجوم إرهابي يستهدف بشكل خاص مقر صحيفة La France insoumise    Le Monde.fr",
       "original_title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise - Le Monde.fr",
@@ -482,7 +494,7 @@
       "region": "world"
     },
     {
-      "title": "الأردن يعدم ثلاثة مدانين في هجوم على الكنيسة وأخبار أخرى في الشرق الأوسط - تريبيون ديمقراطي",
+      "title": "الأردن يعدم 3 مدانين في هجوم على الكنيسة وأخبار أخرى في الشرق الأوسط - The Tribune-Democrat",
       "description": "الأردن يعدم 3 مدانين في هجوم على الكنيسة، وأخبار أخرى في الشرق الأوسط    The Tribune-Democrat",
       "summary": "الأردن يعدم 3 مدانين في هجوم على الكنيسة، وأخبار أخرى في الشرق الأوسط    The Tribune-Democrat",
       "original_title": "Jordan executes 3 convicted in church attack, and other Mideast news - The Tribune-Democrat",
@@ -974,7 +986,7 @@
       "region": "world"
     },
     {
-      "title": "الأردن يعدم 9 محكومين بالإرهاب بينهم 3 مسؤولين عن هجوم على كنيسة الروم الأرثوذكس - The Media Line",
+      "title": "الأردن يعدم 9 مدانين بالإرهاب، بينهم 3 مسؤولين عن هجوم على كنيسة الروم الأرثوذكس - الميديا ​​لاين",
       "description": "الأردن يُعدم 9 مدانين بالإرهاب، بينهم 3 مسؤولين عن هجوم على كنيسة الروم الأرثوذكس    The Media Line",
       "summary": "الأردن يُعدم 9 مدانين بالإرهاب، بينهم 3 مسؤولين عن هجوم على كنيسة الروم الأرثوذكس    The Media Line",
       "original_title": "Jordan Executes 9 Terrorism Convicts, Including 3 Behind Greek Orthodox Church Attack - The Media Line",
@@ -1503,8 +1515,8 @@
     },
     {
       "title": "سوريا تشيد بإدانة مجلس الأمن الدولي للهجوم الإسرائيلي على قوات حفظ السلام",
-      "description": "سوريا تشيد بإدانة مجلس الأمن الدولي للهجوم الإسرائيلي على قوات حفظ السلام    خبر",
-      "summary": "سوريا تشيد بإدانة مجلس الأمن الدولي للهجوم الإسرائيلي على قوات حفظ السلام    خبر",
+      "description": "سوريا تشيد بإدانة مجلس الأمن الدولي للهجوم الإسرائيلي على قوات حفظ السلام    A News",
+      "summary": "سوريا تشيد بإدانة مجلس الأمن الدولي للهجوم الإسرائيلي على قوات حفظ السلام    A News",
       "original_title": "Syria hails UN Security Council condemnation of Israeli attack on peacekeepers - A News",
       "original_description": "Syria hails UN Security Council condemnation of Israeli attack on peacekeepers &nbsp;&nbsp; A News",
       "url": "https://www.anews.com.tr/middle-east/2026/12/20/syria-hails-un-security-council-condemnation-of-israeli-attack-on-peacekeepers",
@@ -1522,6 +1534,18 @@
       "url": "https://www.vietnam.vn/ar/nga-huong-toi-kich-ban-doi-dau-quan-su-truc-tiep-voi-nato",
       "source": "Vietnam.vn",
       "published": "Sun, 20 Dec 2026 04:46:59 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "UNPDF | Peace and Security 2024-15 | الأمم المتحدة - Welcome to the United Nations",
+      "description": "UNPDF | Peace and Security 2024-15 | الأمم المتحدة &nbsp;&nbsp; Welcome to the United Nations",
+      "summary": "UNPDF | Peace and Security 2024-15 | الأمم المتحدة &nbsp;&nbsp; Welcome to the United Nations",
+      "original_title": "UNPDF | Peace and Security 2024-15 | الأمم المتحدة - Welcome to the United Nations",
+      "original_description": "UNPDF | Peace and Security 2024-15 | الأمم المتحدة &nbsp;&nbsp; Welcome to the United Nations",
+      "url": "https://www.un.org/ar/unpdf/peace-and-security-2024-15",
+      "source": "Welcome to the United Nations",
+      "published": "Sun, 20 Dec 2026 04:43:25 GMT",
       "category": "international",
       "region": "world"
     },
@@ -2631,8 +2655,8 @@
     },
     {
       "title": "رجل روسي المولد متهم بالتفجير في أوكرانيا الذي أدى إلى مقتل قائد عسكري - نيويورك بوست",
-      "description": "رجل روسي المولد متهم بالتفجير في أوكرانيا الذي أدى إلى مقتل القائد العسكري    نيويورك بوست",
-      "summary": "رجل روسي المولد متهم بالتفجير في أوكرانيا الذي أدى إلى مقتل القائد العسكري    نيويورك بوست",
+      "description": "رجل روسي المولد متهم بالتفجير في أوكرانيا الذي أدى إلى مقتل قائد عسكري    نيويورك بوست",
+      "summary": "رجل روسي المولد متهم بالتفجير في أوكرانيا الذي أدى إلى مقتل قائد عسكري    نيويورك بوست",
       "original_title": "Russian-born man charged with Ukraine bombing that killed military commander - New York Post",
       "original_description": "Russian-born man charged with Ukraine bombing that killed military commander &nbsp;&nbsp; New York Post",
       "url": "https://nypost.com/2026/12/19/world-news/russian-born-man-charged-with-ukraine-bombing",
@@ -3074,6 +3098,18 @@
       "region": "world"
     },
     {
+      "title": "هاجمت طائرات روسية بدون طيار ثلاث سفن في البحر الأسود، وبوخارست ترد، والحلفاء الأوروبيون يتشاورون - ليبراسيون",
+      "description": "تعرضت ثلاث سفن لهجوم بطائرات روسية بدون طيار في البحر الأسود، بوخارست ترد، والحلفاء الأوروبيون يتشاورون مع صحيفة ليبراسيون",
+      "summary": "تعرضت ثلاث سفن لهجوم بطائرات روسية بدون طيار في البحر الأسود، بوخارست ترد، والحلفاء الأوروبيون يتشاورون مع صحيفة ليبراسيون",
+      "original_title": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent - Libération",
+      "original_description": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent &nbsp;&nbsp; Libération",
+      "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM",
+      "source": "Libération",
+      "published": "Sat, 19 Dec 2026 17:32:19 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "المخططات العدائية ضد الجزائر تتهشم أمام التلاحم القوي بين الشعب ومؤسساته",
       "description": "شددت المديرية العامة للأمن الوطني، على أن الملحمة الأمنية الكبرى تدار على كل الجبهات، بجاهزية منظومة التنسيق الأمني المشترك واحترافية العمل الاستباقي، إذ تستنفر اليوم في ظل ظروف إقليمية ودولية متشابكة الخيوط، تتخبط فيها قوى المؤامرات والتحركات المدسوسة من بعض الأطراف الإقليمية التي خانت عهد الأخوة،…",
       "summary": "شددت المديرية العامة للأمن الوطني، على أن الملحمة الأمنية الكبرى تدار على كل الجبهات، بجاهزية منظومة التنسيق الأمني المشترك واحترافية العمل الاستباقي، إذ تستنفر اليوم في ظل ظروف إقليمية ودولية متشابكة الخيوط، تتخبط فيها قوى المؤامرات والتحركات المدسوسة من بعض الأطراف الإقليمية التي خانت عهد الأخوة،…",
@@ -3106,18 +3142,6 @@
       "url": "https://alikhbariya.net/stories/2effecce-000e-4122-95a8-e8b96ee7cd2b/%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-%D8%B9%D9%86%D8%B5%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D9%81%D9%8A-%D9%85%D8%AE%D9%8A%D9%85-%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A9",
       "source": "النهار",
       "published": "Sat, 19 Dec 2026 17:30:00 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "هاجمت طائرات روسية بدون طيار ثلاث سفن في البحر الأسود، وبوخارست ترد، والحلفاء الأوروبيون يتشاورون - ليبراسيون",
-      "description": "تعرضت ثلاث سفن لهجوم بطائرات روسية بدون طيار في البحر الأسود، بوخارست ترد، والحلفاء الأوروبيون يتشاورون مع صحيفة ليبراسيون",
-      "summary": "تعرضت ثلاث سفن لهجوم بطائرات روسية بدون طيار في البحر الأسود، بوخارست ترد، والحلفاء الأوروبيون يتشاورون مع صحيفة ليبراسيون",
-      "original_title": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent - Libération",
-      "original_description": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent &nbsp;&nbsp; Libération",
-      "url": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM",
-      "source": "Libération",
-      "published": "Sat, 19 Dec 2026 17:29:00 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -3326,7 +3350,7 @@
       "region": "africa"
     },
     {
-      "title": "تجدد الاشتباكات تهز جنوب طرابلس بليبيا - يني شفق العربية",
+      "title": "تجدد الاشتباكات تهز جنوب طرابلس، ليبيا - يني شفق العربية",
       "description": "تجدد الاشتباكات تهز جنوب طرابلس، ليبيا    يني شفق الإنجليزية",
       "summary": "تجدد الاشتباكات تهز جنوب طرابلس، ليبيا    يني شفق الإنجليزية",
       "original_title": "Renewed clashes rock southern Tripoli, Libya - Yeni Safak English",
@@ -4119,8 +4143,8 @@
     },
     {
       "title": "دفاع | المغرب والولايات المتحدة يختبران عملية إجلاء طبي مستقل بالطائرة بطانطان - Article19.ma",
-      "description": "دفاع | المغرب والولايات المتحدة يختبران عملية إجلاء طبي مستقل بالطائرة بطانطان    Article19.ma",
-      "summary": "دفاع | المغرب والولايات المتحدة يختبران عملية إجلاء طبي مستقل بالطائرة بطانطان    Article19.ma",
+      "description": "دفاع | المغرب والولايات المتحدة يختبران عملية إجلاء طبي مستقل بالطائرة في طانطان    Article19.ma",
+      "summary": "دفاع | المغرب والولايات المتحدة يختبران عملية إجلاء طبي مستقل بالطائرة في طانطان    Article19.ma",
       "original_title": "Défense | Le Maroc et les Etats-Unis testent l’évacuation sanitaire autonome par avion à Tan-Tan - Article19.ma",
       "original_description": "Défense | Le Maroc et les Etats-Unis testent l’évacuation sanitaire autonome par avion à Tan-Tan &nbsp;&nbsp; Article19.ma",
       "url": "https://article19.ma/accueil/archives/201369",
@@ -4634,7 +4658,7 @@
       "region": "world"
     },
     {
-      "title": "الدولة الأفريقية وبريطانيا تحددان مهلة شهرين لحل النزاع بشأن القاعدة العسكرية بعد أن منع ترامب صفقة مدتها 99 عامًا الإخبارية",
+      "title": "الدولة الإفريقية وبريطانيا تحددان مهلة شهرين لحل النزاع بشأن القاعدة العسكرية بعد أن منع ترامب صفقة مدتها 99 عامًا الإخبارية",
       "description": "الدولة الإفريقية وبريطانيا تستهدفان مهلة شهرين لحل النزاع حول القاعدة العسكرية بعد أن منع ترامب صفقة مدتها 99 عامًا    Business Insider Africa",
       "summary": "الدولة الإفريقية وبريطانيا تستهدفان مهلة شهرين لحل النزاع حول القاعدة العسكرية بعد أن منع ترامب صفقة مدتها 99 عامًا    Business Insider Africa",
       "original_title": "African nation and Britain target two-month deadline to resolve military base dispute after Trump blocked 99-year deal - Business Insider Africa",
@@ -4659,8 +4683,8 @@
     },
     {
       "title": "في برلين، بعد عشر سنوات من الهجوم على سوق عيد الميلاد، فريدريش ميرتس يشيد بالضحايا - لوموند",
-      "description": "في برلين، بعد عشر سنوات من الهجوم على سوق عيد الميلاد، فريدريش ميرز يشيد بالضحايا لوموند.fr",
-      "summary": "في برلين، بعد عشر سنوات من الهجوم على سوق عيد الميلاد، فريدريش ميرز يشيد بالضحايا لوموند.fr",
+      "description": "في برلين، بعد عشر سنوات من الهجوم على سوق عيد الميلاد، فريدريش ميرز يشيد بالضحايا لوموند",
+      "summary": "في برلين، بعد عشر سنوات من الهجوم على سوق عيد الميلاد، فريدريش ميرز يشيد بالضحايا لوموند",
       "original_title": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes - Le Monde.fr",
       "original_description": "A Berlin, dix ans après l’attentat contre un marché de Noël, Friedrich Merz rend hommage aux victimes &nbsp;&nbsp; Le Monde.fr",
       "url": "https://www.lemonde.fr/international/article/2026/12/19/a-berlin-dix-ans-apres-l-attentat-contre-un-marche-de-noel-friedrich-merz-rend-hommage-aux-victimes_6823414_3210.html",
@@ -5378,7 +5402,7 @@
       "region": "world"
     },
     {
-      "title": "عاجل: تطويق القصر الوطني للرئيس تشيسكيدي وسط هجوم مسلح في كينشاسا - دبلوماسي UG",
+      "title": "عاجل: تطويق القصر الوطني للرئيس تشيسيكيدي وسط هجوم مسلح في كينشاسا - دبلوماسي UG",
       "description": "عاجل: تم تطويق القصر الوطني للرئيس تشيسكيدي وسط هجوم مسلح في كينشاسا    دبلوماسي UG",
       "summary": "عاجل: تم تطويق القصر الوطني للرئيس تشيسكيدي وسط هجوم مسلح في كينشاسا    دبلوماسي UG",
       "original_title": "BREAKING: President Tshisekedi's National Palace Cordoned Off Amid Armed Attack in Kinshasa - UG Diplomat",
@@ -6374,18 +6398,6 @@
       "region": "world"
     },
     {
-      "title": "مجلس الأمن التابع للأمم المتحدة يوافق على تعيين مسؤول كبير في الأمم المتحدة كقائم بأعمال بعد فشله في اختيار زعيم جديد - أسوشيتد برس نيوز",
-      "description": "مجلس الأمن التابع للأمم المتحدة يوافق على تعيين مسؤول كبير في الأمم المتحدة كقائم بأعمال بعد فشله في اختيار زعيم جديد    AP News",
-      "summary": "مجلس الأمن التابع للأمم المتحدة يوافق على تعيين مسؤول كبير في الأمم المتحدة كقائم بأعمال بعد فشله في اختيار زعيم جديد    AP News",
-      "original_title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader - AP News",
-      "original_description": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader &nbsp;&nbsp; AP News",
-      "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361",
-      "source": "AP News",
-      "published": "Fri, 18 Dec 2026 23:16:09 GMT",
-      "category": "international",
-      "region": "world"
-    },
-    {
       "title": "الناتو وروسيا ـ احتمالات التصعيد واتساع المواجهة - المركز الأوروبي لدراسات مكافحة الإرهاب والاستخبارات",
       "description": "الناتو وروسيا ـ احتمالات التصعيد واتساع المواجهة &nbsp;&nbsp; المركز الأوروبي لدراسات مكافحة الإرهاب والاستخبارات",
       "summary": "الناتو وروسيا ـ احتمالات التصعيد واتساع المواجهة &nbsp;&nbsp; المركز الأوروبي لدراسات مكافحة الإرهاب والاستخبارات",
@@ -6442,6 +6454,18 @@
       "url": "https://www.bozemandailychronicle.com/wire/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick/article_8b57d259-a66f-5ec4-9624-30f29393b4a4.html",
       "source": "Bozeman Daily Chronicle",
       "published": "Fri, 18 Dec 2026 23:10:55 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "مجلس الأمن التابع للأمم المتحدة يوافق على تعيين مسؤول كبير في الأمم المتحدة كقائم بأعمال بعد فشله في اختيار زعيم جديد – أسوشيتد برس نيوز",
+      "description": "مجلس الأمن التابع للأمم المتحدة يوافق على تعيين مسؤول كبير في الأمم المتحدة كقائم بأعمال بعد فشله في اختيار زعيم جديد    AP News",
+      "summary": "مجلس الأمن التابع للأمم المتحدة يوافق على تعيين مسؤول كبير في الأمم المتحدة كقائم بأعمال بعد فشله في اختيار زعيم جديد    AP News",
+      "original_title": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader - AP News",
+      "original_description": "UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader &nbsp;&nbsp; AP News",
+      "url": "https://apnews.com/article/un-secretary-general-caretaker-guterres-cb05abe0f85a96b4f96c03bd8e9c9361",
+      "source": "AP News",
+      "published": "Fri, 18 Dec 2026 23:10:00 GMT",
       "category": "international",
       "region": "world"
     },
@@ -6974,7 +6998,7 @@
       "region": "africa"
     },
     {
-      "title": "الجزائر - الاتحاد الأوروبي: أحمد عطاف يعيد اتفاقية الشراكة إلى الطاولة في بروكسل - TSA - Tout Sur l’Algérie",
+      "title": "الجزائر – الاتحاد الأوروبي: أحمد عطاف يعيد اتفاقية الشراكة إلى الطاولة في بروكسل - TSA - Tout Sur l’Algérie",
       "description": "الجزائر – الاتحاد الأوروبي: في بروكسل أحمد عطاف يعيد اتفاقية الشراكة إلى الطاولة TSA - Tout Sur l'Algérie",
       "summary": "الجزائر – الاتحاد الأوروبي: في بروكسل أحمد عطاف يعيد اتفاقية الشراكة إلى الطاولة TSA - Tout Sur l'Algérie",
       "original_title": "Algérie – UE : à Bruxelles, Ahmed Attaf remet l’accord d’association sur la table - TSA - Tout Sur l'Algérie",
@@ -7502,7 +7526,7 @@
       "region": "world"
     },
     {
-      "title": "على أبواب حلف شمال الأطلسي، روسيا تعزز سرا قاعدة عسكرية سوفيتية سابقة - مجلة جيو",
+      "title": "على أبواب حلف شمال الأطلسي، روسيا تعزز سرا قاعدة عسكرية سوفياتية سابقة - مجلة جيو",
       "description": "على أبواب حلف شمال الأطلسي، تعزز روسيا سرًا قاعدة عسكرية سوفياتية سابقة   مجلة GEO",
       "summary": "على أبواب حلف شمال الأطلسي، تعزز روسيا سرًا قاعدة عسكرية سوفياتية سابقة   مجلة GEO",
       "original_title": "Aux portes de l’Otan, la Russie renforce en toute discrétion une ancienne base militaire soviétique - magazine GEO",
@@ -7694,7 +7718,7 @@
       "region": "world"
     },
     {
-      "title": "الحكم على مدبر الهجوم على كنيسة نيس بالسجن مدى الحياة عند الاستئناف - lanouvellerepublique.fr",
+      "title": "الحكم على مؤلف الهجوم على كنيسة نيس بالسجن مدى الحياة عند الاستئناف - lanouvellerepublique.fr",
       "description": "الحكم على مؤلف الهجوم على كنيسة نيس بالسجن مدى الحياة عند الاستئناف   lanouvellerepublique.fr",
       "summary": "الحكم على مؤلف الهجوم على كنيسة نيس بالسجن مدى الحياة عند الاستئناف   lanouvellerepublique.fr",
       "original_title": "L’auteur de l’attentat à la basilique de Nice condamné en appel à la perpétuité réelle - lanouvellerepublique.fr",
