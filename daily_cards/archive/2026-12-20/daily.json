@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 20/12/2026",
-  "generated_at": "2026-12-20T07:53:05.143399+01:00",
-  "source_fingerprint": "83dfa2040a292eb4f8490809f6453dbe706021cdd239c06d6409d8e3f1ead6de",
-  "source_news_count": 36,
+  "generated_at": "2026-12-20T09:12:39.943782+01:00",
+  "source_fingerprint": "e9b68d7606ff4c7558beae5970fd1b3a8a6c4c92a5a531344688bfcf6a25bd69",
+  "source_news_count": 64,
   "candidate_audit_attempt_date": "2026-12-20",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "83dfa2040a292eb4f8490809f6453dbe706021cdd239c06d6409d8e3f1ead6de",
+  "candidate_audit_fingerprint": "e9b68d7606ff4c7558beae5970fd1b3a8a6c4c92a5a531344688bfcf6a25bd69",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "83dfa2040a292eb4f8490809f6453dbe706021cdd239c06d6409d8e3f1ead6de",
+  "event_enrichment_fingerprint": "e9b68d7606ff4c7558beae5970fd1b3a8a6c4c92a5a531344688bfcf6a25bd69",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -58,7 +58,12 @@
     {
       "id": "terrorism",
       "title": "مستجدات الإرهاب في القارة الإفريقية والعالم",
-      "events": []
+      "events": [
+        {
+          "country": "السودان",
+          "text": "صنّفت الأرجنتين فرع جماعة الإخوان المسلمين في السودان، المعروف بالحركة الإسلامية السودانية، منظمة إرهابية وأدرجته في سجل الكيانات المرتبطة بالأعمال الإرهابية."
+        }
+      ]
     },
     {
       "id": "middle_east",
@@ -91,6 +96,10 @@
       "id": "world_major",
       "title": "الأحداث الكبرى في بقية دول العالم",
       "events": [
+        {
+          "country": "أوكرانيا",
+          "text": "شنت أوكرانيا هجوماً جديداً بصواريخ ومسيرات على جسر القرم، مما أدى إلى تعليق حركة القطارات عليه بحسب مسؤوليين روس."
+        },
         {
           "country": "رومانيا",
           "text": "أعلنت رومانيا إحباط مؤامرات روسية تخريبية استهدفت قاعدة جوية لحلف شمال الأطلسي."
