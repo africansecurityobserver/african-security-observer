@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 20/12/2026",
-  "generated_at": "2026-12-20T09:12:39.943782+01:00",
-  "source_fingerprint": "e9b68d7606ff4c7558beae5970fd1b3a8a6c4c92a5a531344688bfcf6a25bd69",
-  "source_news_count": 64,
+  "generated_at": "2026-12-20T09:44:32.580766+01:00",
+  "source_fingerprint": "f790bc6fbab60cd9d4038c16e51243690bc555f1b2ea4e8e46721ccafeb8218a",
+  "source_news_count": 89,
   "candidate_audit_attempt_date": "2026-12-20",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "e9b68d7606ff4c7558beae5970fd1b3a8a6c4c92a5a531344688bfcf6a25bd69",
+  "candidate_audit_fingerprint": "f790bc6fbab60cd9d4038c16e51243690bc555f1b2ea4e8e46721ccafeb8218a",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "e9b68d7606ff4c7558beae5970fd1b3a8a6c4c92a5a531344688bfcf6a25bd69",
+  "event_enrichment_fingerprint": "f790bc6fbab60cd9d4038c16e51243690bc555f1b2ea4e8e46721ccafeb8218a",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -22,7 +22,7 @@
       "events": [
         {
           "country": "ليبيا",
-          "text": "أدى القتال المتواصل إلى إغلاق مطار طرابلس مجدداً."
+          "text": "أدت الاشتباكات المتواصلة إلى إغلاق مطار طرابلس مجدداً."
         }
       ]
     },
@@ -33,6 +33,10 @@
         {
           "country": "الجزائر",
           "text": "بحث وزير الشؤون الخارجية والجالية الوطنية بالخارج والشؤون الإفريقية أحمد عطاف، مع مساعد كاتب الدولة الأمريكي لشؤون الشرق الأدنى دونالد بلوم، العلاقات الثنائية وتعزيز التعاون في مجال مكافحة الإرهاب والجريمة المنظمة العابرة للحدود في منطقة الساحل."
+        },
+        {
+          "country": "الجزائر",
+          "text": "بحث وزير الشؤون الخارجية الجزائري ومساعد كاتب الدولة الأمريكي التعاون الأمني وقضية الصحراء الغربية."
         }
       ]
     },
@@ -84,6 +88,10 @@
         {
           "country": "سوريا",
           "text": "أشادت سوريا بإدانة مجلس الأمن الدولي للهجوم الإسرائيلي الذي أسفر عن مقتل جنود أمميين في قوات حفظ السلام."
+        },
+        {
+          "country": "فلسطين",
+          "text": "أعلن الجيش الإسرائيلي بدء عملية عسكرية في الضفة الغربية ضد حركتي حماس والجهاد الإسلامي منذ أسبوع."
         }
       ]
     },
