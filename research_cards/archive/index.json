@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:51:09+01:00",
+  "updated": "2026-12-21T22:50:11+01:00",
   "years": [
     {
       "year": "2026",
@@ -24,6 +24,16 @@
               "path": "2026-12/20261217_6ffa24541c41.json",
               "center": "مركز الأمن الأمريكي الجديد (CNAS)",
               "source_title": "Why Did a Senator Call Lutnick a ‘Liability to Our National Security’? | This Is America - Center for a New American Security | CNAS",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "داخل حملة التخريب الروسية: كيف تخوض أجهزة استخبارات بوتين حربًا مع حلف شمال الأطلسي - مركز الدراسات الاستراتيجية والدولية | مركز الدراسات الاستراتيجية والدولية",
+              "subject": "داخل حملة التخريب الروسية: كيف تخوض أجهزة استخبارات بوتين حربًا مع حلف شمال الأطلسي - مركز الدراسات الاستراتيجية والدولية | مركز الدراسات الاستراتيجية والدولية",
+              "path": "2026-12/20261217_878112ca7e24.json",
+              "center": "مركز الدراسات الاستراتيجية والدولية (CSIS)",
+              "source_title": "Inside Russia’s Sabotage Campaign: How Putin’s Intelligence Agencies Are at War with NATO - CSIS | Center for Strategic and International Studies",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
