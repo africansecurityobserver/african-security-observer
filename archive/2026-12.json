@@ -1,6 +1,378 @@
 {
-  "updated": "2026-12-22T09:10:40.654726+00:00",
+  "updated": "2026-12-22T11:31:43.413542+00:00",
   "items": [
+    {
+      "title": "ليبيا: واشنطن ترحب بوصول صدام حفتر على رأس الجيش – مخابرات الساحل",
+      "description": "ليبيا: واشنطن ترحب بوصول صدام حفتر على رأس استخبارات جيش الساحل",
+      "summary": "ليبيا: واشنطن ترحب بوصول صدام حفتر على رأس استخبارات جيش الساحل",
+      "original_title": "Libye : Washington salue l’arrivée de Saddam Haftar à la tête de l’armée - Sahel Intelligence",
+      "original_description": "Libye : Washington salue l’arrivée de Saddam Haftar à la tête de l’armée &nbsp;&nbsp; Sahel Intelligence",
+      "url": "https://sahel-intelligence.com/45956-libye-washington-salue-larrivee-de-saddam-haftar-a-la-tete-de-larmee.html",
+      "source": "Sahel Intelligence",
+      "published": "Tue, 22 Dec 2026 11:23:00 GMT",
+      "category": "sahel",
+      "region": "africa"
+    },
+    {
+      "title": "رئيس أركان الجيش السوداني يتعهد بسحق قوات الدعم السريع وسط تصاعد التوترات مع إثيوبيا",
+      "description": "رئيس أركان الجيش السوداني يتعهد بسحق قوات الدعم السريع وسط تصاعد التوترات مع إثيوبيا - الحرب في السودان - العالم    الأهرام أونلاين",
+      "summary": "رئيس أركان الجيش السوداني يتعهد بسحق قوات الدعم السريع وسط تصاعد التوترات مع إثيوبيا - الحرب في السودان - العالم    الأهرام أونلاين",
+      "original_title": "Sudan’s army chief of staff vows to crush RSF amid mounting tensions with Ethiopia - War in Sudan - World - Ahram Online",
+      "original_description": "Sudan’s army chief of staff vows to crush RSF amid mounting tensions with Ethiopia - War in Sudan - World &nbsp;&nbsp; Ahram Online",
+      "url": "https://english.ahram.org.eg/NewsContent/2/1263/586475/World/War-in-Sudan/Sudan%E2%80%99s-army-chief-of-staff-vows-to-crush-RSF-amid.aspx",
+      "source": "Ahram Online",
+      "published": "Tue, 22 Dec 2026 11:16:23 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يضرب مخبأ للمتشددين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين - بي بي سي",
+      "description": "مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يهاجم مخبأ للمتشددين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين    بي بي سي",
+      "summary": "مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يهاجم مخبأ للمتشددين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين    بي بي سي",
+      "original_title": "Mali: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members - BBC",
+      "original_description": "Mali: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members &nbsp;&nbsp; BBC",
+      "url": "https://www.bbc.com/pidgin/articles/cw777x8zn52jo",
+      "source": "BBC",
+      "published": "Tue, 22 Dec 2026 11:06:36 GMT",
+      "category": "sahel",
+      "region": "africa"
+    },
+    {
+      "title": "ليبيا: واشنطن ترحب بتعيين صدام حفتر قائدا للجيش الشرقي - آبا نيوز - وكالة الأنباء الإفريقية",
+      "description": "ليبيا: واشنطن ترحب بتعيين صدام حفتر قائدا للجيش الشرقي آبا نيوز - وكالة الأنباء الإفريقية",
+      "summary": "ليبيا: واشنطن ترحب بتعيين صدام حفتر قائدا للجيش الشرقي آبا نيوز - وكالة الأنباء الإفريقية",
+      "original_title": "Libye : Washington salue la nomination de Saddam Haftar à la tête de l’armée de l’Est - APAnews - Agence de Presse Africaine",
+      "original_description": "Libye : Washington salue la nomination de Saddam Haftar à la tête de l’armée de l’Est &nbsp;&nbsp; APAnews - Agence de Presse Africaine",
+      "url": "https://fr.apanews.net/diplomacy/libye-washington-salue-la-nomination-de-saddam-haftar-a-la-tete-de-larmee-de-lest",
+      "source": "APAnews - Agence de Presse Africaine",
+      "published": "Tue, 22 Dec 2026 11:03:54 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "أمن إسبانيا يحقق في استغلال مهاجرين",
+      "description": "أعلنت وزارة الداخلية الإسبانية إيداع شخص الاعتقال الاحتياطي في إطار تحقيق بشأن استغلال مهاجرين في وضعية غير نظامية بمدينة سبتة المحتلة، كاشفة عن العثور على 24 مهاجرا من بلدان المغرب الكبير، بينهم قاصران، داخل بناية بحي الأمير. وأوضحت الوزارة أن التحقيق انطلق عقب تلقي معلومات بشأن إيواء قاصرين في عق…",
+      "summary": "أعلنت وزارة الداخلية الإسبانية إيداع شخص الاعتقال الاحتياطي في إطار تحقيق بشأن استغلال مهاجرين في وضعية غير نظامية بمدينة سبتة المحتلة، كاشفة عن العثور على 24 مهاجرا من بلدان المغرب الكبير، بينهم قاصران، داخل بناية بحي الأمير. وأوضحت الوزارة أن التحقيق انطلق عقب تلقي معلومات بشأن إيواء قاصرين في عق…",
+      "original_title": "أمن إسبانيا يحقق في استغلال مهاجرين",
+      "original_description": "أعلنت وزارة الداخلية الإسبانية إيداع شخص الاعتقال الاحتياطي في إطار تحقيق بشأن استغلال مهاجرين في وضعية غير نظامية بمدينة سبتة المحتلة، كاشفة عن العثور على 24 مهاجرا من بلدان المغرب الكبير، بينهم قاصران، داخل بناية بحي الأمير. وأوضحت الوزارة أن التحقيق انطلق عقب تلقي معلومات بشأن إيواء قاصرين في عق…",
+      "url": "https://alikhbariya.net/stories/17c4cc48-6090-4f66-b7ff-33413310b818/%D8%A3%D9%85%D9%86-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7-%D9%8A%D8%AD%D9%82%D9%82-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%BA%D9%84%D8%A7%D9%84-%D9%85%D9%87%D8%A7%D8%AC%D8%B1%D9%8A%D9%86",
+      "source": "هسبريس",
+      "published": "Tue, 22 Dec 2026 10:50:54 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "خليج فنلندا: روسيا تعيد تطوير قاعدة عسكرية على إحدى الجزر، فهل يمكن للطائرات بدون طيار أن تهدد الناتو؟ - لينتيرناوت.كوم",
+      "description": "خليج فنلندا: روسيا تعيد تطوير قاعدة عسكرية على إحدى الجزر، فهل يمكن للطائرات بدون طيار أن تهدد الناتو؟    لينتيرناوت.كوم",
+      "summary": "خليج فنلندا: روسيا تعيد تطوير قاعدة عسكرية على إحدى الجزر، فهل يمكن للطائرات بدون طيار أن تهدد الناتو؟    لينتيرناوت.كوم",
+      "original_title": "Golfe de Finlande : la Russie réaménage une base militaire sur une île, des drones pourraient-ils menacer l'Otan ? - Linternaute.com",
+      "original_description": "Golfe de Finlande : la Russie réaménage une base militaire sur une île, des drones pourraient-ils menacer l'Otan ? &nbsp;&nbsp; Linternaute.com",
+      "url": "https://www.linternaute.com/actualite/monde/11320921-golfe-de-finlande-la-russie-reamenage-une-base-militaire-sur-une-ile-des-drones-pourraient-ils-menacer-l-otan",
+      "source": "Linternaute.com",
+      "published": "Tue, 22 Dec 2026 10:45:07 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "صدام حفتر يخلف والده كقائد عسكري جديد لليبيا - جيروزاليم بوست",
+      "description": "صدام حفتر يخلف والده كقائد عسكري جديد لليبيا    جيروزاليم بوست",
+      "summary": "صدام حفتر يخلف والده كقائد عسكري جديد لليبيا    جيروزاليم بوست",
+      "original_title": "Saddam Haftar succeeds father as Libya's new military chief - The Jerusalem Post",
+      "original_description": "Saddam Haftar succeeds father as Libya's new military chief &nbsp;&nbsp; The Jerusalem Post",
+      "url": "https://www.jpost.com/middle-east/article-918994",
+      "source": "The Jerusalem Post",
+      "published": "Tue, 22 Dec 2026 10:43:12 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "أوكرانيا تُعلن نجاح أول ضربة بصاروخ \"إف بي-7\" ضد هدف روسي... ماذا نعرف عنه؟",
+      "description": "أعلن ​الرئيس الأوكراني فولوديمير زيلينسكي، اليوم الثلاثاء، أنّ ​كييف نفذت ​أول ضربة ناجحة على ⁠هدف عسكري ​روسي باستخدام ​صاروخها الباليستي الجديد إف بي-7 المصنوع ​محلياً.ونشر زيلينسكي، ​عبر منصة إكس، مقطع فيديو ⁠بالأبيض والأسود جرى تصويره من الأعلى لما ​بدا ​أنّه ⁠الصاروخ وهو يضرب هدفه، ​دون ​أن ⁠ي…",
+      "summary": "أعلن ​الرئيس الأوكراني فولوديمير زيلينسكي، اليوم الثلاثاء، أنّ ​كييف نفذت ​أول ضربة ناجحة على ⁠هدف عسكري ​روسي باستخدام ​صاروخها الباليستي الجديد إف بي-7 المصنوع ​محلياً.ونشر زيلينسكي، ​عبر منصة إكس، مقطع فيديو ⁠بالأبيض والأسود جرى تصويره من الأعلى لما ​بدا ​أنّه ⁠الصاروخ وهو يضرب هدفه، ​دون ​أن ⁠ي…",
+      "original_title": "أوكرانيا تُعلن نجاح أول ضربة بصاروخ \"إف بي-7\" ضد هدف روسي... ماذا نعرف عنه؟",
+      "original_description": "أعلن ​الرئيس الأوكراني فولوديمير زيلينسكي، اليوم الثلاثاء، أنّ ​كييف نفذت ​أول ضربة ناجحة على ⁠هدف عسكري ​روسي باستخدام ​صاروخها الباليستي الجديد إف بي-7 المصنوع ​محلياً.ونشر زيلينسكي، ​عبر منصة إكس، مقطع فيديو ⁠بالأبيض والأسود جرى تصويره من الأعلى لما ​بدا ​أنّه ⁠الصاروخ وهو يضرب هدفه، ​دون ​أن ⁠ي…",
+      "url": "https://alikhbariya.net/stories/c814f843-a934-4206-9075-5f755ef47b07/%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B9%D9%84%D9%86-%D9%86%D8%AC%D8%A7%D8%AD-%D8%A3%D9%88%D9%84-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A8%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D8%A5%D9%81-%D8%A8%D9%8A-7-%D8%B6%D8%AF-%D9%87%D8%AF%D9%81-%D8%B1%D9%88%D8%B3%D9%8A-%D9%85%D8%A7%D8%B0%D8%A7-%D9%86%D8%B9%D8%B1%D9%81-%D8%B9%D9%86%D9%87",
+      "source": "النهار",
+      "published": "Tue, 22 Dec 2026 10:43:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "يقول تشابو إن الإرهاب في كابو ديلجادو لا يمكن هزيمته بالوسائل العسكرية وحدها - DefenceWeb",
+      "description": "يقول تشابو إن الإرهاب في كابو ديلجادو لا يمكن هزيمته بالوسائل العسكرية وحدها    DefenceWeb",
+      "summary": "يقول تشابو إن الإرهاب في كابو ديلجادو لا يمكن هزيمته بالوسائل العسكرية وحدها    DefenceWeb",
+      "original_title": "Chapo says terrorism in Cabo Delgado cannot be defeated by military means alone - DefenceWeb",
+      "original_description": "Chapo says terrorism in Cabo Delgado cannot be defeated by military means alone &nbsp;&nbsp; DefenceWeb",
+      "url": "https://defenceweb.co.za/security/national-security/chapo-says-terrorism-in-cabo-delgado-cannot-be-defeated-by-military-means-alone",
+      "source": "DefenceWeb",
+      "published": "Tue, 22 Dec 2026 10:38:12 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "الناتو يعزز دفاعاته شمال أوروبا.. فنلندا تنضم لمراقبة الأجواء والصواريخ مطلع 2027 - صدى البلد",
+      "description": "الناتو يعزز دفاعاته شمال أوروبا.. فنلندا تنضم لمراقبة الأجواء والصواريخ مطلع 2027 &nbsp;&nbsp; صدى البلد",
+      "summary": "الناتو يعزز دفاعاته شمال أوروبا.. فنلندا تنضم لمراقبة الأجواء والصواريخ مطلع 2027 &nbsp;&nbsp; صدى البلد",
+      "original_title": "الناتو يعزز دفاعاته شمال أوروبا.. فنلندا تنضم لمراقبة الأجواء والصواريخ مطلع 2027 - صدى البلد",
+      "original_description": "الناتو يعزز دفاعاته شمال أوروبا.. فنلندا تنضم لمراقبة الأجواء والصواريخ مطلع 2027 &nbsp;&nbsp; صدى البلد",
+      "url": "https://www.elbalad.news/7227705",
+      "source": "صدى البلد",
+      "published": "Tue, 22 Dec 2026 10:37:00 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "أوكرانيا وحلف شمال الأطلسي يعملان على تحسين الطب العسكري بناءً على الخبرة في زمن الحرب - ArmyInform",
+      "description": "تعمل أوكرانيا وحلف شمال الأطلسي على تحسين الطب العسكري بناءً على الخبرة في زمن الحرب    ArmyInform",
+      "summary": "تعمل أوكرانيا وحلف شمال الأطلسي على تحسين الطب العسكري بناءً على الخبرة في زمن الحرب    ArmyInform",
+      "original_title": "Ukraine and NATO improve military medicine based on wartime experience - ArmyInform",
+      "original_description": "Ukraine and NATO improve military medicine based on wartime experience &nbsp;&nbsp; ArmyInform",
+      "url": "https://armyinform.com.ua/en/2026/12/22/ukraine-and-nato-improve-military-medicine-based-on-wartime-experience",
+      "source": "ArmyInform",
+      "published": "Tue, 22 Dec 2026 10:30:03 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "خاص | تفاصيل أمنية حول الهجوم على حزب الله العراق والقتلى الإيرانيين",
+      "description": "تواجه حكومة علي الزيدي تحديات أمنية وسياسية، يعقّدها استهداف سيارة تقل إيرانيين جنوبي العراق، وسط تقليل الفصائل من أهمية إجراءات حكومة الزيدي.",
+      "summary": "تواجه حكومة علي الزيدي تحديات أمنية وسياسية، يعقّدها استهداف سيارة تقل إيرانيين جنوبي العراق، وسط تقليل الفصائل من أهمية إجراءات حكومة الزيدي.",
+      "original_title": "خاص | تفاصيل أمنية حول الهجوم على حزب الله العراق والقتلى الإيرانيين",
+      "original_description": "تواجه حكومة علي الزيدي تحديات أمنية وسياسية، يعقّدها استهداف سيارة تقل إيرانيين جنوبي العراق، وسط تقليل الفصائل من أهمية إجراءات حكومة الزيدي.",
+      "url": "https://alikhbariya.net/stories/8720e7f1-9cbb-40b8-98ef-179d23143d22/%D8%AE%D8%A7%D8%B5-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%88%D8%A7%D9%84%D9%82%D8%AA%D9%84%D9%89-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86",
+      "source": "العربي الجديد",
+      "published": "Tue, 22 Dec 2026 10:26:58 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "ليبيا: واشنطن ترحب بتعيين صدام حفتر رئيسا لجيش الشرق: مبعوث - أهرامينفو",
+      "description": "ليبيا: واشنطن ترحب بتعيين صدام حفتر رئيسا لجيش الشرق: المبعوث    أهرامينفو",
+      "summary": "ليبيا: واشنطن ترحب بتعيين صدام حفتر رئيسا لجيش الشرق: المبعوث    أهرامينفو",
+      "original_title": "Libye : Washington salue la nomination de Saddam Haftar à la tête de l'armée de l'Est : émissaire - Ahraminfo",
+      "original_description": "Libye : Washington salue la nomination de Saddam Haftar à la tête de l'armée de l'Est : émissaire &nbsp;&nbsp; Ahraminfo",
+      "url": "https://french.ahram.org.eg/News/97462.aspx",
+      "source": "Ahraminfo",
+      "published": "Tue, 22 Dec 2026 10:22:43 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "نيجيريا تشدد إجراءات الأمن على حدود النيجر بعد وصول المحاميد العرب - https://www.nigeriahousingmarket.com/",
+      "description": "نيجيريا تشدد إجراءات الأمن على حدود النيجر بعد وصول المحاميد العرب    https://www.nigeriahousingmarket.com/",
+      "summary": "نيجيريا تشدد إجراءات الأمن على حدود النيجر بعد وصول المحاميد العرب    https://www.nigeriahousingmarket.com/",
+      "original_title": "Nigeria Tightens Niger Border Security After Arrival of Mahamid Arabs - https://www.nigeriahousingmarket.com/",
+      "original_description": "Nigeria Tightens Niger Border Security After Arrival of Mahamid Arabs &nbsp;&nbsp; https://www.nigeriahousingmarket.com/",
+      "url": "https://www.nigeriahousingmarket.com/news/fg-closes-selected-niger-borders-deploys-task-force-migrant-influx",
+      "source": "https://www.nigeriahousingmarket.com/",
+      "published": "Tue, 22 Dec 2026 10:21:42 GMT",
+      "category": "sahel",
+      "region": "africa"
+    },
+    {
+      "title": "إيران تحيل الإمارات إلى مجلس الأمن الدولي بشأن ادعاء مسؤولها بشأن الضربات - الجزيرة",
+      "description": "إيران تحيل الإمارات إلى مجلس الأمن الدولي بسبب ادعاء مسؤول بشأن الضربات    الجزيرة",
+      "summary": "إيران تحيل الإمارات إلى مجلس الأمن الدولي بسبب ادعاء مسؤول بشأن الضربات    الجزيرة",
+      "original_title": "Iran to refer UAE to UN Security Council over official’s claim on strikes - Al Jazeera",
+      "original_description": "Iran to refer UAE to UN Security Council over official’s claim on strikes &nbsp;&nbsp; Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes",
+      "source": "Al Jazeera",
+      "published": "Tue, 22 Dec 2026 10:18:45 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "نيويورك تايمز: المؤسسة العسكرية الإيرانية سيطرت على الثروة النفطية وبنت دولة داخل الدولة",
+      "description": "لندن- “القدس العربي”: نشرت صحيفة “نيويورك تايمز” تقريرا أعدته يغاني تورباتي قالت فيه إن الجيش الإيراني بنى دولة داخل الدولة، معتمدا على الثروة النفطية للبلاد. ويكشف تحليل لسنوات من الإنفاق العام كيف بنى الجنرالات ترسانة تضمن بقاءهم بأي ثمن وبالضرورة النظام الحاكم أيضا. أمام المواطنون الإيرانيون فقد…",
+      "summary": "لندن- “القدس العربي”: نشرت صحيفة “نيويورك تايمز” تقريرا أعدته يغاني تورباتي قالت فيه إن الجيش الإيراني بنى دولة داخل الدولة، معتمدا على الثروة النفطية للبلاد. ويكشف تحليل لسنوات من الإنفاق العام كيف بنى الجنرالات ترسانة تضمن بقاءهم بأي ثمن وبالضرورة النظام الحاكم أيضا. أمام المواطنون الإيرانيون فقد…",
+      "original_title": "نيويورك تايمز: المؤسسة العسكرية الإيرانية سيطرت على الثروة النفطية وبنت دولة داخل الدولة",
+      "original_description": "لندن- “القدس العربي”: نشرت صحيفة “نيويورك تايمز” تقريرا أعدته يغاني تورباتي قالت فيه إن الجيش الإيراني بنى دولة داخل الدولة، معتمدا على الثروة النفطية للبلاد. ويكشف تحليل لسنوات من الإنفاق العام كيف بنى الجنرالات ترسانة تضمن بقاءهم بأي ثمن وبالضرورة النظام الحاكم أيضا. أمام المواطنون الإيرانيون فقد…",
+      "url": "https://alikhbariya.net/stories/fe4b15f9-edc2-442f-ae28-aca36eb1b2c2/%D9%86%D9%8A%D9%88%D9%8A%D9%88%D8%B1%D9%83-%D8%AA%D8%A7%D9%8A%D9%85%D8%B2-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%B3%D9%8A%D8%B7%D8%B1%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%B7%D9%8A%D8%A9-%D9%88%D8%A8%D9%86%D8%AA-%D8%AF%D9%88%D9%84%D8%A9",
+      "source": "القدس العربي",
+      "published": "Tue, 22 Dec 2026 10:09:10 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "تم تحديد ليبيا كمركز عبور رئيسي لتجارة الذهب غير المشروعة - ليبيا هيرالد",
+      "description": "تم تحديد ليبيا كمركز عبور رئيسي لتجارة الذهب غير المشروعة    ليبيا هيرالد",
+      "summary": "تم تحديد ليبيا كمركز عبور رئيسي لتجارة الذهب غير المشروعة    ليبيا هيرالد",
+      "original_title": "Libya Identified as Major Transit Hub for Illicit Gold Trade - Libya Herald",
+      "original_description": "Libya Identified as Major Transit Hub for Illicit Gold Trade &nbsp;&nbsp; Libya Herald",
+      "url": "https://libyaherald.com/2026/12/libya-is-a-major-transit-country-for-illicit-gold-gold-trade-constitutes-a-direct-conflict-financing-mechanism",
+      "source": "Libya Herald",
+      "published": "Tue, 22 Dec 2026 10:07:00 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "خطأ جزئي: هذه الصورة لا تظهر غارة جوية بطائرة بدون طيار تابعة للحكومة الإثيوبية على القوات الإريترية في عام 2026 - PesaCheck",
+      "description": "خطأ جزئي: هذه الصورة لا تظهر غارة جوية بطائرة بدون طيار تابعة للحكومة الإثيوبية على القوات الإريترية في عام 2026    PesaCheck",
+      "summary": "خطأ جزئي: هذه الصورة لا تظهر غارة جوية بطائرة بدون طيار تابعة للحكومة الإثيوبية على القوات الإريترية في عام 2026    PesaCheck",
+      "original_title": "PARTLY FALSE: This image does not show an Ethiopian government drone strike on Eritrean forces in 2026 - PesaCheck",
+      "original_description": "PARTLY FALSE: This image does not show an Ethiopian government drone strike on Eritrean forces in 2026 &nbsp;&nbsp; PesaCheck",
+      "url": "https://pesacheck.org/partly-false-this-image-does-not-show-an-ethiopian-government-drone-strike-on-eritrean-forces-in-2026",
+      "source": "PesaCheck",
+      "published": "Tue, 22 Dec 2026 09:56:15 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "ماكرون: موقفنا يقوم على احترام سيادة لبنان واحتكار الدولة للسلاح وانسحاب الجيش الإسرائيلي",
+      "description": "أكد الرئيس الفرنسي إيمانويل ماكرون، اليوم الثلاثاء، أن موقفنا يقوم على احترام سيادة لبنان واحتكار الدولة للسلاح وانسحاب الجيش الإسرائيلي.وقال في تصريح: ندعم إنشاء بعثة أوروبية جديدة في لبنان في إطار السياسة الأمنية المشتركة للاتحاد الأوروبي.وأضاف ماكرون: ندعم نشر بعثة متعددة الجنسيات لمواكبة الجيش…",
+      "summary": "أكد الرئيس الفرنسي إيمانويل ماكرون، اليوم الثلاثاء، أن موقفنا يقوم على احترام سيادة لبنان واحتكار الدولة للسلاح وانسحاب الجيش الإسرائيلي.وقال في تصريح: ندعم إنشاء بعثة أوروبية جديدة في لبنان في إطار السياسة الأمنية المشتركة للاتحاد الأوروبي.وأضاف ماكرون: ندعم نشر بعثة متعددة الجنسيات لمواكبة الجيش…",
+      "original_title": "ماكرون: موقفنا يقوم على احترام سيادة لبنان واحتكار الدولة للسلاح وانسحاب الجيش الإسرائيلي",
+      "original_description": "أكد الرئيس الفرنسي إيمانويل ماكرون، اليوم الثلاثاء، أن موقفنا يقوم على احترام سيادة لبنان واحتكار الدولة للسلاح وانسحاب الجيش الإسرائيلي.وقال في تصريح: ندعم إنشاء بعثة أوروبية جديدة في لبنان في إطار السياسة الأمنية المشتركة للاتحاد الأوروبي.وأضاف ماكرون: ندعم نشر بعثة متعددة الجنسيات لمواكبة الجيش…",
+      "url": "https://alikhbariya.net/stories/0e8f9b92-81e7-4dc6-8ce3-8ba0e98d8ea1/%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D9%85%D9%88%D9%82%D9%81%D9%86%D8%A7-%D9%8A%D9%82%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%85-%D8%B3%D9%8A%D8%A7%D8%AF%D8%A9-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D9%88%D8%A7%D8%AD%D8%AA%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%84%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D8%A7%D9%86%D8%B3%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4",
+      "source": "النهار",
+      "published": "Tue, 22 Dec 2026 09:50:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "الوزير الأول يترأس اجتماعًا لتسريع استيراد أدوية مرضى السرطان - www.algeriedirect.dz",
+      "description": "الوزير الأول يترأس اجتماعًا لتسريع استيراد أدوية مرضى السرطان &nbsp;&nbsp; www.algeriedirect.dz",
+      "summary": "الوزير الأول يترأس اجتماعًا لتسريع استيراد أدوية مرضى السرطان &nbsp;&nbsp; www.algeriedirect.dz",
+      "original_title": "الوزير الأول يترأس اجتماعًا لتسريع استيراد أدوية مرضى السرطان - www.algeriedirect.dz",
+      "original_description": "الوزير الأول يترأس اجتماعًا لتسريع استيراد أدوية مرضى السرطان &nbsp;&nbsp; www.algeriedirect.dz",
+      "url": "https://www.algeriedirect.dz/%D8%A7%D9%84%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84-36",
+      "source": "www.algeriedirect.dz",
+      "published": "Tue, 22 Dec 2026 09:44:00 GMT",
+      "category": "north",
+      "region": "world"
+    },
+    {
+      "title": "أوكرانيا وحلف شمال الأطلسي يطوران تدريبًا طبيًا جديدًا لحرب الطائرات بدون طيار - The Defense Post",
+      "description": "أوكرانيا وحلف شمال الأطلسي يطوران تدريبًا طبيًا جديدًا لحرب الطائرات بدون طيار    The Defense Post",
+      "summary": "أوكرانيا وحلف شمال الأطلسي يطوران تدريبًا طبيًا جديدًا لحرب الطائرات بدون طيار    The Defense Post",
+      "original_title": "Ukraine and NATO Develop New Medical Training for Drone Warfare - The Defense Post",
+      "original_description": "Ukraine and NATO Develop New Medical Training for Drone Warfare &nbsp;&nbsp; The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/22/ukraine-nato-military-medicine-drone",
+      "source": "The Defense Post",
+      "published": "Tue, 22 Dec 2026 09:43:57 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "سيفي غريب يترأس اجتماعا لدراسة ملف توفر أدوية السرطان - أخبار دزاير",
+      "description": "سيفي غريب يترأس اجتماعا لدراسة ملف توفر أدوية السرطان &nbsp;&nbsp; أخبار دزاير",
+      "summary": "سيفي غريب يترأس اجتماعا لدراسة ملف توفر أدوية السرطان &nbsp;&nbsp; أخبار دزاير",
+      "original_title": "سيفي غريب يترأس اجتماعا لدراسة ملف توفر أدوية السرطان - أخبار دزاير",
+      "original_description": "سيفي غريب يترأس اجتماعا لدراسة ملف توفر أدوية السرطان &nbsp;&nbsp; أخبار دزاير",
+      "url": "https://akhbardzair.dz/%D8%B3%D9%8A%D9%81%D9%8A-%D8%BA%D8%B1%D9%8A%D8%A8-%D9%8A%D8%AA%D8%B1%D8%A3%D8%B3-%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D8%A7-%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%85%D9%84%D9%81-%D8%AA%D9%88%D9%81%D8%B1-%D8%A3%D8%AF%D9%88%D9%8A%D8%A9",
+      "source": "أخبار دزاير",
+      "published": "Tue, 22 Dec 2026 09:39:00 GMT",
+      "category": "north",
+      "region": "world"
+    },
+    {
+      "title": "الرئيس واللجنة الوزارية للسياسة الخارجية والأمنية يناقشان القضايا الراهنة لحلف شمال الأطلسي - Valtioneuvosto",
+      "description": "الرئيس واللجنة الوزارية للسياسة الخارجية والأمنية يناقشان القضايا الراهنة لحلف الناتو    Valtioneuvosto",
+      "summary": "الرئيس واللجنة الوزارية للسياسة الخارجية والأمنية يناقشان القضايا الراهنة لحلف الناتو    Valtioneuvosto",
+      "original_title": "President and Ministerial Committee on Foreign and Security Policy discuss topical NATO issues - Valtioneuvosto",
+      "original_description": "President and Ministerial Committee on Foreign and Security Policy discuss topical NATO issues &nbsp;&nbsp; Valtioneuvosto",
+      "url": "https://valtioneuvosto.fi/en/-/president-and-ministerial-committee-on-foreign-and-security-policy-discuss-topical-nato-issues",
+      "source": "Valtioneuvosto",
+      "published": "Tue, 22 Dec 2026 09:36:15 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "بعد سنوات من تسليط الرئيس النيجيري الضوء على المخاطر التي تشكلها أوكرانيا وروسيا، وضعت كييف أنظارها على جمهورية الكونغو الديمقراطية وثالث أقوى جيش في أفريقيا",
+      "description": "بعد سنوات من تسليط الرئيس النيجيري الضوء على المخاطر التي تشكلها أوكرانيا وروسيا، وضعت كييف أنظارها على جمهورية الكونغو الديمقراطية وثالث أقوى جيش في أفريقيا    Business Insider Africa",
+      "summary": "بعد سنوات من تسليط الرئيس النيجيري الضوء على المخاطر التي تشكلها أوكرانيا وروسيا، وضعت كييف أنظارها على جمهورية الكونغو الديمقراطية وثالث أقوى جيش في أفريقيا    Business Insider Africa",
+      "original_title": "Years after Nigeria’s president highlighted the dangers Ukraine and Russia posed, Kyiv has set its sights on the DRC and Africa’s 3rd most powerful military - Business Insider Africa",
+      "original_description": "Years after Nigeria’s president highlighted the dangers Ukraine and Russia posed, Kyiv has set its sights on the DRC and Africa’s 3rd most powerful military &nbsp;&nbsp; Business Insider Africa",
+      "url": "https://africa.businessinsider.com/local/markets/years-after-nigerias-president-highlighted-the-dangers-ukraine-and-russia-posed-kyiv/22vpekk",
+      "source": "Business Insider Africa",
+      "published": "Tue, 22 Dec 2026 09:30:19 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "هجوم جديد يستهدف ناقلة نفط قبالة سواحل العراق",
+      "description": "أكد رئيس خلية الإعلام الأمني في العراق، الفريق سعد معن، الثلاثاء، تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول. — تغطية من مصدرين: الشرق الأوسط، سكاي نيوز عربية.",
+      "summary": "أكد رئيس خلية الإعلام الأمني في العراق، الفريق سعد معن، الثلاثاء، تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول. — تغطية من مصدرين: الشرق الأوسط، سكاي نيوز عربية.",
+      "original_title": "هجوم جديد يستهدف ناقلة نفط قبالة سواحل العراق",
+      "original_description": "أكد رئيس خلية الإعلام الأمني في العراق، الفريق سعد معن، الثلاثاء، تعرض ناقلة نفط في ميناء البصرة لاستهداف من مقذوف مجهول. — تغطية من مصدرين: الشرق الأوسط، سكاي نيوز عربية.",
+      "url": "https://alikhbariya.net/stories/23f1e2f8-e223-420c-852a-957933b96d06/%D9%87%D8%AC%D9%88%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%86%D9%81%D8%B7-%D9%82%D8%A8%D8%A7%D9%84%D8%A9-%D8%B3%D9%88%D8%A7%D8%AD%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82",
+      "source": "alikhbariya.net",
+      "published": "Tue, 22 Dec 2026 09:21:30 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "مجلس الأمن الدولي يختار رئيسا مؤقتا - فرانس 24",
+      "description": "مجلس الأمن الدولي يختار رئيسا مؤقتا    فرانس 24",
+      "summary": "مجلس الأمن الدولي يختار رئيسا مؤقتا    فرانس 24",
+      "original_title": "UN Security Council picks interim chief - France 24",
+      "original_description": "UN Security Council picks interim chief &nbsp;&nbsp; France 24",
+      "url": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+      "source": "France 24",
+      "published": "Tue, 22 Dec 2026 09:21:11 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "لجنة مخيم بلاطة: الاقتحام العسكري الإسرائيلي بلا سبب أمني",
+      "description": "رئيس اللجنة الشعبية في مخيم بلاطة عماد الطيراوي: قوات الاحتلال تطوّق المخيم وتقتحم المنازل بأعداد كبيرة من الآليات والجنود دون أي سبب أمني #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://insta…",
+      "summary": "رئيس اللجنة الشعبية في مخيم بلاطة عماد الطيراوي: قوات الاحتلال تطوّق المخيم وتقتحم المنازل بأعداد كبيرة من الآليات والجنود دون أي سبب أمني #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://insta…",
+      "original_title": "لجنة مخيم بلاطة: الاقتحام العسكري الإسرائيلي بلا سبب أمني",
+      "original_description": "رئيس اللجنة الشعبية في مخيم بلاطة عماد الطيراوي: قوات الاحتلال تطوّق المخيم وتقتحم المنازل بأعداد كبيرة من الآليات والجنود دون أي سبب أمني #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://insta…",
+      "url": "https://alikhbariya.net/stories/5cb2a7dc-3dfc-4345-a56e-18520e9873aa/%D9%84%D8%AC%D9%86%D8%A9-%D9%85%D8%AE%D9%8A%D9%85-%D8%A8%D9%84%D8%A7%D8%B7%D8%A9-%D8%A7%D9%84%D8%A7%D9%82%D8%AA%D8%AD%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A8%D9%84%D8%A7-%D8%B3%D8%A8%D8%A8-%D8%A3%D9%85%D9%86%D9%8A",
+      "source": "الجزيرة نت",
+      "published": "Tue, 22 Dec 2026 09:18:20 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "التهريب عبر الحدود: رئيس الدولة يترأس جلسة عمل رفيعة المستوى",
+      "description": "ترأس رئيس الجمهورية القائد الأعلى للقوات المسلحة، وزير الدفاع الوطني، السيد عبد المجيد تبون، اليوم الاثنين، اجتماع عمل خصص لمكافحة التهريب عبر الحدود، تم خلاله اتخاذ قرارات حازمة لوضع حد للتهريب عبر الحدود.",
+      "summary": "ترأس رئيس الجمهورية القائد الأعلى للقوات المسلحة، وزير الدفاع الوطني، السيد عبد المجيد تبون، اليوم الاثنين، اجتماع عمل خصص لمكافحة التهريب عبر الحدود، تم خلاله اتخاذ قرارات حازمة لوضع حد للتهريب عبر الحدود.",
+      "original_title": "Contrebande transfrontalière: Le Chef de l’État dirige une séance de travail de haut niveau",
+      "original_description": "Le président de la République, Chef suprême des Forces armées, ministre de la Défense nationale, M. Abdelmadjid Tebboune, a présidé, lundi, une réunion de travail, consacrée à la lutte contre la contrebande transfrontalière, au cours de laquelle des décisions fermes ont été prises pour mettre un te…",
+      "url": "https://alikhbariya.net/stories/f6970a8f-d088-4364-81f5-88df36aa0a94/contrebande-transfrontali%C3%A8re-le-chef-de-l-%C3%A9tat-dirige-une-s%C3%A9ance-de-travail-de",
+      "source": "الشروق أونلاين",
+      "published": "Tue, 22 Dec 2026 09:16:38 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "قائد الجيش الجنرال ديراج سيث يبدأ زيارة رسمية إلى المغرب لتعزيز العلاقات الدفاعية – آني نيوز",
+      "description": "قائد الجيش الجنرال ديراج سيث يبدأ زيارة رسمية إلى المغرب لتعزيز العلاقات الدفاعية    ANI News",
+      "summary": "قائد الجيش الجنرال ديراج سيث يبدأ زيارة رسمية إلى المغرب لتعزيز العلاقات الدفاعية    ANI News",
+      "original_title": "Army Chief General Dhiraj Seth proceeds on official visit to Morocco to strengthen defence ties - ANI News",
+      "original_description": "Army Chief General Dhiraj Seth proceeds on official visit to Morocco to strengthen defence ties &nbsp;&nbsp; ANI News",
+      "url": "https://www.aninews.in/news/world/asia/army-chief-general-dhiraj-seth-proceeds-on-official-visit-to-morocco-to-strengthen-defence-ties20261222143826",
+      "source": "ANI News",
+      "published": "Tue, 22 Dec 2026 09:08:00 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "فنلندا تنضم إلى عمليات المراقبة الجوية والدفاع الصاروخي الدائمة لحلف شمال الأطلسي - Anadolu Ajansı",
+      "description": "فنلندا تنضم إلى عمليات المراقبة الجوية والدفاع الصاروخي الدائمة لحلف شمال الأطلسي    Anadolu Ajansı",
+      "summary": "فنلندا تنضم إلى عمليات المراقبة الجوية والدفاع الصاروخي الدائمة لحلف شمال الأطلسي    Anadolu Ajansı",
+      "original_title": "Finland to join NATO’s permanent air, missile defense surveillance operations - Anadolu Ajansı",
+      "original_description": "Finland to join NATO’s permanent air, missile defense surveillance operations &nbsp;&nbsp; Anadolu Ajansı",
+      "url": "https://aa.com.tr/en/europe/finland-to-join-nato-s-permanent-air-missile-defense-surveillance-operations/4167025",
+      "source": "Anadolu Ajansı",
+      "published": "Tue, 22 Dec 2026 09:05:50 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "صدام حفتر يحل محل والده كرئيس للقوات المسلحة الليبية - كابيتاليس",
+      "description": "صدام حفتر يحل محل والده كرئيس للقوات المسلحة الليبية    كابيتاليس",
+      "summary": "صدام حفتر يحل محل والده كرئيس للقوات المسلحة الليبية    كابيتاليس",
+      "original_title": "Saddam Haftar remplace son père à la tête des forces armées libyennes - Kapitalis",
+      "original_description": "Saddam Haftar remplace son père à la tête des forces armées libyennes &nbsp;&nbsp; Kapitalis",
+      "url": "https://kapitalis.com/tunisie/2026/12/22/saddam-haftar-remplace-son-pere-a-la-tete-des-forces-armees-libyennes",
+      "source": "Kapitalis",
+      "published": "Tue, 22 Dec 2026 09:05:15 GMT",
+      "category": "north",
+      "region": "africa"
+    },
     {
       "title": "الهجمات الروسية المتكررة على السفن في البحر الأسود تختبر مدى استعداد حلف شمال الأطلسي - شؤون الغد",
       "description": "الهجمات الروسية المتكررة على السفن في البحر الأسود تختبر مدى استعداد الناتو    شؤون الغد",
@@ -9,9 +381,33 @@
       "original_description": "Frequent Russian attacks on ships in the Black Sea test NATO's readiness &nbsp;&nbsp; Tomorrow's Affairs",
       "url": "https://tomorrowsaffairs.com/frequent-russian-attacks-on-ships-in-the-black-sea-test-nato-s-readiness",
       "source": "Tomorrow's Affairs",
-      "published": "Tue, 22 Dec 2026 09:01:34 GMT",
+      "published": "Tue, 22 Dec 2026 09:01:18 GMT",
       "category": "rest",
       "region": "world"
+    },
+    {
+      "title": "يقول المؤرخ: من المرجح أن يستمر إرهاب الفاعل الوحيد في كندا، مدفوعًا بالعزلة، - تورونتو ستار",
+      "description": "يقول المؤرخ إن الإرهاب الذي يقوم به ممثل منفرد في كندا مدفوعًا بالعزلة من المرجح أن يستمر    تورونتو ستار",
+      "summary": "يقول المؤرخ إن الإرهاب الذي يقوم به ممثل منفرد في كندا مدفوعًا بالعزلة من المرجح أن يستمر    تورونتو ستار",
+      "original_title": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says - Toronto Star",
+      "original_description": "Lone-actor terrorism in Canada driven by isolation likely to persist, historian says &nbsp;&nbsp; Toronto Star",
+      "url": "https://www.thestar.com/news/canada/lone-actor-terrorism-in-canada-driven-by-isolation-likely-to-persist-historian-says/article_7fec5931-2a90-5f47-9567-58b2ddc867d1.html",
+      "source": "Toronto Star",
+      "published": "Tue, 22 Dec 2026 09:00:11 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "بإدارة بارونات من الخارج.. تفكيك شبكة دولية لتهريب الإكستازي في الجزائر",
+      "description": "تمكنت الفرق العملياتية لأمن ولاية الشلف من تفكيك الهيكل التنظيمي لشبكة إجرامية منظمة ذات امتداد دولي، يقود نشاطها بارونات من خارج الوطن، مع حجز كمية معتبرة من المخدرات التصنيعية “إكستازي” تجاوز وزنها قنطارين، وتوقيف ثلاثة أشخاص من عناصرها. وأوضح بيان للأمن الوطني أن العملية، التي جرت خلال الأسبوع ا…",
+      "summary": "تمكنت الفرق العملياتية لأمن ولاية الشلف من تفكيك الهيكل التنظيمي لشبكة إجرامية منظمة ذات امتداد دولي، يقود نشاطها بارونات من خارج الوطن، مع حجز كمية معتبرة من المخدرات التصنيعية “إكستازي” تجاوز وزنها قنطارين، وتوقيف ثلاثة أشخاص من عناصرها. وأوضح بيان للأمن الوطني أن العملية، التي جرت خلال الأسبوع ا…",
+      "original_title": "بإدارة بارونات من الخارج.. تفكيك شبكة دولية لتهريب الإكستازي في الجزائر",
+      "original_description": "تمكنت الفرق العملياتية لأمن ولاية الشلف من تفكيك الهيكل التنظيمي لشبكة إجرامية منظمة ذات امتداد دولي، يقود نشاطها بارونات من خارج الوطن، مع حجز كمية معتبرة من المخدرات التصنيعية “إكستازي” تجاوز وزنها قنطارين، وتوقيف ثلاثة أشخاص من عناصرها. وأوضح بيان للأمن الوطني أن العملية، التي جرت خلال الأسبوع ا…",
+      "url": "https://alikhbariya.net/stories/e2169491-8bc8-4e9d-8432-8d46e7aa7d57/%D8%A8%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A8%D8%A7%D8%B1%D9%88%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%B4%D8%A8%D9%83%D8%A9-%D8%AF%D9%88%D9%84%D9%8A%D8%A9-%D9%84%D8%AA%D9%87%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%A5%D9%83%D8%B3%D8%AA%D8%A7%D8%B2%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1",
+      "source": "الشروق أونلاين",
+      "published": "Tue, 22 Dec 2026 08:56:11 GMT",
+      "category": "north",
+      "region": "africa"
     },
     {
       "title": "فنلندا تنضم إلى عمليات المراقبة الجوية والدفاع الصاروخي الدائمة لحلف شمال الأطلسي – أخبار قطر",
@@ -24,6 +420,18 @@
       "published": "Tue, 22 Dec 2026 08:53:25 GMT",
       "category": "international",
       "region": "world"
+    },
+    {
+      "title": "متظاهرون يتجمعون عند تقاطع تاليكس في مقديشو ضد التدخل الأجنبي المزعوم والمسلحين - FTL الصومال",
+      "description": "المتظاهرون يتجمعون عند تقاطع تاليكس في مقديشو ضد التدخل الأجنبي المزعوم والمسلحين    FTL الصومال",
+      "summary": "المتظاهرون يتجمعون عند تقاطع تاليكس في مقديشو ضد التدخل الأجنبي المزعوم والمسلحين    FTL الصومال",
+      "original_title": "Protesters Rally at Mogadishu's Taleex Junction Against Alleged Foreign Interference and Militants - FTL Somalia",
+      "original_description": "Protesters Rally at Mogadishu's Taleex Junction Against Alleged Foreign Interference and Militants &nbsp;&nbsp; FTL Somalia",
+      "url": "https://ftlsomalia.com/protesters-rally-at-mogadishus-taleex-junction-against-alleged-foreign-interference-and-militants",
+      "source": "FTL Somalia",
+      "published": "Tue, 22 Dec 2026 08:51:15 GMT",
+      "category": "rest",
+      "region": "africa"
     },
     {
       "title": "من الطحين إلى الذخيرة في المغرب: رهان دفاع ياريف الباز في فوريك - فاينانشيال أفريك",
@@ -110,18 +518,6 @@
       "region": "world"
     },
     {
-      "title": "متظاهرون يتجمعون عند تقاطع تاليكس في مقديشو ضد التدخل الأجنبي المزعوم والمسلحين - FTL الصومال",
-      "description": "المتظاهرون يتجمعون عند تقاطع تاليكس في مقديشو ضد التدخل الأجنبي المزعوم والمسلحين    FTL الصومال",
-      "summary": "المتظاهرون يتجمعون عند تقاطع تاليكس في مقديشو ضد التدخل الأجنبي المزعوم والمسلحين    FTL الصومال",
-      "original_title": "Protesters Rally at Mogadishu's Taleex Junction Against Alleged Foreign Interference and Militants - FTL Somalia",
-      "original_description": "Protesters Rally at Mogadishu's Taleex Junction Against Alleged Foreign Interference and Militants &nbsp;&nbsp; FTL Somalia",
-      "url": "https://ftlsomalia.com/protesters-rally-at-mogadishus-taleex-junction-against-alleged-foreign-interference-and-militants",
-      "source": "FTL Somalia",
-      "published": "Tue, 22 Dec 2026 08:41:09 GMT",
-      "category": "rest",
-      "region": "africa"
-    },
-    {
       "title": "السعودية… اعتراض صاروخ ومسيرتين حوثيتين وتنفيذ ضربات جوية على مواقع في تعز",
       "description": "الرياض- أعلن تحالف دعم الشرعية في اليمن، الثلاثاء، اعتراض وتدمير صاروخ باليستي وطائرتين مسيّرتين أطلقتهما جماعة الحوثي باتجاه منطقتي الرياض وشرق السعودية، كما أعلن تنفيذ ضربات جوية مركزة استهدفت مواقع لإمدادات وتحشيدات عناصر الجماعة في محافظة تعز، جنوب غربي اليمن. وقال التحالف، في بيان مقتضب، إن ال…",
       "summary": "الرياض- أعلن تحالف دعم الشرعية في اليمن، الثلاثاء، اعتراض وتدمير صاروخ باليستي وطائرتين مسيّرتين أطلقتهما جماعة الحوثي باتجاه منطقتي الرياض وشرق السعودية، كما أعلن تنفيذ ضربات جوية مركزة استهدفت مواقع لإمدادات وتحشيدات عناصر الجماعة في محافظة تعز، جنوب غربي اليمن. وقال التحالف، في بيان مقتضب، إن ال…",
@@ -158,6 +554,18 @@
       "region": "world"
     },
     {
+      "title": "القوات الحكومية اليمنية تعلن صد هجوم حوثي في تعز",
+      "description": "القوات الحكومية اليمنية: تصدينا لهجوم حوثي في تبة الإريال وحققنا تقدما في محيط جبل العروس بتعز #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.com/aljazeera ▶Twitter▶ https://twitter…",
+      "summary": "القوات الحكومية اليمنية: تصدينا لهجوم حوثي في تبة الإريال وحققنا تقدما في محيط جبل العروس بتعز #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.com/aljazeera ▶Twitter▶ https://twitter…",
+      "original_title": "القوات الحكومية اليمنية تعلن صد هجوم حوثي في تعز",
+      "original_description": "القوات الحكومية اليمنية: تصدينا لهجوم حوثي في تبة الإريال وحققنا تقدما في محيط جبل العروس بتعز #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.com/aljazeera ▶Twitter▶ https://twitter…",
+      "url": "https://alikhbariya.net/stories/c2fe2f68-9fec-4a73-8a73-a96039044a32/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%B5%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%AD%D9%88%D8%AB%D9%8A-%D9%81%D9%8A-%D8%AA%D8%B9%D8%B2",
+      "source": "الجزيرة نت",
+      "published": "Tue, 22 Dec 2026 08:30:59 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "الأمن الزراعي في سورية: نحو إعادة بناء منظومة إنتاج غذائي مستدامة",
       "description": "سورية تجني محصول الزيتون في بلدة جنديرس بريف عفرين (27/11/2026 فرانس برس)",
       "summary": "سورية تجني محصول الزيتون في بلدة جنديرس بريف عفرين (27/11/2026 فرانس برس)",
@@ -166,6 +574,18 @@
       "url": "https://www.alaraby.co.uk/supplements/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A9-%D9%86%D8%AD%D9%88-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A-%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9",
       "source": "alaraby.co.uk",
       "published": "Tue, 22 Dec 2026 10:28:42 +0200",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "مجلس الأمن يختار غيانا كاثرين بولارد أمينا عاما مؤقتا للأمم المتحدة - لوموند.فر",
+      "description": "مجلس الأمن يختار غيانا كاثرين بولارد أمينا عاما مؤقتا للأمم المتحدة    لوموند.فر",
+      "summary": "مجلس الأمن يختار غيانا كاثرين بولارد أمينا عاما مؤقتا للأمم المتحدة    لوموند.فر",
+      "original_title": "Security Council picks Catherine Pollard of Guyana as interim UN secretary-general - Le Monde.fr",
+      "original_description": "Security Council picks Catherine Pollard of Guyana as interim UN secretary-general &nbsp;&nbsp; Le Monde.fr",
+      "url": "https://www.lemonde.fr/en/international/article/2026/12/22/security-council-picks-catherine-pollard-of-guyana-as-interim-un-secretary-general_6810454_4.html",
+      "source": "Le Monde.fr",
+      "published": "Tue, 22 Dec 2026 08:26:32 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -192,6 +612,18 @@
       "published": "Tue, 22 Dec 2026 08:23:02 GMT",
       "category": "international",
       "region": "africa"
+    },
+    {
+      "title": "غارة يُرجّح أنها أميركية تستهدف مركبة في محافظة ذي قار",
+      "description": "غارة يُرجّح أنها أميركية تستهدف مركبة في محافظة ذي قار.. تضارب الروايات بين مقتل أربعة من كتائب حزب الله وثلاثة ضباط إيرانيين وقيادي عراقي #العربية",
+      "summary": "غارة يُرجّح أنها أميركية تستهدف مركبة في محافظة ذي قار.. تضارب الروايات بين مقتل أربعة من كتائب حزب الله وثلاثة ضباط إيرانيين وقيادي عراقي #العربية",
+      "original_title": "غارة يُرجّح أنها أميركية تستهدف مركبة في محافظة ذي قار",
+      "original_description": "غارة يُرجّح أنها أميركية تستهدف مركبة في محافظة ذي قار.. تضارب الروايات بين مقتل أربعة من كتائب حزب الله وثلاثة ضباط إيرانيين وقيادي عراقي #العربية",
+      "url": "https://alikhbariya.net/stories/99f85e81-d5a8-44c7-b611-52c57e798064/%D8%BA%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%A3%D9%86%D9%87%D8%A7-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1",
+      "source": "العربية",
+      "published": "Tue, 22 Dec 2026 08:22:51 GMT",
+      "category": "rest",
+      "region": "world"
     },
     {
       "title": "مجلس الأمن الدولي يختار كاثرين بولارد رئيسا مؤقتا بعد تعثر القيادة - ذا ناشيونال",
@@ -231,13 +663,37 @@
     },
     {
       "title": "رئيس الأركان الإسرائيلي: الحرب لم تنتهِ وجميع الجبهات لا تزال مفتوحة",
-      "description": "قال رئيس الأركان الإسرائيلي إيال زامير إن الحرب لم تنتهِ بعد، وإن جميع الجبهات لا تزال مفتوحة.وأكد زامير أن الجيش الإسرائيلي سيواصل حماية البلدات انطلاقاً من خطوط دفاعية أمامية.وأضاف: لن نسمح لأعدائنا بالتمركز على حدودنا، زاعماً أن الجيش أحبط مخطط المحور بقيادة إيران لتدمير إسرائيل وأضعفنا قدرات أع…",
-      "summary": "قال رئيس الأركان الإسرائيلي إيال زامير إن الحرب لم تنتهِ بعد، وإن جميع الجبهات لا تزال مفتوحة.وأكد زامير أن الجيش الإسرائيلي سيواصل حماية البلدات انطلاقاً من خطوط دفاعية أمامية.وأضاف: لن نسمح لأعدائنا بالتمركز على حدودنا، زاعماً أن الجيش أحبط مخطط المحور بقيادة إيران لتدمير إسرائيل وأضعفنا قدرات أع…",
+      "description": "قال رئيس أركان الجيش الإسرائيلي، إيال زامير، الثلاثاء، إن الحرب لم تنته بعد، وإنه لا يزال هناك الكثير مما يتعين إنجازه. — تغطية من مصدرين: النهار، سكاي نيوز عربية.",
+      "summary": "قال رئيس أركان الجيش الإسرائيلي، إيال زامير، الثلاثاء، إن الحرب لم تنته بعد، وإنه لا يزال هناك الكثير مما يتعين إنجازه. — تغطية من مصدرين: النهار، سكاي نيوز عربية.",
       "original_title": "رئيس الأركان الإسرائيلي: الحرب لم تنتهِ وجميع الجبهات لا تزال مفتوحة",
-      "original_description": "قال رئيس الأركان الإسرائيلي إيال زامير إن الحرب لم تنتهِ بعد، وإن جميع الجبهات لا تزال مفتوحة.وأكد زامير أن الجيش الإسرائيلي سيواصل حماية البلدات انطلاقاً من خطوط دفاعية أمامية.وأضاف: لن نسمح لأعدائنا بالتمركز على حدودنا، زاعماً أن الجيش أحبط مخطط المحور بقيادة إيران لتدمير إسرائيل وأضعفنا قدرات أع…",
+      "original_description": "قال رئيس أركان الجيش الإسرائيلي، إيال زامير، الثلاثاء، إن الحرب لم تنته بعد، وإنه لا يزال هناك الكثير مما يتعين إنجازه. — تغطية من مصدرين: النهار، سكاي نيوز عربية.",
       "url": "https://alikhbariya.net/stories/ade8bd56-4477-4c2e-86e3-460b8593166b/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D8%A3%D8%B1%D9%83%D8%A7%D9%86-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D9%84%D9%85-%D8%AA%D9%86%D8%AA%D9%87-%D9%88%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D9%84%D8%A7-%D8%AA%D8%B2%D8%A7%D9%84-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9",
-      "source": "النهار",
+      "source": "alikhbariya.net",
       "published": "Tue, 22 Dec 2026 08:06:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "أخبار الصباح | أميركا تبحث صفقة إنذار صاروخي للسعودية.. والناتو يتحرك ضد المسيرات الروسية",
+      "description": "أخطرت الولايات المتحدة الكونغرس بصفقة عسكرية محتملة مع السعودية بقيمة 12 مليار دولار، تشمل نظام إنذار من الصواريخ الباليستية ومعدات اتصالات، إلى جانب نظام للاتصالات عبر الأقمار الاصطناعية. وفي أوروبا، وصف الرئيس الأوكراني فولوديمير زيلينسكي الوضع في زاباروجيا بالصعب للغاية، معلناً تعزيز الدفاعات ال…",
+      "summary": "أخطرت الولايات المتحدة الكونغرس بصفقة عسكرية محتملة مع السعودية بقيمة 12 مليار دولار، تشمل نظام إنذار من الصواريخ الباليستية ومعدات اتصالات، إلى جانب نظام للاتصالات عبر الأقمار الاصطناعية. وفي أوروبا، وصف الرئيس الأوكراني فولوديمير زيلينسكي الوضع في زاباروجيا بالصعب للغاية، معلناً تعزيز الدفاعات ال…",
+      "original_title": "أخبار الصباح | أميركا تبحث صفقة إنذار صاروخي للسعودية.. والناتو يتحرك ضد المسيرات الروسية",
+      "original_description": "أخطرت الولايات المتحدة الكونغرس بصفقة عسكرية محتملة مع السعودية بقيمة 12 مليار دولار، تشمل نظام إنذار من الصواريخ الباليستية ومعدات اتصالات، إلى جانب نظام للاتصالات عبر الأقمار الاصطناعية. وفي أوروبا، وصف الرئيس الأوكراني فولوديمير زيلينسكي الوضع في زاباروجيا بالصعب للغاية، معلناً تعزيز الدفاعات ال…",
+      "url": "https://alikhbariya.net/stories/462e0a3c-497e-4e1e-94af-723b15e21e45/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D8%A8%D8%AD%D8%AB-%D8%B5%D9%81%D9%82%D8%A9-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A-%D9%84%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D8%A7%D8%AA%D9%88-%D9%8A%D8%AA%D8%AD%D8%B1%D9%83-%D8%B6%D8%AF-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA",
+      "source": "العربية",
+      "published": "Tue, 22 Dec 2026 08:03:43 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "قوات الاحتلال تحول مركزي شباب مخيم بلاطة ويافا إلى ثكنات عسكرية ومراكز تحقيق ميداني",
+      "description": "الاحتلال يواصل حصار مخيم بلاطة ويحول مركز شباب المخيم ومركز يافا إلى ثكنات عسكرية ومراكز تحقيق ميداني مع الفلسطينيين #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.com/aljazeera ▶Tw…",
+      "summary": "الاحتلال يواصل حصار مخيم بلاطة ويحول مركز شباب المخيم ومركز يافا إلى ثكنات عسكرية ومراكز تحقيق ميداني مع الفلسطينيين #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.com/aljazeera ▶Tw…",
+      "original_title": "قوات الاحتلال تحول مركزي شباب مخيم بلاطة ويافا إلى ثكنات عسكرية ومراكز تحقيق ميداني",
+      "original_description": "الاحتلال يواصل حصار مخيم بلاطة ويحول مركز شباب المخيم ومركز يافا إلى ثكنات عسكرية ومراكز تحقيق ميداني مع الفلسطينيين #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.com/aljazeera ▶Tw…",
+      "url": "https://alikhbariya.net/stories/35a93694-1434-4db3-8fc9-0bffcc1ad098/%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D8%AA%D8%AD%D9%88%D9%84-%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%B4%D8%A8%D8%A7%D8%A8-%D9%85%D8%AE%D9%8A%D9%85-%D8%A8%D9%84%D8%A7%D8%B7%D8%A9-%D9%88%D9%8A%D8%A7%D9%81%D8%A7-%D8%A5%D9%84%D9%89-%D8%AB%D9%83%D9%86%D8%A7%D8%AA-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%AA%D8%AD%D9%82%D9%8A%D9%82",
+      "source": "الجزيرة نت",
+      "published": "Tue, 22 Dec 2026 08:02:02 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -250,6 +706,18 @@
       "url": "https://alikhbariya.net/stories/3ea2c3e8-e8d7-4825-9a40-5cda1a530de5/%D8%BA%D8%B2%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-13-%D8%A8%D9%82%D8%B5%D9%81-%D8%AC%D9%88%D9%8A-%D9%88%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%A7%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A",
       "source": "القدس العربي",
       "published": "Tue, 22 Dec 2026 08:01:54 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "وأعلن الجيش الكويتي عن هجوم صاروخي وطائرات مسيرة يوم الثلاثاء. تزعم إيران أنها ضربت نظام دفاع باتريوت الأمريكي في قاعدة علي السالم الجوية. 👉 ابحث عن المقال كاملاً: https://c-de.co/JVGKT - Facebook",
+      "description": "وأعلن الجيش الكويتي عن هجوم صاروخي وطائرات مسيرة يوم الثلاثاء. تزعم إيران أنها ضربت نظام دفاع باتريوت الأمريكي في قاعدة علي السالم الجوية. 👉 ابحث عن المقال كاملاً: https://c-de.co/JVGKT    Facebook",
+      "summary": "وأعلن الجيش الكويتي عن هجوم صاروخي وطائرات مسيرة يوم الثلاثاء. تزعم إيران أنها ضربت نظام دفاع باتريوت الأمريكي في قاعدة علي السالم الجوية. 👉 ابحث عن المقال كاملاً: https://c-de.co/JVGKT    Facebook",
+      "original_title": "L’armée koweïtienne a signalé mardi une attaque de missiles et de drones. L’Iran affirme avoir frappé un système américain de défense Patriot sur la base aérienne d’Ali Al-Salem.\n\n👉 Retrouvez l'article complet : https://c-de.co/JVGKT - Facebook",
+      "original_description": "L’armée koweïtienne a signalé mardi une attaque de missiles et de drones. L’Iran affirme avoir frappé un système américain de défense Patriot sur la base aérienne d’Ali Al-Salem. 👉 Retrouvez l'article complet : https://c-de.co/JVGKT &nbsp;&nbsp; Facebook",
+      "url": "https://www.facebook.com/blickfr/photos/larm%C3%A9e-kowe%C3%AFtienne-a-signal%C3%A9-mardi-une-attaque-de-missiles-et-de-drones-liran-af/1552724603579460",
+      "source": "Facebook",
+      "published": "Tue, 22 Dec 2026 08:00:34 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -276,6 +744,18 @@
       "published": "Tue, 22 Dec 2026 09:44:20 +0200",
       "category": "rest",
       "region": "world"
+    },
+    {
+      "title": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة - الشرق الأوسط",
+      "description": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة &nbsp;&nbsp; الشرق الأوسط",
+      "summary": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة &nbsp;&nbsp; الشرق الأوسط",
+      "original_title": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة - الشرق الأوسط",
+      "original_description": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة &nbsp;&nbsp; الشرق الأوسط",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5305776-%D9%81%D8%B1%D9%82-%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AA%D9%83%D8%A7%D9%81%D8%AD-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B5%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9",
+      "source": "الشرق الأوسط",
+      "published": "Tue, 22 Dec 2026 07:43:27 GMT",
+      "category": "north",
+      "region": "africa"
     },
     {
       "title": "صدام حفتر يعين قائدا عسكريا جديدا لشرق ليبيا خلفا لوالده - أري نيوز",
@@ -339,10 +819,10 @@
     },
     {
       "title": "أمين المجلس الأعلى للأمن القومي الإيراني يتوعد بالرد على \"الاغتيالات\": ينتظرهم انتقام موجع",
-      "description": "توعد أمين المجلس الأعلى للأمن القومي محسن رضائي أعداء الجمهورية الإسلامية بالرد على الاغتيالات، وذلك عقب مقتل ثلاثة إيرانيين في ضربة بطائرة مسيّرة في جنوب العراق الاثنين، ومقتل شخصين في تفجير سيارة قرب طهران الأحد.وكتب رضائي على إكس أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان الم… — تغطية من 5 مصادر: العربي الجديد، النهار، سكاي نيوز عربية، سي إن إن بالعربية، هسبريس.",
-      "summary": "توعد أمين المجلس الأعلى للأمن القومي محسن رضائي أعداء الجمهورية الإسلامية بالرد على الاغتيالات، وذلك عقب مقتل ثلاثة إيرانيين في ضربة بطائرة مسيّرة في جنوب العراق الاثنين، ومقتل شخصين في تفجير سيارة قرب طهران الأحد.وكتب رضائي على إكس أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان الم… — تغطية من 5 مصادر: العربي الجديد، النهار، سكاي نيوز عربية، سي إن إن بالعربية، هسبريس.",
+      "description": "توعد أمين المجلس الأعلى للأمن القومي محسن رضائي أعداء الجمهورية الإسلامية بالرد على الاغتيالات، وذلك عقب مقتل ثلاثة إيرانيين في ضربة بطائرة مسيّرة في جنوب العراق الاثنين، ومقتل شخصين في تفجير سيارة قرب طهران الأحد.وكتب رضائي على إكس أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان الم… — تغطية من 7 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار، سكاي نيوز عربية، سي إن إن بالعربية وغيرها.",
+      "summary": "توعد أمين المجلس الأعلى للأمن القومي محسن رضائي أعداء الجمهورية الإسلامية بالرد على الاغتيالات، وذلك عقب مقتل ثلاثة إيرانيين في ضربة بطائرة مسيّرة في جنوب العراق الاثنين، ومقتل شخصين في تفجير سيارة قرب طهران الأحد.وكتب رضائي على إكس أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان الم… — تغطية من 7 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار، سكاي نيوز عربية، سي إن إن بالعربية وغيرها.",
       "original_title": "أمين المجلس الأعلى للأمن القومي الإيراني يتوعد بالرد على \"الاغتيالات\": ينتظرهم انتقام موجع",
-      "original_description": "توعد أمين المجلس الأعلى للأمن القومي محسن رضائي أعداء الجمهورية الإسلامية بالرد على الاغتيالات، وذلك عقب مقتل ثلاثة إيرانيين في ضربة بطائرة مسيّرة في جنوب العراق الاثنين، ومقتل شخصين في تفجير سيارة قرب طهران الأحد.وكتب رضائي على إكس أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان الم… — تغطية من 5 مصادر: العربي الجديد، النهار، سكاي نيوز عربية، سي إن إن بالعربية، هسبريس.",
+      "original_description": "توعد أمين المجلس الأعلى للأمن القومي محسن رضائي أعداء الجمهورية الإسلامية بالرد على الاغتيالات، وذلك عقب مقتل ثلاثة إيرانيين في ضربة بطائرة مسيّرة في جنوب العراق الاثنين، ومقتل شخصين في تفجير سيارة قرب طهران الأحد.وكتب رضائي على إكس أعداء الأمة الإيرانية العظيمة الذين تلقوا هزيمة ساحقة في ميدان الم… — تغطية من 7 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار، سكاي نيوز عربية، سي إن إن بالعربية وغيرها.",
       "url": "https://alikhbariya.net/stories/60189ebe-796a-4c0c-8aac-8ace7c89398c/%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%86%D8%AA%D8%B8%D8%B1%D9%87%D9%85",
       "source": "alikhbariya.net",
       "published": "Tue, 22 Dec 2026 07:25:00 GMT",
@@ -372,6 +852,30 @@
       "published": "Tue, 22 Dec 2026 07:21:28 GMT",
       "category": "sahel",
       "region": "africa"
+    },
+    {
+      "title": "موزمبيق: الإرهابيون يهاجمون منطقة نيبيب في نياسا مرة أخرى - نادي موزمبيق",
+      "description": "موزمبيق: الإرهابيون يهاجمون منطقة نيبيب في نياسا مرة أخرى    نادي موزمبيق",
+      "summary": "موزمبيق: الإرهابيون يهاجمون منطقة نيبيب في نياسا مرة أخرى    نادي موزمبيق",
+      "original_title": "Mozambique: Terrorists attack Nipepe district in Niassa again - Club of Mozambique",
+      "original_description": "Mozambique: Terrorists attack Nipepe district in Niassa again &nbsp;&nbsp; Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-terrorists-attack-nipepe-district-in-niassa-again",
+      "source": "Club of Mozambique",
+      "published": "Tue, 22 Dec 2026 07:20:51 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "أمريكا توافق على صفقة محتملة لبيع السعودية نظام اتصالات وإنذار من الصواريخ",
+      "description": "وافقت الخارجية الأمريكية على بيع أنظمة تحذير من الصواريخ الباليستية وأقمار صناعية للسعودية بقيمة 12 مليار دولار.",
+      "summary": "وافقت الخارجية الأمريكية على بيع أنظمة تحذير من الصواريخ الباليستية وأقمار صناعية للسعودية بقيمة 12 مليار دولار.",
+      "original_title": "أمريكا توافق على صفقة محتملة لبيع السعودية نظام اتصالات وإنذار من الصواريخ",
+      "original_description": "وافقت الخارجية الأمريكية على بيع أنظمة تحذير من الصواريخ الباليستية وأقمار صناعية للسعودية بقيمة 12 مليار دولار.",
+      "url": "https://www.aljazeera.net/news/2026/12/22/%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7-%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d8%b9%d9%84%d9%89-%d8%b5%d9%81%d9%82%d8%a9-%d8%a3%d8%b3%d9%84%d8%ad%d8%a9-%d8%a8%d9%8012-%d9%85%d9%84%d9%8a%d8%a7%d8%b1?traffic_source=rss",
+      "source": "aljazeera.net",
+      "published": "Tue, 22 Dec 2026 10:19:39 +0300",
+      "category": "rest",
+      "region": "world"
     },
     {
       "title": "وسط التخطيط لعملية محتملة.. الجيش الأمريكي يجري تدريبات بالقرب من كوبا",
@@ -418,6 +922,18 @@
       "url": "https://alikhbariya.net/stories/f73493f4-de9f-41f3-8004-ea90e7a21b15/%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%A8%D9%82-%D9%87%D8%AC%D9%88%D9%85-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D9%8A%D8%B9%D8%B7%D9%8A-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A%D8%A9-%D8%B0%D8%B1%D9%8A%D8%B9%D8%A9-%D9%84%D9%84%D8%AA%D9%85%D8%B3%D9%83-%D8%A8%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD",
       "source": "الجزيرة نت",
       "published": "Tue, 22 Dec 2026 07:00:38 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "وسط اتهامات أمريكية.. روسيا تنفي تورط استخباراتها في انفجار مصنع ذخائر صربي",
+      "description": "نفى الكرملين اتهامات أمريكية بتورط استخباراته في انفجار مصنع ذخائر بصربيا أودى بحياة 16 شخصًا، بينما طالب وزير روسي بالمشاركة في التحقيقات.",
+      "summary": "نفى الكرملين اتهامات أمريكية بتورط استخباراته في انفجار مصنع ذخائر بصربيا أودى بحياة 16 شخصًا، بينما طالب وزير روسي بالمشاركة في التحقيقات.",
+      "original_title": "وسط اتهامات أمريكية.. روسيا تنفي تورط استخباراتها في انفجار مصنع ذخائر صربي",
+      "original_description": "نفى الكرملين اتهامات أمريكية بتورط استخباراته في انفجار مصنع ذخائر بصربيا أودى بحياة 16 شخصًا، بينما طالب وزير روسي بالمشاركة في التحقيقات.",
+      "url": "https://www.aljazeera.net/news/2026/12/22/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d9%83%d8%b1%d9%85%d9%84%d9%8a%d9%86-%d9%86%d9%86%d9%81%d9%8a-%d8%a8%d8%b4%d8%af%d8%a9-%d8%aa%d9%88%d8%b1%d8%b7-%d8%b1%d9%88%d8%b3%d9%8a%d8%a7-%d9%81%d9%8a?traffic_source=rss",
+      "source": "aljazeera.net",
+      "published": "Tue, 22 Dec 2026 09:50:36 +0300",
       "category": "rest",
       "region": "world"
     },
@@ -525,7 +1041,7 @@
       "original_description": "صدام حفتر على رأس الجيش.. هل تتغير معادلة السلطة في ليبيا؟ &nbsp;&nbsp; سكاي نيوز عربية",
       "url": "https://www.skynewsarabia.com/middle-east/1912762-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AA%D8%AA%D8%BA%D9%8A%D8%B1-%D9%85%D8%B9%D8%A7%D8%AF%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A9-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7",
       "source": "سكاي نيوز عربية",
-      "published": "Tue, 22 Dec 2026 06:13:40 GMT",
+      "published": "Tue, 22 Dec 2026 06:14:18 GMT",
       "category": "north",
       "region": "africa"
     },
@@ -540,6 +1056,30 @@
       "published": "Tue, 22 Dec 2026 06:00:36 GMT",
       "category": "international",
       "region": "world"
+    },
+    {
+      "title": "صحة غزة: 21 وفاة بالبرد و1800 شهيد منذ وقف إطلاق النار",
+      "description": "حذر مدير عام صحة غزة منير البرش من تصعيد إسرائيلي وتفاقم الكارثة جراء المنخفض الجوي، مسجلا 21 وفاة بالبرد و1800 شهيد منذ وقف إطلاق النار، وسط تلوث المياه وفقدان أكثر من نصف الأدوية والمستلزمات الطبية.",
+      "summary": "حذر مدير عام صحة غزة منير البرش من تصعيد إسرائيلي وتفاقم الكارثة جراء المنخفض الجوي، مسجلا 21 وفاة بالبرد و1800 شهيد منذ وقف إطلاق النار، وسط تلوث المياه وفقدان أكثر من نصف الأدوية والمستلزمات الطبية.",
+      "original_title": "صحة غزة: 21 وفاة بالبرد و1800 شهيد منذ وقف إطلاق النار",
+      "original_description": "حذر مدير عام صحة غزة منير البرش من تصعيد إسرائيلي وتفاقم الكارثة جراء المنخفض الجوي، مسجلا 21 وفاة بالبرد و1800 شهيد منذ وقف إطلاق النار، وسط تلوث المياه وفقدان أكثر من نصف الأدوية والمستلزمات الطبية.",
+      "url": "https://www.aljazeera.net/news/2026/12/22/%d8%b5%d8%ad%d8%a9-%d8%ba%d8%b2%d8%a9-21-%d9%88%d9%81%d8%a7%d8%a9-%d8%a8%d8%a7%d9%84%d8%a8%d8%b1%d8%af-%d9%881800-%d8%b4%d9%87%d9%8a%d8%af-%d9%85%d9%86%d8%b0-%d9%88%d9%82%d9%81?traffic_source=rss",
+      "source": "aljazeera.net",
+      "published": "Tue, 22 Dec 2026 08:57:48 +0300",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "ترحيل اللاجئين الصوماليين من أمريكا.. إجراءات أمنية أم عقاب جماعي؟",
+      "description": "تواجه خطة واشنطن لترحيل آلاف الصوماليين اعتراضات قانونية وإنسانية، وسط تحذيرات من التمييز والعقاب الجماعي وإعادة لاجئين إلى بلد لا تزال أوضاعه الأمنية مضطربة.",
+      "summary": "تواجه خطة واشنطن لترحيل آلاف الصوماليين اعتراضات قانونية وإنسانية، وسط تحذيرات من التمييز والعقاب الجماعي وإعادة لاجئين إلى بلد لا تزال أوضاعه الأمنية مضطربة.",
+      "original_title": "ترحيل اللاجئين الصوماليين من أمريكا.. إجراءات أمنية أم عقاب جماعي؟",
+      "original_description": "تواجه خطة واشنطن لترحيل آلاف الصوماليين اعتراضات قانونية وإنسانية، وسط تحذيرات من التمييز والعقاب الجماعي وإعادة لاجئين إلى بلد لا تزال أوضاعه الأمنية مضطربة.",
+      "url": "https://www.aljazeera.net/politics/2026/12/22/%d8%aa%d8%b1%d8%ad%d9%8a%d9%84-%d8%a7%d9%84%d9%84%d8%a7%d8%ac%d8%a6%d9%8a%d9%86-%d8%a7%d9%84%d8%b5%d9%88%d9%85%d8%a7%d9%84%d9%8a%d9%8a%d9%86-%d9%85%d9%86-%d8%a3%d9%85%d8%b1%d9%8a%d9%83%d8%a7?traffic_source=rss",
+      "source": "aljazeera.net",
+      "published": "Tue, 22 Dec 2026 08:55:15 +0300",
+      "category": "sahel",
+      "region": "africa"
     },
     {
       "title": "تعمل العديد من الدول الأوروبية على تقويض أي اتفاق بين الناتو وروسيا بشأن الأمن القاري",
@@ -579,8 +1119,8 @@
     },
     {
       "title": "مسلحون يهاجمون مواقع أمنية ومكاتب حكومية في أقصى الجنوب - بانكوك بوست",
-      "description": "مسلحون يهاجمون مراكز أمنية ومكاتب حكومية في أقصى الجنوب    بانكوك بوست",
-      "summary": "مسلحون يهاجمون مراكز أمنية ومكاتب حكومية في أقصى الجنوب    بانكوك بوست",
+      "description": "مسلحون يهاجمون مواقع أمنية ومكاتب حكومية في أقصى الجنوب    بانكوك بوست",
+      "summary": "مسلحون يهاجمون مواقع أمنية ومكاتب حكومية في أقصى الجنوب    بانكوك بوست",
       "original_title": "Gunmen attack security posts, govt offices across far South - Bangkok Post",
       "original_description": "Gunmen attack security posts, govt offices across far South &nbsp;&nbsp; Bangkok Post",
       "url": "https://www.bangkokpost.com/thailand/general/3376846/gunmen-attack-security-posts-govt-offices-across-far-south",
@@ -831,10 +1371,10 @@
     },
     {
       "title": "أمريكا توافق على بيع محتمل لنظام إنذار من الصواريخ واتصالات للسعودية",
-      "description": "واشنطن: قالت وزارة الخارجية الأمريكية أمس الإثنين إنها وافقت على صفقة محتملة لبيع نظام للتحذير من الصواريخ الباليستية والاتصالات عبر الأقمار ‌الصناعية والمعدات ذات الصلة إلى السعودية بقيمة 12 مليار دولار، في ظل احتدام القتال بين المملكة والحوثيين في اليمن المتحالفين مع إيران. ويشنّ الحوثيون هجمات ع… — تغطية من 5 مصادر: العربي الجديد، القدس العربي، النهار، سي إن إن بالعربية، فرانس 24 عربي.",
-      "summary": "واشنطن: قالت وزارة الخارجية الأمريكية أمس الإثنين إنها وافقت على صفقة محتملة لبيع نظام للتحذير من الصواريخ الباليستية والاتصالات عبر الأقمار ‌الصناعية والمعدات ذات الصلة إلى السعودية بقيمة 12 مليار دولار، في ظل احتدام القتال بين المملكة والحوثيين في اليمن المتحالفين مع إيران. ويشنّ الحوثيون هجمات ع… — تغطية من 5 مصادر: العربي الجديد، القدس العربي، النهار، سي إن إن بالعربية، فرانس 24 عربي.",
+      "description": "واشنطن: قالت وزارة الخارجية الأمريكية أمس الإثنين إنها وافقت على صفقة محتملة لبيع نظام للتحذير من الصواريخ الباليستية والاتصالات عبر الأقمار ‌الصناعية والمعدات ذات الصلة إلى السعودية بقيمة 12 مليار دولار، في ظل احتدام القتال بين المملكة والحوثيين في اليمن المتحالفين مع إيران. ويشنّ الحوثيون هجمات ع… — تغطية من 7 مصادر: الجزيرة نت، الشرق الأوسط، العربي الجديد، القدس العربي، النهار، سي إن إن بالعربية وغيرها.",
+      "summary": "واشنطن: قالت وزارة الخارجية الأمريكية أمس الإثنين إنها وافقت على صفقة محتملة لبيع نظام للتحذير من الصواريخ الباليستية والاتصالات عبر الأقمار ‌الصناعية والمعدات ذات الصلة إلى السعودية بقيمة 12 مليار دولار، في ظل احتدام القتال بين المملكة والحوثيين في اليمن المتحالفين مع إيران. ويشنّ الحوثيون هجمات ع… — تغطية من 7 مصادر: الجزيرة نت، الشرق الأوسط، العربي الجديد، القدس العربي، النهار، سي إن إن بالعربية وغيرها.",
       "original_title": "أمريكا توافق على بيع محتمل لنظام إنذار من الصواريخ واتصالات للسعودية",
-      "original_description": "واشنطن: قالت وزارة الخارجية الأمريكية أمس الإثنين إنها وافقت على صفقة محتملة لبيع نظام للتحذير من الصواريخ الباليستية والاتصالات عبر الأقمار ‌الصناعية والمعدات ذات الصلة إلى السعودية بقيمة 12 مليار دولار، في ظل احتدام القتال بين المملكة والحوثيين في اليمن المتحالفين مع إيران. ويشنّ الحوثيون هجمات ع… — تغطية من 5 مصادر: العربي الجديد، القدس العربي، النهار، سي إن إن بالعربية، فرانس 24 عربي.",
+      "original_description": "واشنطن: قالت وزارة الخارجية الأمريكية أمس الإثنين إنها وافقت على صفقة محتملة لبيع نظام للتحذير من الصواريخ الباليستية والاتصالات عبر الأقمار ‌الصناعية والمعدات ذات الصلة إلى السعودية بقيمة 12 مليار دولار، في ظل احتدام القتال بين المملكة والحوثيين في اليمن المتحالفين مع إيران. ويشنّ الحوثيون هجمات ع… — تغطية من 7 مصادر: الجزيرة نت، الشرق الأوسط، العربي الجديد، القدس العربي، النهار، سي إن إن بالعربية وغيرها.",
       "url": "https://alikhbariya.net/stories/6baaaee3-a325-4e30-8241-1dcf151ac3fe/%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%A8%D9%8A%D8%B9-%D9%85%D8%AD%D8%AA%D9%85%D9%84-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D9%86%D8%B0%D8%A7%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%88%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%84%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9",
       "source": "alikhbariya.net",
       "published": "Tue, 22 Dec 2026 01:30:07 GMT",
@@ -1094,21 +1634,9 @@
       "region": "world"
     },
     {
-      "title": "الأردن يعدم ثلاثة رجال قتلوا 10 في هجوم على الكنيسة الأرثوذكسية اليونانية، وهو الهجوم الأكثر دموية منذ عقود - كريستيان بوست",
-      "description": "الأردن يشنق 3 رجال قتلوا 10 في هجوم على الكنيسة الأرثوذكسية اليونانية، وهو الأكثر دموية منذ عقود    كريستيان بوست",
-      "summary": "الأردن يشنق 3 رجال قتلوا 10 في هجوم على الكنيسة الأرثوذكسية اليونانية، وهو الأكثر دموية منذ عقود    كريستيان بوست",
-      "original_title": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack, deadliest in decades - Christian Post",
-      "original_description": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack, deadliest in decades &nbsp;&nbsp; Christian Post",
-      "url": "https://www.christianpost.com/news/jordan-hangs-3-men-who-killed-10-in-greek-orthodox-church-attack.html",
-      "source": "Christian Post",
-      "published": "Mon, 21 Dec 2026 23:05:38 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
       "title": "عاجل: تطويق القصر الوطني للرئيس تشيسيكيدي وسط هجوم مسلح في كينشاسا - دبلوماسي UG",
-      "description": "عاجل: تم تطويق القصر الوطني للرئيس تشيسكيدي وسط هجوم مسلح في كينشاسا    دبلوماسي UG",
-      "summary": "عاجل: تم تطويق القصر الوطني للرئيس تشيسكيدي وسط هجوم مسلح في كينشاسا    دبلوماسي UG",
+      "description": "عاجل: تم تطويق القصر الوطني للرئيس تشيسيكيدي وسط هجوم مسلح في كينشاسا    دبلوماسي UG",
+      "summary": "عاجل: تم تطويق القصر الوطني للرئيس تشيسيكيدي وسط هجوم مسلح في كينشاسا    دبلوماسي UG",
       "original_title": "BREAKING: President Tshisekedi's National Palace Cordoned Off Amid Armed Attack in Kinshasa - UG Diplomat",
       "original_description": "BREAKING: President Tshisekedi's National Palace Cordoned Off Amid Armed Attack in Kinshasa &nbsp;&nbsp; UG Diplomat",
       "url": "https://ugdiplomat.com/breaking-president-tshisekedis-national-palace-cordoned-off-amid-armed-attack-in-kinshasa/bpage/270?amp=1",
@@ -1738,6 +2266,18 @@
       "url": "https://alikhbariya.net/stories/030b590b-00c9-4510-b740-aba1182619e4/%D8%A7%D9%84%D8%B9%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%87%D9%84-%D8%B9%D8%A7%D8%AF%D8%AA-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D9%8A%D9%86-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7",
       "source": "العربية",
       "published": "Mon, 21 Dec 2026 20:42:26 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "غضب بسبب رفض كندا تسليم منفذ الهجوم على الكنيس اليهودي في باريس - ديلي ميل",
+      "description": "غضب بسبب رفض كندا تسليم مفجر الكنيس اليهودي في باريس    ديلي ميل",
+      "summary": "غضب بسبب رفض كندا تسليم مفجر الكنيس اليهودي في باريس    ديلي ميل",
+      "original_title": "Outrage as Canada refuses to extradite Paris synagogue bomber - Daily Mail",
+      "original_description": "Outrage as Canada refuses to extradite Paris synagogue bomber &nbsp;&nbsp; Daily Mail",
+      "url": "https://www.dailymail.com/news/article-16386165/Canada-refuses-extradition-Paris-synagogue-bomber.html",
+      "source": "Daily Mail",
+      "published": "Mon, 21 Dec 2026 20:39:36 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -2558,6 +3098,18 @@
       "region": "world"
     },
     {
+      "title": "من هو صدام حفتر؟ خمس حقائق عن القائد العسكري الجديد في ليبيا - الدبلوماسية الحديثة",
+      "description": "من هو صدام حفتر؟ خمس حقائق عن القائد العسكري الجديد لليبيا    الدبلوماسية الحديثة",
+      "summary": "من هو صدام حفتر؟ خمس حقائق عن القائد العسكري الجديد لليبيا    الدبلوماسية الحديثة",
+      "original_title": "Who Is Saddam Haftar? Five Facts About Libya’s New Military Chief - Modern Diplomacy",
+      "original_description": "Who Is Saddam Haftar? Five Facts About Libya’s New Military Chief &nbsp;&nbsp; Modern Diplomacy",
+      "url": "https://moderndiplomacy.eu/2026/12/21/who-is-saddam-haftar-five-facts-about-libyas-new-military-chief",
+      "source": "Modern Diplomacy",
+      "published": "Mon, 21 Dec 2026 18:02:07 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
       "title": "المديرية العامة للأمن العام تحبط هجوماً: استهداف شخصيات سياسية ومظاريف الريسين و\"عدمية عنيفة\".. ما نعرفه عن التحقيق - Midi Libre",
       "description": "إحباط هجوم من قبل المديرية العامة للأمن العام: استهداف شخصيات سياسية ومظاريف الريسين و\"العدمية العنيفة\"... ما نعرفه عن التحقيق Midi Libre",
       "summary": "إحباط هجوم من قبل المديرية العامة للأمن العام: استهداف شخصيات سياسية ومظاريف الريسين و\"العدمية العنيفة\"... ما نعرفه عن التحقيق Midi Libre",
@@ -2568,18 +3120,6 @@
       "published": "Mon, 21 Dec 2026 18:01:00 GMT",
       "category": "rest",
       "region": "world"
-    },
-    {
-      "title": "من هو صدام حفتر؟ خمس حقائق عن القائد العسكري الجديد في ليبيا - الدبلوماسية الحديثة",
-      "description": "من هو صدام حفتر؟ خمس حقائق عن القائد العسكري الجديد لليبيا    الدبلوماسية الحديثة",
-      "summary": "من هو صدام حفتر؟ خمس حقائق عن القائد العسكري الجديد لليبيا    الدبلوماسية الحديثة",
-      "original_title": "Who Is Saddam Haftar? Five Facts About Libya’s New Military Chief - Modern Diplomacy",
-      "original_description": "Who Is Saddam Haftar? Five Facts About Libya’s New Military Chief &nbsp;&nbsp; Modern Diplomacy",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGNGWFlRMnlwVFVqQVh3NS1iSlVtS3hhR2RYd0NyZlpaZlhkc0I4MlJldERlRk0yQk8xRVdTbW02OTVuU0JfNDRQV2V0VWg4VEJwdjRhTjYtcjRGYVBoakJEcEpJNGRDZC1hZ2pBdWpKZFlWMzM4SnFzbEtibG5iVU5WZnJvX1pya3doTV9tWWp4bUZTMjk1LUVZN1RPc3Y0WFpVVA?oc=5",
-      "source": "Modern Diplomacy",
-      "published": "Mon, 21 Dec 2026 18:00:10 GMT",
-      "category": "north",
-      "region": "africa"
     },
     {
       "title": "4 قتلى أغلبهم إيرانيون في هجوم جنوبي العراق.. وحديث عن ضربة أميركية",
@@ -3770,6 +4310,18 @@
       "region": "world"
     },
     {
+      "title": "L'Algérie réceptionne 6 ressortissants chinois enlevés depuis plus d’un an par un groupe terroriste armé au Mali - وكالة الأنباء الجزائرية",
+      "description": "L'Algérie réceptionne 6 ressortissants chinois enlevés depuis plus d’un an par un groupe terroriste armé au Mali &nbsp;&nbsp; وكالة الأنباء الجزائرية",
+      "summary": "L'Algérie réceptionne 6 ressortissants chinois enlevés depuis plus d’un an par un groupe terroriste armé au Mali &nbsp;&nbsp; وكالة الأنباء الجزائرية",
+      "original_title": "L'Algérie réceptionne 6 ressortissants chinois enlevés depuis plus d’un an par un groupe terroriste armé au Mali - وكالة الأنباء الجزائرية",
+      "original_description": "L'Algérie réceptionne 6 ressortissants chinois enlevés depuis plus d’un an par un groupe terroriste armé au Mali &nbsp;&nbsp; وكالة الأنباء الجزائرية",
+      "url": "https://www.aps.dz/fr/algerie/actualite-nationale/mxxdm7x0-l-algerie-receptionne-6-ressortissants-chinois-enleves-depuis-plus-d-un-an-par-un-groupe-terroriste-arme-au-mali",
+      "source": "وكالة الأنباء الجزائرية",
+      "published": "Mon, 21 Dec 2026 14:37:00 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
       "title": "اختيار نجل المشير حفتر لتولي قيادة الجيش الوطني الليبي - فرانس 24",
       "description": "اختيار نجل المشير حفتر لتولي قيادة الجيش الوطني الليبي   فرانس 24",
       "summary": "اختيار نجل المشير حفتر لتولي قيادة الجيش الوطني الليبي   فرانس 24",
@@ -4125,6 +4677,18 @@
       "original_description": "Saddam Haftar to take over from his father as Libya's eastern military chief, lawmakers and local media say &nbsp;&nbsp; Hilton Head Island Packet",
       "url": "https://www.islandpacket.com/news/nation-world/world/article318662359.html",
       "source": "Hilton Head Island Packet",
+      "published": "Mon, 21 Dec 2026 13:52:09 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "يقول المشرعون ووسائل الإعلام المحلية إن صدام حفتر سيتولى منصب القائد العسكري لشرق ليبيا خلفًا لوالده - Raleigh News & Observer",
+      "description": "صدام حفتر سيتولى منصب القائد العسكري لشرق ليبيا خلفا لوالده، حسبما يقول المشرعون ووسائل الإعلام المحلية    Raleigh News & Observer",
+      "summary": "صدام حفتر سيتولى منصب القائد العسكري لشرق ليبيا خلفا لوالده، حسبما يقول المشرعون ووسائل الإعلام المحلية    Raleigh News & Observer",
+      "original_title": "Saddam Haftar to take over from his father as Libya's eastern military chief, lawmakers and local media say - Raleigh News & Observer",
+      "original_description": "Saddam Haftar to take over from his father as Libya's eastern military chief, lawmakers and local media say &nbsp;&nbsp; Raleigh News & Observer",
+      "url": "https://www.newsobserver.com/news/nation-world/world/article318662359.html",
+      "source": "Raleigh News & Observer",
       "published": "Mon, 21 Dec 2026 13:52:09 GMT",
       "category": "north",
       "region": "africa"
@@ -4694,18 +5258,6 @@
       "region": "africa"
     },
     {
-      "title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
-      "description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "summary": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "original_title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
-      "original_description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5298594-%D9%85%D8%B3%D8%AA%D8%B9%D9%8A%D9%86%D8%A7%D9%8B-%D8%A8%D9%80%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D9%81%D9%88%D8%B0%D9%87-%D8%AC%D9%86%D9%88%D8%A8%D8%A7%D9%8B%D8%9F",
-      "source": "الشرق الأوسط",
-      "published": "Mon, 21 Dec 2026 12:21:27 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
       "title": "تايوان في الخطاب الأمريكي والصحافة الصينية.. قيود الرقائق والدلالات الأمنية",
       "description": "تتباين قراءات الصحف لمستقبل الدعم الأمريكي لتايوان بين توقع التخلي عنها ورصد استمرار دعمها، وسط تصريحات ترمب وتعليق صفقة سلاح ومساع تشريعية لتقييد صادرات الرقائق إلى الصين.",
       "summary": "تتباين قراءات الصحف لمستقبل الدعم الأمريكي لتايوان بين توقع التخلي عنها ورصد استمرار دعمها، وسط تصريحات ترمب وتعليق صفقة سلاح ومساع تشريعية لتقييد صادرات الرقائق إلى الصين.",
@@ -5270,6 +5822,30 @@
       "region": "world"
     },
     {
+      "title": "تفجير لوكربي أعاد تشكيل أمن المطارات وتحقيقات الطيران - Demokratis.co.id",
+      "description": "تفجير لوكربي أعاد تشكيل أمن المطارات وتحقيقات الطيران    Demokratis.co.id",
+      "summary": "تفجير لوكربي أعاد تشكيل أمن المطارات وتحقيقات الطيران    Demokratis.co.id",
+      "original_title": "Lockerbie Bombing Reshaped Airport Security and Aviation Investigations - Demokratis.co.id",
+      "original_description": "Lockerbie Bombing Reshaped Airport Security and Aviation Investigations &nbsp;&nbsp; Demokratis.co.id",
+      "url": "https://demokratis.co.id/en/lockerbie-bombing-aviation-security",
+      "source": "Demokratis.co.id",
+      "published": "Mon, 21 Dec 2026 10:13:48 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "تفجير لوكربي أعاد تشكيل أمن المطارات العالمية - BeritaJejaring.co.id",
+      "description": "تفجير لوكربي أعاد تشكيل أمن المطارات العالمية    BeritaJejaring.co.id",
+      "summary": "تفجير لوكربي أعاد تشكيل أمن المطارات العالمية    BeritaJejaring.co.id",
+      "original_title": "Lockerbie Bombing Reshaped Global Airport Security - BeritaJejaring.co.id",
+      "original_description": "Lockerbie Bombing Reshaped Global Airport Security &nbsp;&nbsp; BeritaJejaring.co.id",
+      "url": "https://beritajejaring.co.id/en/lockerbie-bombing-aviation-security",
+      "source": "BeritaJejaring.co.id",
+      "published": "Mon, 21 Dec 2026 10:07:55 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "المغرب قد يطلب 40 طائرة عسكرية من كوريا الجنوبية بحوالي 25 مليار درهم - بلادي نت",
       "description": "المغرب قد يطلب 40 طائرة عسكرية من كوريا الجنوبية بحوالي 25 مليار درهم    Bladi.net",
       "summary": "المغرب قد يطلب 40 طائرة عسكرية من كوريا الجنوبية بحوالي 25 مليار درهم    Bladi.net",
@@ -5319,8 +5895,8 @@
     },
     {
       "title": "إحباط خطة هجوم إرهابي: \"دموع التمساح للسيد ميلينشون لن تحرك أحدا\"، كما يقول نائب حزب الجبهة الوطنية جوليان أودول - franceinfo",
-      "description": "إحباط خطة هجوم إرهابي: \"دموع السيد ميلينشون لن تحرك أحداً\"، كما يقول نائب حزب الجبهة الوطنية جوليان أودول    franceinfo",
-      "summary": "إحباط خطة هجوم إرهابي: \"دموع السيد ميلينشون لن تحرك أحداً\"، كما يقول نائب حزب الجبهة الوطنية جوليان أودول    franceinfo",
+      "description": "إحباط خطة هجوم إرهابي: \"دموع السيد ميلينشون لن تحرك أحداً\"، كما يقول نائب حزب الجبهة الوطنية جوليان أودول    فرانشيسكو",
+      "summary": "إحباط خطة هجوم إرهابي: \"دموع السيد ميلينشون لن تحرك أحداً\"، كما يقول نائب حزب الجبهة الوطنية جوليان أودول    فرانشيسكو",
       "original_title": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul - franceinfo",
       "original_description": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul &nbsp;&nbsp; franceinfo",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxObzNiSUJjb05UUkhLVDdoTHRqSjFta3RDcVNmcWFmcTlDWGZuMjN3SE9XX1YwUGEzYjVxOHEtU1ZOenFkUGt1RGtMeC1ibkRSU0Q4QVN2V1J6cXVPZ0hKd2hLSld4cE81YjhRZVNhaDdQYUt6Y1o3QlR6SGNFZlFFMDdkWTJnRkRKdkFhTzdURWctRG9yMzRZeC1vSDRIdl9TQW1yWE5lZURUUHBvYWVaelM5VGM5MVcwMUgza0pkenBUMlRpekhUbVVLTTJqZml2b3dySVhjMGVZcGhqZ2s1UGJvLWlUb1I0RFFUa2lSRVh2T29sLXhfOEY5em5JZFJUYlNleVI2V00zZmd3eUNkSTYxVnVzX0JidkdVWUo3RXRvbmhSU1h5Yzh3?oc=5",
@@ -5448,6 +6024,18 @@
       "published": "Mon, 21 Dec 2026 09:15:54 GMT",
       "category": "north",
       "region": "africa"
+    },
+    {
+      "title": "طلاب لوكربي يكرمون 270 ضحية بعد 38 عامًا من التفجير - BeritaJejaring.co.id",
+      "description": "طلاب لوكربي يكرمون 270 ضحية بعد 38 عامًا من التفجير    BeritaJejaring.co.id",
+      "summary": "طلاب لوكربي يكرمون 270 ضحية بعد 38 عامًا من التفجير    BeritaJejaring.co.id",
+      "original_title": "Lockerbie Students Honor 270 Victims 38 Years After Bombing - BeritaJejaring.co.id",
+      "original_description": "Lockerbie Students Honor 270 Victims 38 Years After Bombing &nbsp;&nbsp; BeritaJejaring.co.id",
+      "url": "https://beritajejaring.co.id/en/lockerbie-students-honor-bombing-victims",
+      "source": "BeritaJejaring.co.id",
+      "published": "Mon, 21 Dec 2026 09:14:21 GMT",
+      "category": "rest",
+      "region": "world"
     },
     {
       "title": "ساتيا نادالا من مايكروسوفت يحذر \"ضريبة دائمة\" قد تفرضها معامل الذكاء الاصطناعي على الأمن السيبراني",
@@ -5834,18 +6422,6 @@
       "region": "world"
     },
     {
-      "title": "حراس شخصيون وهواتف حارقة: شركات الدفاع الأوروبية تكثف إجراءاتها الأمنية بسبب التهديد الروسي - رويترز",
-      "description": "الحراس الشخصيون والهواتف الساخنة: شركات الدفاع الأوروبية تكثف إجراءاتها الأمنية بسبب التهديد الروسي    رويترز",
-      "summary": "الحراس الشخصيون والهواتف الساخنة: شركات الدفاع الأوروبية تكثف إجراءاتها الأمنية بسبب التهديد الروسي    رويترز",
-      "original_title": "Bodyguards and burner phones: European defense firms step up security over Russia threat - Reuters",
-      "original_description": "Bodyguards and burner phones: European defense firms step up security over Russia threat &nbsp;&nbsp; Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21",
-      "source": "Reuters",
-      "published": "Mon, 21 Dec 2026 07:27:43 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
       "title": "Huit morts et sept blessés dans une attaque armée dans l’ouest de Colombie - سانا",
       "description": "Huit morts et sept blessés dans une attaque armée dans l’ouest de Colombie &nbsp;&nbsp; سانا",
       "summary": "Huit morts et sept blessés dans une attaque armée dans l’ouest de Colombie &nbsp;&nbsp; سانا",
@@ -5904,6 +6480,18 @@
       "published": "Mon, 21 Dec 2026 07:15:30 GMT",
       "category": "north",
       "region": "africa"
+    },
+    {
+      "title": "حراس شخصيون وهواتف حارقة: شركات الدفاع الأوروبية تكثف إجراءاتها الأمنية بسبب التهديد الروسي - رويترز",
+      "description": "الحراس الشخصيون والهواتف الساخنة: شركات الدفاع الأوروبية تكثف إجراءاتها الأمنية بسبب التهديد الروسي    رويترز",
+      "summary": "الحراس الشخصيون والهواتف الساخنة: شركات الدفاع الأوروبية تكثف إجراءاتها الأمنية بسبب التهديد الروسي    رويترز",
+      "original_title": "Bodyguards and burner phones: European defense firms step up security over Russia threat - Reuters",
+      "original_description": "Bodyguards and burner phones: European defense firms step up security over Russia threat &nbsp;&nbsp; Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/bodyguards-burner-phones-european-defense-firms-step-up-security-over-russia-2026-12-21",
+      "source": "Reuters",
+      "published": "Mon, 21 Dec 2026 07:06:00 GMT",
+      "category": "rest",
+      "region": "world"
     },
     {
       "title": "الهجمات الإلكترونية تعطل الخدمات والمواقع الحكومية في ليبيا - New Age BD",
@@ -6240,6 +6828,18 @@
       "published": "Mon, 21 Dec 2026 05:45:15 GMT",
       "category": "rest",
       "region": "africa"
+    },
+    {
+      "title": "الأردن يعدم ثلاثة رجال قتلوا 10 في هجوم على الكنيسة الأرثوذكسية اليونانية، وهو الهجوم الأكثر دموية منذ عقود - كريستيان بوست",
+      "description": "الأردن يشنق 3 رجال قتلوا 10 في هجوم على الكنيسة الأرثوذكسية اليونانية، وهو الأكثر دموية منذ عقود    كريستيان بوست",
+      "summary": "الأردن يشنق 3 رجال قتلوا 10 في هجوم على الكنيسة الأرثوذكسية اليونانية، وهو الأكثر دموية منذ عقود    كريستيان بوست",
+      "original_title": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack, deadliest in decades - Christian Post",
+      "original_description": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack, deadliest in decades &nbsp;&nbsp; Christian Post",
+      "url": "https://www.christianpost.com/news/jordan-hangs-3-men-who-killed-10-in-greek-orthodox-church-attack.html",
+      "source": "Christian Post",
+      "published": "Mon, 21 Dec 2026 05:44:32 GMT",
+      "category": "rest",
+      "region": "world"
     },
     {
       "title": "روسيا تقول إنها قصفت سفينة تحمل شحنة عسكرية في البحر الأسود",
@@ -7934,6 +8534,18 @@
       "region": "world"
     },
     {
+      "title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
+      "description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "summary": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "original_title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
+      "original_description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5298594-%D9%85%D8%B3%D8%AA%D8%B9%D9%8A%D9%86%D8%A7%D9%8B-%D8%A8%D9%80%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D9%81%D9%88%D8%B0%D9%87-%D8%AC%D9%86%D9%88%D8%A8%D8%A7%D9%8B%D8%9F",
+      "source": "الشرق الأوسط",
+      "published": "Sun, 20 Dec 2026 16:58:45 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "هل يقترب تكليف صدام حفتر قائداً لـ«الجيش الوطني» الليبي؟",
       "description": "ازدادت التوقعات في شرق ليبيا بشأن قرب تنصيب صدام حفتر قائداً عاماً للجيش خلفاً لوالده وسط تحركات سياسية وعسكرية تمهد لهذه الخطوة خلال جلسة برلمانية مرتقبة.",
       "summary": "ازدادت التوقعات في شرق ليبيا بشأن قرب تنصيب صدام حفتر قائداً عاماً للجيش خلفاً لوالده وسط تحركات سياسية وعسكرية تمهد لهذه الخطوة خلال جلسة برلمانية مرتقبة.",
@@ -8343,8 +8955,8 @@
     },
     {
       "title": "الأردن يعدم شقيقين وزوج أخته بسبب الهجوم المميت على الكنيسة - Peoples Gazette Nigeria",
-      "description": "الأردن يعدم شقيقين وزوج أخته بسبب هجوم مميت على الكنيسة    Peoples Gazette Nigeria",
-      "summary": "الأردن يعدم شقيقين وزوج أخته بسبب هجوم مميت على الكنيسة    Peoples Gazette Nigeria",
+      "description": "الأردن يعدم شقيقين وصهره بسبب هجوم مميت على الكنيسة    Peoples Gazette Nigeria",
+      "summary": "الأردن يعدم شقيقين وصهره بسبب هجوم مميت على الكنيسة    Peoples Gazette Nigeria",
       "original_title": "Jordan executes two brothers, brother-in-law over deadly church attack - Peoples Gazette Nigeria",
       "original_description": "Jordan executes two brothers, brother-in-law over deadly church attack &nbsp;&nbsp; Peoples Gazette Nigeria",
       "url": "https://gazettengr.com/jordan-executes-two-brothers-brother-in-law-over-deadly-church-attack",
@@ -8775,8 +9387,8 @@
     },
     {
       "title": "وسائل إعلام رسمية: الأردن يعدم ثلاثة رجال بسبب هجوم مميت على كنيسة - عرب نيوز",
-      "description": "Jordan executes three men over deadly church attack, state media says &nbsp;&nbsp; アラブニュース",
-      "summary": "Jordan executes three men over deadly church attack, state media says &nbsp;&nbsp; アラブニュース",
+      "description": "الأردن يعدم ثلاثة رجال بسبب الهجوم المميت على الكنيسة، حسبما ذكرت وسائل الإعلام الرسمية عرب نيوز",
+      "summary": "الأردن يعدم ثلاثة رجال بسبب الهجوم المميت على الكنيسة، حسبما ذكرت وسائل الإعلام الرسمية عرب نيوز",
       "original_title": "Jordan executes three men over deadly church attack, state media says - アラブニュース",
       "original_description": "Jordan executes three men over deadly church attack, state media says &nbsp;&nbsp; アラブニュース",
       "url": "https://www.arabnews.jp/en/middle-east/jordan-executes-three-men-over-deadly-church-attack-state-media-says-3001987",
@@ -24192,18 +24804,6 @@
       "published": "Thu, 17 Dec 2026 04:44:00 GMT",
       "category": "rest",
       "region": "world"
-    },
-    {
-      "title": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة - الشرق الأوسط",
-      "description": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة &nbsp;&nbsp; الشرق الأوسط",
-      "summary": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة &nbsp;&nbsp; الشرق الأوسط",
-      "original_title": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة - الشرق الأوسط",
-      "original_description": "فرق الإطفاء الليبية تكافح حريق مصفاة الزاوية بعد هجوم بمسيّرة &nbsp;&nbsp; الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5305776-%D9%81%D8%B1%D9%82-%D8%A7%D9%84%D8%A5%D8%B7%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AA%D9%83%D8%A7%D9%81%D8%AD-%D8%AD%D8%B1%D9%8A%D9%82-%D9%85%D8%B5%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D8%A7%D9%88%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D8%A8%D9%85%D8%B3%D9%8A%D9%91%D8%B1%D8%A9",
-      "source": "الشرق الأوسط",
-      "published": "Thu, 17 Dec 2026 04:42:50 GMT",
-      "category": "north",
-      "region": "africa"
     },
     {
       "title": "مجلس الأمن الدولي لا يزال في طريق مسدود بشأن الأمين العام المقبل - DW.com",
