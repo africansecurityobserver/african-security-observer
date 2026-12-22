@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:56:04+01:00",
+  "updated": "2026-12-22T21:01:39+01:00",
   "cards": [
     {
       "id": "a1d9016b06d2",
@@ -372,6 +372,50 @@
       "source_url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
       "source_original_url": "https://www.cfr.org/articles/how-china-obtained-billions-of-dollars-of-export-controlled-ai-chips-and-how-to-stop-it",
       "path": "2026-12/20261216_9ead780dad3d.json"
+    },
+    {
+      "id": "0768b0c8537b",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "source_title": "Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs",
+      "subject": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
+      "date": "2026-12-16",
+      "published": "2026-12-16T08:49+01:00",
+      "region": "قضايا عالمية قد تؤثر في تونس",
+      "summary": "نشرت المعهد الفنلندي للشؤون الدولية (FIIA) يوم 2026-12-16T08:49+01:00 مقالاً بعنوان \"Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs\" تناولت فيه المخاطر البيئية والتهديدات الأمنية الناشئة المرتبطة بانعدام الأمن المائي وتأثيراته على سلاسل توريد أشباه الموصلات، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. أبعاد المخاطر المائية وتأثيراتها العابرة للحدود على الأمن الشامل",
+          "text": "- تشكل المخاطر المرتبطة بالمياه تهديدات متزايدة للأمن الجاهزية والاستعداد، وغالباً ما لا يتم الاعتراف الكافي بتداعياتها العابرة للحدود الوطنية.\n- تتأتى المخاطر المائية من تأثيرات متداخلة من الدرجة الأولى والثانية والثالثة، تبدأ بالأثر المباشر على الإنتاج والبنية التحتية وصولاً للتبعات الجيوسياسية.\n- يسلط الجفاف الذي ضرب توان في عام 2021 الضوء على كيفية تأثير اضطرابات المياه المحلية على أمن التوريد العالمي واستقرار قطاعات الطاقة والاتصالات.\n- تؤدي الضغوط المتزايدة لتغير المناخ والنمو الديموغرافي والأنشطة البشرية إلى تآكل الأمن المائي وصمود النظم البيئية على مستوى العالم بأسره."
+        },
+        {
+          "heading": "2. نقاط الضعف في صناعة أشباه الموصلات واعتمادها الكثيف على الموارد المائية",
+          "text": "- تعتبر صناعة تصنيع أشباه الموصلات شديدة التأثر بنقص المياه نظراً لحاجتها لكميات هائلة من المياه عالية النقاوة لعمليات التبريد والنظافة.\n- تتركز مراحل الإنتاج المختلفة في مناطق محددة مثل تايوان والصين والولايات المتحدة وكوريا الجنوبية، مما يرفع من هشاشة سلاسل التوريد العالمية.\n- تواجه منشآت تصنيع الرقائق الحالية والمستقبلية خطراً حقيقياً حيث تقع نسبة معتبرة منها في مناطق معرضة لمخاطر شح المياه بحلول عامي 2030 و2040.\n- إلى جانب الاستهلاك الكبير للمياه، تنتج عمليات تصنيع أشباه الموصلات كميات ضخمة من مياه الصرف الصحي المحملة بالمواد الكيميائية الخطرة والملوثة."
+        },
+        {
+          "heading": "3. إطار التأثيرات المتتالية للمخاطر المائية من المستوى المحلي إلى العالمي",
+          "text": "- تتمثل تأثيرات الدرجة الأولى في النتائج المباشرة لاضطرابات المياه على البنية التحتية والقدرة الإنتاجية وتكلفة العمليات التشغيلية للمصانع.\n- تظهر تأثيرات الدرجة الثانية محلياً في الدولة المنتجة عبر الضغط على قطاعات الزراعة والطاقة والاتصالات وصنع السياسات العامة والمجتمعات.\n- تتجسد تأثيرات الدرجة الثالثة في انعكاسات عالمية بعيدة المدى تمس السجناء الأمنية والدفاعية والبنية التحتية الرقمية وسلاسل التوريد الدولية.\n- تتسبب اضطرابات المياه في صعوبة إسناد الأضرار اللاحقة إلى جذورها الأصلية مما يعوق فرص اتخاذ تدابير استباقية مبكرة لتنويع قنوات التوريد."
+        },
+        {
+          "heading": "4. استراتيجيات الاستجابة وخيارات السياسات العامة لمواجهة المخاطر المائية",
+          "text": "- تستثمر الحكومات والشركات في موارد مائية بديلة وتقنيات إعادة تدوير المياه وبناء مرافق مخصصة لمعالجة مياه الصرف الصناعي وإعادة استخدامها.\n- تتجه بعض الشركات التكنولوجية الكبرى إلى إعادة تقييم خيارات مواقع التصنيع الخاصة بها من منظور الأمن المائي لتقليل المخاطر الجيوسياسية.\n- تسعى الجهود الدولية لتوسيع القدرات التصنيعية وتقليل الاعتماد الإقليمي المركز بما قد يعيد تشكيل المواقف التفاوضية للدول الكبرى.\n- يتطلب تعزيز الأمن الشامل والصمود الاعتراف بالمياه كعامل خطر استراتيجي وتحسين الرصد العابر للحدود واعتماد مقاربة متعددة المستويات."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تكتسي هذه النشرية أهمية بالغة من زاوية الترابط بين الأمن البيئي والأمن الاقتصادي والتكنولوجي العالمي، غير أن صلتها المباشرة بأمن تونس الاستراتيجي تبدو محدودة بالنظر إلى تركز صناعة أشباه الموصلات ومخاطرها المائية في مناطق آسيوية وغربية محددة مثل تايوان والولايات المتحدة وأوروبا. ورغم أن تونس قد تتأثر غير مباشرة بأي تباطؤ في سلاسل التوريد التكنولوجية العالمية، إلا أن التحديات المائية في تونس ذات طابع إقليمي ومحلي خاص يتطلب مقاربات وطنية ومغاربية في إدارة الندرة المائية بمعزل عن التقاطعات الجيوسياسية المعقدة الخاصة بصناعة الرقائق الإلكترونية."
+        }
+      ],
+      "sources": [
+        {
+          "title": "المعهد الفنلندي للشؤون الدولية (FIIA) — Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct?oc=5&hl=en-US&gl=US&ceid=US:en"
+        }
+      ],
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "source_original_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "path": "2026-12/20261216_0768b0c8537b.json"
     },
     {
       "id": "f61f2f489e77",
@@ -2555,7 +2599,8 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNd0tzVThsY0U1d2ZmbVNSa016Z0k0dW8xbFdvdnkwMzRoZFlYRmNURW94OEJaaUR6QkQ1OWhfZklESFcxSGtQR05lRXhSa2tZMF9YYXdDZHFnMUs0Z1JSZGZSRGtybnNkZkVCRG5uZWk5NWh3cGRHV01yTkFpSTdITWRyVVBGUXpMSjNEa0txbGgySE44X3pWUzFOQnplUdIBowFBVV95cUxNeTVtdHdxem41NW5jd0ZyX0tJQlBGTXltWnk1UFhTeWY2YWNMMFhBZjdsVlBaeXBuVFN6aGQzVGY1UnJ4aC1Xb2loY1JhV3lhbzhROFZHWXV6SmU5VC1oVk9sRnBEb2VMcUVScWw5bkhXWm1wdDlFVXM2N3pmZnJkX0wxNEtGWjdIbTJuR2phVVFMUW9Vc3FFNmlkYXpvZ09HZEU0",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGM0VHFTS3kzSWFuajEybTU2OUtqQWVKY1ZuY1FoSng5Q05SRHAyb2t2SGFxazNyemhLcTJVQl9MMFhnQXVld2U2QVpNaDkyUVUyWm5ZXzhfdGF0Tm1KbENIc3FVYWc2R0kxeTlRLTBXR3F4ZGI1bjIxcmRRZFc4RS1tbkFSMGNEbzM5NUZyTk16T0ZWckRxY2hTbTZJdURoQkRudnlBTkNVSmM",
     "https://issi.org.pk/press-release-in-house-meeting-with-parliamentary-delegation-of-the-tunisia-pakistan-parliamentary-friendship-group",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct"
   ],
   "failed_urls": {
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoLXF5ZjlDQWhEcnRsdG1DQ2VEYjFMbkZyR2MwSXAwQm04dnQtLXA1ZDFxRUY5OVcyb04xRU9mVmZPQ1ZGY0g1a2J4UWxOUm1PU19KclZWWjA2SVFlaDNVV1k0XzE": "2026-11-17T22:19:08+01:00",
@@ -2611,13 +2656,13 @@
     "https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0dVY1ZnekpzbjNfa1Eza21tY2ZyZVVWNGhjVnBMWGtTUWNIazdBWVRlTjMyYl9FTkdlVHozMXRsNl9PQkhYY19CR3YwR0FuOU02VXE3MTJWRWVhTEhVNjFTTUhqUW5UUnh1Y0F2VWxJSjlyOGt2YjI1a1RsaVJSQUZnU2NFNGgyd05RZFdzRjJiR3NCRU1rZUhSa2cwcFZQMEctNGlaNmFXcXBBYnFJMnlEYlVLaVdhMFFZN2E3czVobWhqV1lqMTlBVEVqUTZ5TnVfVGxTRUZ6UE90UTk1MU1wZVNLUTQwMkswMGpUVm50OW1EbDZJeUlRTXJHWXNJRzJPMlpqYmRhczJfQTRFRnhtM1FtRS1FQVpQRktCUVp5U1NWYmdJVWh6QnQzZ2s0TE5QRTA3RWZQZ0VyRHVlcGh2Zmg": "2026-12-14T00:05:43+01:00",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa01Vdy1DelduX2xHWGdTdGZWMHhWbTllUmM1clZRSWJfWlk4Ry1EUURtangyb0ZrWmE4QjYxRnFqN2I4RDA3RFZSU1pIQnJORnhPT1EtWUFHcFpjZXhqeHBXRUhNQktEaTJ4RzZIdGdhbi1pbHNYZzVnaXlmWU92UENRWi1lLVdBekFlN0lvdml5RHlSVHZqSXJBa1hGbUV2NWR2LURUMWRjb05idExVb3hJQmoxZE5mZlc5X2lXOGFsVHBUQ1I5T0tGTHJMajRQcUJmTEVzMmc3RTVJc2szRGJwMA": "2026-12-13T06:22:40+01:00",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTBNSmYzWmpfRGxsSzRzYTFXOVhCSndvLS1NZ0JodS00OWtRQ3RyLU5SWkVrTHBydXJSdDFRbExMaHFfQjgyWnNLcFU4Ykx1SXFSLWVTY28tYVJ1NzR0RzI4a2szNy1DUk5uX2xGYWczeVVBSE1iWGRiS21SWnJoMmUzNmFSd3k0aTJOLWZoRzVyNEhVTk15Yjh2UVk": "2026-12-15T15:49:35+01:00",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-20T23:45:56+01:00",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-22T21:01:21+01:00",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U": "2026-12-22T08:55:58+01:00",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct": "2026-12-20T23:45:48+01:00",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE": "2026-12-21T22:49:39+01:00",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjBKUXdmb05OV1RCT2FVSWRHTTlwVW1FLUstRjVVNTA1RzRmeWlNdFdEVlNtUXQ5TGpxOHNxRVpGQjBfQkJ4RmF0d2RXdkttOUVnWjBFZ000RXVyeFhyQ2RESUlmVWxSYTd2SXJpNEY4bS00SW5wRUtwXzJuaEQ4VldCMm5YendLMVFxeHhSR3VJaWJxX3U5ZUx3bnQ2UUlHOExrUTFJNE0": "2026-12-22T08:55:40+01:00",
     "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini": "2026-12-21T22:49:59+01:00",
     "https://acleddata.com/media-citation/could-sudans-war-spill-wider-conflict-horn-africa-al-jazeera": "2026-12-19T23:30:14+01:00",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPSGNhYTk3ZXdpWk12aXE2MVhrTkxHRmhCand5ekFnQ3FuMThEOXlqdHFRWk1VNXdTTXpPRXFrd0ZEVE1FU2h6SzZEbjgtR2MzSUVvb05iZTFJS3JkLUtPT1JPLURkdjg": "2026-12-19T23:30:23+01:00"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPSGNhYTk3ZXdpWk12aXE2MVhrTkxHRmhCand5ekFnQ3FuMThEOXlqdHFRWk1VNXdTTXpPRXFrd0ZEVE1FU2h6SzZEbjgtR2MzSUVvb05iZTFJS3JkLUtPT1JPLURkdjg": "2026-12-19T23:30:23+01:00",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzBKbE5NaHM4X0lVSFBmNkNkZ3ZUYXVwSlRxWWxZSl9VNkNSWFhaRkl2ZmNRejVlcFJPZkg3TWNIOFEzOWx5RHluS2lTMkFBWXF0cmlHMTlYOVBjNmtPNXhsMzU4Y3pPNV9KaGlLdmxNNks2eGktNU1wU3NGRWs4OEI4T1FMZWVpSWN1VnBNeTBCZ2dJV2NMZk5IV3BSMVZzcWNIekxmekpYdGNvbnFmRGlWZWFTQQ": "2026-12-22T21:00:27+01:00"
   }
 }

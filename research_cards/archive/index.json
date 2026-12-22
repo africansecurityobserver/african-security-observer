@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:56:04+01:00",
+  "updated": "2026-12-22T21:01:39+01:00",
   "years": [
     {
       "year": "2026",
@@ -84,6 +84,16 @@
               "path": "2026-12/20261216_9ead780dad3d.json",
               "center": "مجلس العلاقات الخارجية",
               "source_title": "How China Obtained Export-Controlled AI Chips—and How to Stop It",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-16",
+              "title": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)",
+              "subject": "انعدام الأمن المائي في سلاسل توريد أشباه الموصلات: المخاطر البيئية الخفية، والتهديدات الأمنية الناشئة - المعهد الفنلندي للشؤون الدولية (FIIA)",
+              "path": "2026-12/20261216_0768b0c8537b.json",
+              "center": "المعهد الفنلندي للشؤون الدولية (FIIA)",
+              "source_title": "Water insecurity in semiconductor supply chains: Hidden environmental risks, emerging security threats - FIIA - Finnish Institute of International Affairs",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
