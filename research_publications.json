@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T09:59+01:00",
+  "updated": "2026-12-22T18:59+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 53,
+  "count": 54,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -690,6 +690,20 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "AD1256: الديمقراطية في نيجيريا تواجه أزمة ثقة مع تراجع المعارضة للحكم العسكري - أفرو باروميتر"
+    },
+    {
+      "center": "المكتب الوطني للأبحاث الآسيوية (NBR)",
+      "center_short": "NBR",
+      "title": "The Nigerian Cybersecurity Landscape: Progress, Emerging Threats, and the Way Forward - The National Bureau of Asian Research (NBR)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzBKbE5NaHM4X0lVSFBmNkNkZ3ZUYXVwSlRxWWxZSl9VNkNSWFhaRkl2ZmNRejVlcFJPZkg3TWNIOFEzOWx5RHluS2lTMkFBWXF0cmlHMTlYOVBjNmtPNXhsMzU4Y3pPNV9KaGlLdmxNNks2eGktNU1wU3NGRWs4OEI4T1FMZWVpSWN1VnBNeTBCZ2dJV2NMZk5IV3BSMVZzcWNIekxmekpYdGNvbnFmRGlWZWFTQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-17T09:00+01:00",
+      "date": "2026-12-17",
+      "source": "The National Bureau of Asian Research (NBR)",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzBKbE5NaHM4X0lVSFBmNkNkZ3ZUYXVwSlRxWWxZSl9VNkNSWFhaRkl2ZmNRejVlcFJPZkg3TWNIOFEzOWx5RHluS2lTMkFBWXF0cmlHMTlYOVBjNmtPNXhsMzU4Y3pPNV9KaGlLdmxNNks2eGktNU1wU3NGRWs4OEI4T1FMZWVpSWN1VnBNeTBCZ2dJV2NMZk5IV3BSMVZzcWNIekxmekpYdGNvbnFmRGlWZWFTQQ?oc=5\" target=\"_blank\">The Nigerian Cybersecurity Landscape: Progress, Emerging Threats, and the Way Forward</a> <font color=\"#6f6f6f\">The National Bureau of Asian Research (NBR)</font>",
+      "center_site": "https://nbr.org/",
+      "relevance_tier": 3,
+      "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
+      "title_ar": "مشهد الأمن السيبراني النيجيري: التقدم والتهديدات الناشئة والمسار المستقبلي - المكتب الوطني للبحوث الآسيوية (NBR)"
     },
     {
       "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
