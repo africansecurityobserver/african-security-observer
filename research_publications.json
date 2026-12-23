@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:50+01:00",
+  "updated": "2026-12-23T18:54+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 53,
+  "count": 50,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -1306,48 +1306,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "من ضوابط الحدود إلى مناطق القتال: المخاطر الجديدة للهجرة العالمية للعمالة - معهد بنغلاديش للدراسات المتعلقة بالسلام والأمن | BIPSS"
-    },
-    {
-      "center": "المجلس الأطلسي",
-      "center_short": "Atlantic Council",
-      "title": "What NATO allies can learn from World War II partnerships about defense industrial production - Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEV5aU9jZlVRWVdCYTVGUk9BNzB6cG1iMXNVT01DSUhuNmp1d0otSlVkTC0zMmpoT3BjN2dxR0w1OHY4S1dvMm5aWE9PVkFGR3hyV1lwZlhiVVVrVUZIVGNqNWhGY1h4MGxKdU5UWGsxWXJhdF9DUmlYS1IxMml5VXA0bjRYd2t1S3ZvWmpnRVgwVUNRZ1NwelVpMUN6cHdJMExSb1UwTnVnRkx3V1BQVzVsX1BKc2UzbEU2aDBDWnNOSzVQQTNhME9YRzZFd1NaWVNF?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-23T18:11+01:00",
-      "date": "2026-11-23",
-      "source": "Atlantic Council",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbEV5aU9jZlVRWVdCYTVGUk9BNzB6cG1iMXNVT01DSUhuNmp1d0otSlVkTC0zMmpoT3BjN2dxR0w1OHY4S1dvMm5aWE9PVkFGR3hyV1lwZlhiVVVrVUZIVGNqNWhGY1h4MGxKdU5UWGsxWXJhdF9DUmlYS1IxMml5VXA0bjRYd2t1S3ZvWmpnRVgwVUNRZ1NwelVpMUN6cHdJMExSb1UwTnVnRkx3V1BQVzVsX1BKc2UzbEU2aDBDWnNOSzVQQTNhME9YRzZFd1NaWVNF?oc=5\" target=\"_blank\">What NATO allies can learn from World War II partnerships about defense industrial production</a> <font color=\"#6f6f6f\">Atlantic Council</font>",
-      "center_site": "https://atlanticcouncil.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "ما الذي يمكن أن يتعلمه حلفاء الناتو من شراكات الحرب العالمية الثانية بشأن الإنتاج الصناعي الدفاعي - مجلس الأطلسي"
-    },
-    {
-      "center": "معهد الدراسات الدفاعية والاستراتيجية الهندي (MP-IDSA)",
-      "center_short": "MP-IDSA",
-      "title": "Ebola and Africa’s Health Security: Why Recurrent Outbreaks Remain a Global Concern - MP-IDSA",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3R0WXpNbEFpdE10WElNVUhCQTdYMlVucDlIY014VXh1dFZTM1MxWGpsdnJQT1E0el9MYVJFcWN2VFMwblJvdkRwdmRXcVZNNi1LN0wyUlpkVlluQ0hEN2hKRlNtRDNOUlM5dmNvcHZpOTBfSTNXUTU4QVlhdHpyRFJYbURkN3RJdW9kN2VoTmN0dHU4MUZyclUzY3E3VjJXQTBFbnY3dFZfYlNaSHl0SVduYndVT0tMZkhhNg?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-23T13:03+01:00",
-      "date": "2026-11-23",
-      "source": "MP-IDSA",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQR3R0WXpNbEFpdE10WElNVUhCQTdYMlVucDlIY014VXh1dFZTM1MxWGpsdnJQT1E0el9MYVJFcWN2VFMwblJvdkRwdmRXcVZNNi1LN0wyUlpkVlluQ0hEN2hKRlNtRDNOUlM5dmNvcHZpOTBfSTNXUTU4QVlhdHpyRFJYbURkN3RJdW9kN2VoTmN0dHU4MUZyclUzY3E3VjJXQTBFbnY3dFZfYlNaSHl0SVduYndVT0tMZkhhNg?oc=5\" target=\"_blank\">Ebola and Africa’s Health Security: Why Recurrent Outbreaks Remain a Global Concern</a> <font color=\"#6f6f6f\">MP-IDSA</font>",
-      "center_site": "https://idsa.in/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الإيبولا والأمن الصحي في أفريقيا: لماذا تظل التفشيات المتكررة مصدر قلق عالمي - معهد الدفاع للدراسات التحليلية في نيودلهي"
-    },
-    {
-      "center": "المعهد الملكي إلكانو",
-      "center_short": "Elcano",
-      "title": "A new strategy for another Europe: a Southern European contribution to the European Security Strategy - Real Instituto Elcano",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUQta0tuVDVRUUhVVlhtSWhaeU5MNGROVHc2dDljWm9TQXYtUlVhQk84dk9QT2xxcjVjYmQxY0k1a0pLRUd3eUc0XzFlOTlZRjkwRnBzV1Z2Vy1NUC05NUlZaTJaTEpkY2JzOHJIT3I4Sm9idjV2Qk5oWGRSMnoycVlxbVFKQ2N5TTR5WkY2MkVqYldKUzlTV25heXhKRS1vclZUenhNUkUwWUxSZE1tb244WHlsckZmNG1SVk5vdzZnc3hBaFFFOWVlQWJWOXRYcTBoc0VUb1Y3WFRiOEdUaQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-23T11:42+01:00",
-      "date": "2026-11-23",
-      "source": "Real Instituto Elcano",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUQta0tuVDVRUUhVVlhtSWhaeU5MNGROVHc2dDljWm9TQXYtUlVhQk84dk9QT2xxcjVjYmQxY0k1a0pLRUd3eUc0XzFlOTlZRjkwRnBzV1Z2Vy1NUC05NUlZaTJaTEpkY2JzOHJIT3I4Sm9idjV2Qk5oWGRSMnoycVlxbVFKQ2N5TTR5WkY2MkVqYldKUzlTV25heXhKRS1vclZUenhNUkUwWUxSZE1tb244WHlsckZmNG1SVk5vdzZnc3hBaFFFOWVlQWJWOXRYcTBoc0VUb1Y3WFRiOEdUaQ?oc=5\" target=\"_blank\">A new strategy for another Europe: a Southern European contribution to the European Security Strategy</a> <font color=\"#6f6f6",
-      "center_site": "https://realinstitutoelcano.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "استراتيجية جديدة لأوروبا أخرى: مساهمة جنوب أوروبا في استراتيجية الأمن الأوروبي - معهد إلكانو الملكي"
     }
   ]
 }
