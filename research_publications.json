@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:30+01:00",
+  "updated": "2026-12-23T09:50+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 54,
+  "count": 53,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -1348,20 +1348,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "استراتيجية جديدة لأوروبا أخرى: مساهمة جنوب أوروبا في استراتيجية الأمن الأوروبي - معهد إلكانو الملكي"
-    },
-    {
-      "center": "معهد الدراسات الأمنية والتنمية (ISDP)",
-      "center_short": "ISDP",
-      "title": "ISDP China Center held the Second Hai-EU Webinar on Maritime Green Transition - Institute for Security & Development Policy",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVJYaFdCV1ZJRkhoQWRZd1M3dVM0TENVTWFUb0MtYXl0cjVCRUZyYXpyaE9UTDIxa2VUdkJfb2RYcFJUbVpkM3FYcTB5cU1XNlIydGw5NjhZdmFjX3N3c2xaeWpuYnJGNWwzWTlHTVJqdnB5aGJBZklpTV9VZzE5YzlFaF9jRlkwb3RVT2Z5S1ZmTm05UFVHdnFlNXJ6UHJaMExiSEVB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-23T09:00+01:00",
-      "date": "2026-11-23",
-      "source": "Institute for Security & Development Policy",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOYVJYaFdCV1ZJRkhoQWRZd1M3dVM0TENVTWFUb0MtYXl0cjVCRUZyYXpyaE9UTDIxa2VUdkJfb2RYcFJUbVpkM3FYcTB5cU1XNlIydGw5NjhZdmFjX3N3c2xaeWpuYnJGNWwzWTlHTVJqdnB5aGJBZklpTV9VZzE5YzlFaF9jRlkwb3RVT2Z5S1ZmTm05UFVHdnFlNXJ6UHJaMExiSEVB?oc=5\" target=\"_blank\">ISDP China Center held the Second Hai-EU Webinar on Maritime Green Transition</a> <font color=\"#6f6f6f\">Institute for Security & Development Policy</font>",
-      "center_site": "https://isdp.eu/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "عقد مركز الصين التابع لمعهد سياسة الأمن والتنمية ندوة الويب الثانية حول الانتقال الأخضر البحري - معهد سياسة الأمن والتنمية"
     }
   ]
 }
