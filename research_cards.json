@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:01:39+01:00",
+  "updated": "2026-12-23T08:49:34+01:00",
   "cards": [
     {
       "id": "a1d9016b06d2",
@@ -140,6 +140,50 @@
       "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "source_original_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "path": "2026-12/20261217_878112ca7e24.json"
+    },
+    {
+      "id": "f308b20ee56d",
+      "kind": "research_center",
+      "kind_label": "بطاقة استراتيجية من مراكز البحث",
+      "title": "بين السيادة والتضامن التعاون بين تركيا والاتحاد الأوروبي في مجال الأمن السيبراني في الأوقات المضطربة",
+      "source_title": "Between Sovereignty and Solidarity Türkiye-EU Cybersecurity Cooperation in Turbulent Times",
+      "subject": "بين السيادة والتضامن التعاون بين تركيا والاتحاد الأوروبي في مجال الأمن السيبراني في الأوقات المضطربة",
+      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
+      "date": "2026-12-17",
+      "published": "2026-12-17T15:15+01:00",
+      "region": "قضايا عالمية قد تؤثر في تونس",
+      "summary": "نشرت المعهد الألماني للشؤون الدولية والأمنية يوم 2026-12-17T15:15+01:00 مقالاً بعنوان \"Between Sovereignty and Solidarity Türkiye-EU Cybersecurity Cooperation in Turbulent Times\" تناولت فيه التعاون بين تركيا والاتحاد الأوروبي في مجال الأمن السيبراني وسط التوترات الجيواقتصادية واختلاف الرؤى الرقمية، وفيما يلي أبرز ما جاء في المقال أو التقرير أو البحث:",
+      "sections": [
+        {
+          "heading": "1. طبيعة التهديدات السيبرانية العابرة للحدود والترابط الرقمي",
+          "text": "- تؤدي عملية الرقمنة إلى ربط ليس فقط الشبكات والأنظمة التقنية، بل وأيضاً الدول والمجتمعات من خلال بنيات تحتية رقمية مترابطة وعميقة.\n- تتحول المخاطر وعدم الاستقرار في الفضاء السيبراني نتيجة لهذا الترابط العالي إلى قضايا ذات أبعاد عابرة للحدود الوطنية والجغرافية.\n- تؤثر الرؤى الرقمية المختلفة والمتباينة بشكل مباشر على مستويات وعمق التعاون المستقبلي في ممارسات الأمن السيبراني بين الأطراف.\n- تتطلب البيئة الرقمية الحديثة فهماً دقيقاً لكيفية تطور التهديدات وتأثيراتها المتعددة على الاستقرار الإقليمي والدولي بشكل عام."
+        },
+        {
+          "heading": "2. الرؤى والتوجهات الاستراتيجية الرقمية بين تركيا والاتحاد الأوروبي",
+          "text": "- يصنف المقال الرؤية الرقمية التركية ضمن إطار التوجه التقني المستقل الذي يعتمد على التطوير الذاتي والقدرات التقنية المباشرة.\n- يعرف المقال الرؤية الرقمية للاتحاد الأوروبي بأنها ذات طبيعة تنظيمية معيارية مستقلة تركز على المعايير القانونية والقيم المشتركة.\n- تتجسد الفروقات الجوهرية بين الطرفين في تباين المقاربات والسياسات المتعلقة بمفهوم السيادة الرقمية والتحكم في البيانات.\n- تؤثر التوترات الجيواقتصادية واختلاف القيم السياسية بشكل ملحوظ على مسار العلاقات الثنائية في المجالات التقنية الحساسة."
+        },
+        {
+          "heading": "3. مجالات التعاون العملي المشترك رغم الخلافات القائمة",
+          "text": "- يحدد الفصل ثلاثة مجالات رئيسية يمكن فيها تحقيق تعاون براغماتي فعال رغم وجود اختلافات هيكلية واضحة بين الجانبين.\n- يشمل المجال الأول عملية تجميع وتنسيق الخبرات المشتركة بين الخبراء والمتخصصين في مجالات حماية البنيات التحتية الحساسة.\n- يركز المجال الثاني على دعم الابتكار التكنولوجي المشترك وتطوير الحلول التقنية القادرة على مواجهة المخاطر السيبرانية المستجدة.\n- يتمثل المجال الثالث في تعزيز التنسيق الفعلي في العمليات الميدانية والتدابير الاستجابية لمجابهة الحوادث السيبرانية الطارئة."
+        },
+        {
+          "heading": "4. آفاق التطور المستقبلي للتعاون السيبراني المضطرب",
+          "text": "- تواجه الشراكة السيبرانية بين أنقرة بروكسل تحديات مستمرة مرتبطة بالتقلبات السياسية والضغوط الجيوسياسية المتصاعدة في الإقليم.\n- تظل مسارات التعاون البراغماتي قابلة للتطبيق والتحقق ميدانياً على الرغم من وجود تباينات عميقة في الأهداف الاستراتيجية الكبرى.\n- يعكس الفصل تعقيدات العلاقة المزدوجة بين النزعة السيادية الوطنية والرغبة في التضامن الإقليمي لمواجهة التهديدات المشتركة.\n- تبرز الدراسة أهمية البحث عن نقاط التقاء عملية لتجاوز العقبات السياسية المعقدة التي تعرقل الاندماج التقني الشامل."
+        },
+        {
+          "heading": "5. خلاصة استراتيجية لها علاقة بتونس",
+          "text": "تستعرض هذه النشرية تعقيدات التعاون السيبراني بين تركيا والاتحاد الأوروبي في ظل تباين المفاهيم حول السيادة والابتكار التقني. وبالنظر إلى الواقع الاستراتيجي لتونس، فإن هذه المعطيات تعكس أهمية تطوير البنيات التحتية الوطنية للرقمنة وتبني سياسات أمن سيبراني مرنة تتعامل مع القوى الإقليمية والدولية بحذر. ومع أن الصلة المباشرة بأمن تونس محدودة وتعتمد على خياراتها الدبلوماسية والتقنية المستقلة، إلا أن التجربة التركية الأوروبية تقدم درساً هيكلياً في كيفية الموازنة بين متطلبات السيادة الوطنية وأهمية التعاون التقني العابر للحدود في مواجهة التهديدات الرقمية المتسارعة."
+        }
+      ],
+      "sources": [
+        {
+          "title": "المعهد الألماني للشؤون الدولية والأمنية (SWP) — Between Sovereignty and Solidarity Türkiye-EU Cybersecurity Cooperation in Turbulent Times",
+          "url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini"
+        }
+      ],
+      "source_url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini",
+      "source_original_url": "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini",
+      "path": "2026-12/20261217_f308b20ee56d.json"
     },
     {
       "id": "4be64a34ae5c",
@@ -2600,7 +2644,8 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGM0VHFTS3kzSWFuajEybTU2OUtqQWVKY1ZuY1FoSng5Q05SRHAyb2t2SGFxazNyemhLcTJVQl9MMFhnQXVld2U2QVpNaDkyUVUyWm5ZXzhfdGF0Tm1KbENIc3FVYWc2R0kxeTlRLTBXR3F4ZGI1bjIxcmRRZFc4RS1tbkFSMGNEbzM5NUZyTk16T0ZWckRxY2hTbTZJdURoQkRudnlBTkNVSmM",
     "https://issi.org.pk/press-release-in-house-meeting-with-parliamentary-delegation-of-the-tunisia-pakistan-parliamentary-friendship-group",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YLVRyNjd1Q3A0bmRCbEtEdVp4WGtvc2JtM25tdENTNHBtcUZJaGVPdG0xOXVBM2tXYWlMUGkycjl2cHZwc1BFVjNwbWdxQlAwdHFybVVua3NEUWcxZlprWWRvV0dfWXZra2ZIczV3Yw",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWXlTbnlVUzNwQl9Tb0VtY0NERlhXb0F1Z2lQUWRzeVhaTnFRZFA4dm1xUGpjTmdIX2daQ25pWDJENWIwQTV3ajVuSmkweElFalpSYXY1aDg5SU5CSDV1Umd1dDMxb1ZZX0Z0bWhpTTViR2pjam1CcDk3anJUZy02NTdxNFZ1Q3RMbUxjcTlBSnYzdzY3QTdYbWhCZ0RTM3ct",
+    "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini"
   ],
   "failed_urls": {
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoLXF5ZjlDQWhEcnRsdG1DQ2VEYjFMbkZyR2MwSXAwQm04dnQtLXA1ZDFxRUY5OVcyb04xRU9mVmZPQ1ZGY0g1a2J4UWxOUm1PU19KclZWWjA2SVFlaDNVV1k0XzE": "2026-11-17T22:19:08+01:00",
@@ -2658,10 +2703,9 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOTBNSmYzWmpfRGxsSzRzYTFXOVhCSndvLS1NZ0JodS00OWtRQ3RyLU5SWkVrTHBydXJSdDFRbExMaHFfQjgyWnNLcFU4Ykx1SXFSLWVTY28tYVJ1NzR0RzI4a2szNy1DUk5uX2xGYWczeVVBSE1iWGRiS21SWnJoMmUzNmFSd3k0aTJOLWZoRzVyNEhVTk15Yjh2UVk": "2026-12-15T15:49:35+01:00",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNElvNHQ0UjR1UE9OVWdMdWtIeTFjbWpVaFFPUGU1bTlrUy05WnY3RldlLWZDc1BjR3RMeTJ3MXJJY2VMTnhVeVlZTVRVX2doQlFrX0F2eEtmazI0V0xBMm9ySjcwM3ktMkpZdGlXUEZudFpFcnF3Y0xhaG84anFqNnhuaFpST2xnTXpLRmVtNVVxQ2VvZ0tuMHU1ZVhydkJFVHc3ZWF6MzFMREg0bVdZ": "2026-12-22T21:01:21+01:00",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX0RxNXE2T2xDb2JDc2tQMFcweE42VlpNbTlYS1B2Q0pwUTJISTI3UmtGRUNQRXVSa0U4VGFHYnYyRDNpTnUxZUFhU1luOGVLM2hMSDdiZHdIWjdKcllzQm1VdllTLXVDUGJON0Y0ZlFQVHo4dWF0YkxQMnRGU3hCSm1VZF8xZmJCcjNIZWF0UzhKaTRfWVBhYk5CcVJpVlc3YmxxWU4xVFRBd1U": "2026-12-22T08:55:58+01:00",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE": "2026-12-21T22:49:39+01:00",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdXN2dkhQYlNDcGxYTFNXck5uLUpGQUN3SHZaU1hrXzM4MDJwZ0VTN1dqMk0wcUprZUtPM0xMSFFidzFqaGljZWN4SUNjRUxqdEdaYmlSUFY0cWZyNEF4VEx1dWNQOWk4cU9zX21kd1JLZ2VoTU1QZ3BWRExCNW5DNlB5LVU4SXVlYlFWM0lOYkpkcE1GQ2tTb2JMMTBfd0pGdEJMUldFRlU0SjBtektpN2NBZnBpVjV6bEE": "2026-12-23T08:47:37+01:00",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjBKUXdmb05OV1RCT2FVSWRHTTlwVW1FLUstRjVVNTA1RzRmeWlNdFdEVlNtUXQ5TGpxOHNxRVpGQjBfQkJ4RmF0d2RXdkttOUVnWjBFZ000RXVyeFhyQ2RESUlmVWxSYTd2SXJpNEY4bS00SW5wRUtwXzJuaEQ4VldCMm5YendLMVFxeHhSR3VJaWJxX3U5ZUx3bnQ2UUlHOExrUTFJNE0": "2026-12-22T08:55:40+01:00",
-    "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003781974-7/sovereignty-solidarity-ayhan-g%C3%BCc%C3%BCyener-evren-jacopo-franceschini": "2026-12-21T22:49:59+01:00",
-    "https://acleddata.com/media-citation/could-sudans-war-spill-wider-conflict-horn-africa-al-jazeera": "2026-12-19T23:30:14+01:00",
+    "https://acleddata.com/media-citation/could-sudans-war-spill-wider-conflict-horn-africa-al-jazeera": "2026-12-23T08:49:28+01:00",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPSGNhYTk3ZXdpWk12aXE2MVhrTkxHRmhCand5ekFnQ3FuMThEOXlqdHFRWk1VNXdTTXpPRXFrd0ZEVE1FU2h6SzZEbjgtR2MzSUVvb05iZTFJS3JkLUtPT1JPLURkdjg": "2026-12-19T23:30:23+01:00",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZzBKbE5NaHM4X0lVSFBmNkNkZ3ZUYXVwSlRxWWxZSl9VNkNSWFhaRkl2ZmNRejVlcFJPZkg3TWNIOFEzOWx5RHluS2lTMkFBWXF0cmlHMTlYOVBjNmtPNXhsMzU4Y3pPNV9KaGlLdmxNNks2eGktNU1wU3NGRWs4OEI4T1FMZWVpSWN1VnBNeTBCZ2dJV2NMZk5IV3BSMVZzcWNIekxmekpYdGNvbnFmRGlWZWFTQQ": "2026-12-22T21:00:27+01:00"
   }
