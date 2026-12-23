@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 23/12/2026",
-  "generated_at": "2026-12-23T21:51:59.540022+01:00",
-  "source_fingerprint": "27a2f25caa2886d9dbdd012e3d4edf6ddb40277a04bc206819772347787d9bda",
+  "generated_at": "2026-12-23T21:56:10.587989+01:00",
+  "source_fingerprint": "16bc1fa44958c83c052d0d84c7a425f47b4811f9968a2370d32944ed4ce7c097",
   "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-23",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "27a2f25caa2886d9dbdd012e3d4edf6ddb40277a04bc206819772347787d9bda",
+  "candidate_audit_fingerprint": "16bc1fa44958c83c052d0d84c7a425f47b4811f9968a2370d32944ed4ce7c097",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "27a2f25caa2886d9dbdd012e3d4edf6ddb40277a04bc206819772347787d9bda",
+  "event_enrichment_fingerprint": "16bc1fa44958c83c052d0d84c7a425f47b4811f9968a2370d32944ed4ce7c097",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -22,7 +22,7 @@
       "events": [
         {
           "country": "ليبيا",
-          "text": "رفض المجلس الأعلى للدولة في ليبيا تصويت مجلس النواب على تكليف صدام حفتر بقيادة قوات شرق البلاد، مؤكداً عزمه اتخاذ الإجراءات القانونية لدراسة مشروع القرار وتعديلاته، وطالب المجلس الرئاسي بالاضطلاع بمسؤولياته بصفته القائد الأعلى للجيش لمنع ظهور مراكز قيادة موازية."
+          "text": "أعلن المجلس الأعلى للدولة في ليبيا رفضه تصويت مجلس النواب على تكليف صدام حفتر بقيادة قوات شرق البلاد، مؤكداً عزمه اتخاذ الإجراءات القانونية لدراسة مشروع القرار وتعديلاته، وطالب المجلس الرئاسي بالاضطلاع بمسؤولياته بصفته القائد الأعلى للجيش لمنع ظهور مراكز قيادة موازية."
         },
         {
           "country": "ليبيا",
