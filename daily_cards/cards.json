@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:52:00.900328+00:00",
+  "updated": "2026-12-24T08:53:33.108470+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -16477,16 +16477,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 24/12/2026",
-      "generated_at": "2026-12-24T08:50:40.980981+01:00",
-      "source_fingerprint": "023789b6e0a586a95852926ab972f003f4288f60a9ae58ee567b5aecb833ed4f",
-      "source_news_count": 67,
+      "generated_at": "2026-12-24T09:53:18.212647+01:00",
+      "source_fingerprint": "6ad71e89c9b57bca07fb8151ac258bbd6e09bb9bac8d15f90ac3da82fc908f4d",
+      "source_news_count": 87,
       "candidate_audit_attempt_date": "2026-12-24",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "023789b6e0a586a95852926ab972f003f4288f60a9ae58ee567b5aecb833ed4f",
+      "candidate_audit_fingerprint": "6ad71e89c9b57bca07fb8151ac258bbd6e09bb9bac8d15f90ac3da82fc908f4d",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "023789b6e0a586a95852926ab972f003f4288f60a9ae58ee567b5aecb833ed4f",
+      "event_enrichment_fingerprint": "6ad71e89c9b57bca07fb8151ac258bbd6e09bb9bac8d15f90ac3da82fc908f4d",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -16523,6 +16523,10 @@
               "text": "أصدر رئيس غينيا بيساو عفواً عن سبعة ضباط عسكريين أدينوا بالتورط في محاولة الانقلاب التي وقعت عام 2022."
             },
             {
+              "country": "رواندا",
+              "text": "عقدت رواندا ومصر اجتماعاً للتعاون العسكري المشترك لبحث تعزيز العلاقات الدفاعية والأمنية بين البلدين."
+            },
+            {
               "country": "هايتي",
               "text": "حذرت الأمم المتحدة من حاجة نحو 340 ألف شخص في هايتي إلى مساعدة عاجلة، مع وضع خطة طوارئ بقيمة 60 مليون دولار إثر هجوم واسع النطاق تشنه قوات الأمن ضد العصابات أدى إلى نزوح واسع."
             },
@@ -16535,7 +16539,12 @@
         {
           "id": "terrorism",
           "title": "مستجدات الإرهاب في القارة الإفريقية والعالم",
-          "events": []
+          "events": [
+            {
+              "country": "السودان",
+              "text": "أكد سجناء مفرج عنهم في شهادات لوكالة أسوشييتد برس تعرضهم للتعذيب والتجويع داخل معتقلات تابعة للمجموعة شبه العسكرية السودانية."
+            }
+          ]
         },
         {
           "id": "middle_east",
@@ -16576,6 +16585,10 @@
             {
               "country": "إيران",
               "text": "أعلن الحرس الثوري الإيراني إسقاط طائرة مسيرة أمريكية من طراز إم كيو 9 في أجواء مدينة جاسك."
+            },
+            {
+              "country": "السلطة الفلسطينية",
+              "text": "اعتقل الجيش الإسرائيلي 14 فلسطينياً خلال حملة مداهمات واقتحامات نفذها فجر الخميس في عدة مدن وبلدات بالضفة الغربية."
             }
           ]
         },
