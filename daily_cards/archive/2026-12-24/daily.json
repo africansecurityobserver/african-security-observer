@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 24/12/2026",
-  "generated_at": "2026-12-24T16:00:38.146950+01:00",
-  "source_fingerprint": "3871d7a0a7e28af46660b27d56b3d607faee38ec8d3c8227e614655f1d97470b",
+  "generated_at": "2026-12-24T16:12:32.811385+01:00",
+  "source_fingerprint": "640b907998c6a2ccbfffee94172ea30ce9c66b5ecd4339f942c11016c59bf91f",
   "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-24",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "3871d7a0a7e28af46660b27d56b3d607faee38ec8d3c8227e614655f1d97470b",
+  "candidate_audit_fingerprint": "640b907998c6a2ccbfffee94172ea30ce9c66b5ecd4339f942c11016c59bf91f",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "3871d7a0a7e28af46660b27d56b3d607faee38ec8d3c8227e614655f1d97470b",
+  "event_enrichment_fingerprint": "640b907998c6a2ccbfffee94172ea30ce9c66b5ecd4339f942c11016c59bf91f",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -51,6 +51,10 @@
         {
           "country": "المغرب",
           "text": "دعت رئيسة الحكومة فاطمة الزهراء المنصوري مختلف القطاعات الحكومية والمؤسسات والمقاولات العمومية إلى تعزيز انتظام الحوار الاجتماعي القطاعي والانتقال بمخرجاته إلى التنفيذ الفعلي عبر آليات واضحة للتتبع والتنسيق."
+        },
+        {
+          "country": "المغرب",
+          "text": "عززت السلطات المغربية حالة التأهب الأمني في مدينة الفنيدق ومحيطها من خلال نشر مكثف لعناصر القوات العمومية على طول الشريط الممتد بين معبر باب سبتة ومنطقة بليونش، بهدف إحباط أي محاولات جماعية ومباغتة للهجرة غير النظامية نحو سبتة."
         },
         {
           "country": "المغرب",
