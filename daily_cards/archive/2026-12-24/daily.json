@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 24/12/2026",
-  "generated_at": "2026-12-24T16:12:32.811385+01:00",
-  "source_fingerprint": "640b907998c6a2ccbfffee94172ea30ce9c66b5ecd4339f942c11016c59bf91f",
+  "generated_at": "2026-12-24T17:31:33.599413+01:00",
+  "source_fingerprint": "c9f57fea339ee60f33ed32595319c2671cb571b7f425a0841dfc9b1d5266d852",
   "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-24",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "640b907998c6a2ccbfffee94172ea30ce9c66b5ecd4339f942c11016c59bf91f",
+  "candidate_audit_fingerprint": "c9f57fea339ee60f33ed32595319c2671cb571b7f425a0841dfc9b1d5266d852",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "640b907998c6a2ccbfffee94172ea30ce9c66b5ecd4339f942c11016c59bf91f",
+  "event_enrichment_fingerprint": "c9f57fea339ee60f33ed32595319c2671cb571b7f425a0841dfc9b1d5266d852",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -20,6 +20,10 @@
       "id": "libya",
       "title": "ليبيا",
       "events": [
+        {
+          "country": "ليبيا",
+          "text": "رحبت الولايات المتحدة بتعيين صدام حفتر قائداً للجيش الليبي في ظل الخلاف السياسي الراهن."
+        },
         {
           "country": "ليبيا",
           "text": "تقدمت ليبيا بطلب رسمي لاستضافة بطولة كأس أمم إفريقيا لعام 2031 في ظل التحديات الأمنية الراهنة في البلاد."
@@ -125,6 +129,10 @@
         {
           "country": "اليمن",
           "text": "أعلن الناطق العسكري باسم جماعة الحوثي تعرض العاصمة صنعاء و6 محافظات أخرى لـ 156 غارة جوية، بينما وثقت الشبكة اليمنية للحقوق والحريات 681 انتهاكا حوثيا في تعز خلال 6 أيام، ودعت الحكومة مجلس الأمن إلى التحرك لوقف الهجمات وفك الحصار."
+        },
+        {
+          "country": "لبنان",
+          "text": "أعلن حزب الله تعليق احتجاجاته ليومين تزامناً مع أعياد الميلاد مع تجديد الهجوم على الحكومة اللبنانية."
         },
         {
           "country": "اليمن",
