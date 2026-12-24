@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:25+01:00",
+  "updated": "2026-12-24T09:54+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 50,
+  "count": 49,
   "publications": [
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
@@ -1292,20 +1292,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "تعود الحرب في أوكرانيا إلى نقطة انطلاقها: نظام أمن أوروبي جديد"
-    },
-    {
-      "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
-      "center_short": "BIPSS",
-      "title": "From Border Controls To Battle Zones: The New Risks Of Global Labor Migration - Bangladesh Institute Of Peace And Security Studies | BIPSS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHJEUU1KWXlLLVd1aUxSb1YzUWF0WU51ajdWQkxiZ0FoS0JvWjZyUnFlTzVlZzlPa1RXVE9fMFFhVXpEeGh0SnRZUGlCSGdsOW0wSHU2U050T3YyMktiX1luRXhFS1Zzalh1VFA1NDQwX2xRdEJQdFVja3J6d09CemF2YmdLSmZEWjc0VkJiUlVHVjNPN2xhRWtlTm8ydFk?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-24T05:38+01:00",
-      "date": "2026-11-24",
-      "source": "Bangladesh Institute Of Peace And Security Studies | BIPSS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPZHJEUU1KWXlLLVd1aUxSb1YzUWF0WU51ajdWQkxiZ0FoS0JvWjZyUnFlTzVlZzlPa1RXVE9fMFFhVXpEeGh0SnRZUGlCSGdsOW0wSHU2U050T3YyMktiX1luRXhFS1Zzalh1VFA1NDQwX2xRdEJQdFVja3J6d09CemF2YmdLSmZEWjc0VkJiUlVHVjNPN2xhRWtlTm8ydFk?oc=5\" target=\"_blank\">From Border Controls To Battle Zones: The New Risks Of Global Labor Migration</a> <font color=\"#6f6f6f\">Bangladesh Institute Of Peace And Security Studies | BIPSS</font>",
-      "center_site": "https://bipss.org.bd/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "من ضوابط الحدود إلى مناطق القتال: المخاطر الجديدة للهجرة العالمية للعمالة - معهد بنغلاديش للدراسات المتعلقة بالسلام والأمن | BIPSS"
     }
   ]
 }
