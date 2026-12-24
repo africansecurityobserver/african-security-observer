@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:54+01:00",
+  "updated": "2026-12-24T18:47+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,8 +605,22 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 49,
+  "count": 48,
   "publications": [
+    {
+      "center": "مبادرة الإصلاح العربي",
+      "center_short": "Arab Reform Initiative",
+      "title": "The Limited Impact of Tunisian Political Academies on Elite Renewal and Youth Participation: Toward an Effective Empowerment Model - Arab Reform Initiative",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWdBVW5aZnFXVjB4dDhSSFdSbm1HQUhUbGt4NXFUbFlOX2xLZzFlNnVJM05CbmtlQ0ZvWU5EcDNnSWxQTE5CZ2tnNVkyS1A4QWF1M0YzMTBQMVpKVVRaNElRWVRTaXdVeHdJWFlNSVRRUmxtenBsSXFaWC1UMGRUeVE4V2RvTEF3NFcyUWQzZXNrWEliSHFNOGotTFU3N0t2Q1IxaEpnWnZkaHZ3eFRVZGpVTzR0TkFkMFpJMFZEOXdMZ3diNENHMDBjZWtDaXRWXzNiWm5JTzBtbVlhbnIxanlCN0FWa1dFUUtyN1FJZTRudjJrS08yVkIwLTYwcDQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-22T18:37+01:00",
+      "date": "2026-12-22",
+      "source": "Arab Reform Initiative",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaWdBVW5aZnFXVjB4dDhSSFdSbm1HQUhUbGt4NXFUbFlOX2xLZzFlNnVJM05CbmtlQ0ZvWU5EcDNnSWxQTE5CZ2tnNVkyS1A4QWF1M0YzMTBQMVpKVVRaNElRWVRTaXdVeHdJWFlNSVRRUmxtenBsSXFaWC1UMGRUeVE4V2RvTEF3NFcyUWQzZXNrWEliSHFNOGotTFU3N0t2Q1IxaEpnWnZkaHZ3eFRVZGpVTzR0TkFkMFpJMFZEOXdMZ3diNENHMDBjZWtDaXRWXzNiWm5JTzBtbVlhbnIxanlCN0FWa1dFUUtyN1FJZTRudjJrS08yVkIwLTYwcDQ?oc=5\" target=\"_blank\">The Limited Impact of Tunisian Political Academies on Elite Renewal and Youth Partic",
+      "center_site": "https://arab-reform.net/",
+      "relevance_tier": 1,
+      "relevance_label": "تونس مباشرة",
+      "title_ar": "الأثر المحدود للأكاديميات السياسية التونسية على تجديد النخب ومشاركة الشباب: نحو نموذج تمكين فعال - مبادرة الإصلاح العربي"
+    },
     {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
       "center_short": "ISSI",
@@ -1264,34 +1278,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الحرب الأمريكية الإسرائيلية على إيران وآثارها على أمن الطاقة والاعتماد على الواردات في أفريقيا جنوب الصحراء الكبرى"
-    },
-    {
-      "center": "مركز أبحاث السياسة الخارجية النمساوي (oiip)",
-      "center_short": "oiip",
-      "title": "A European Security Council: Who Defines Europe? • Publications - Österreichisches Institut für Internationale Politik",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRJUkNSVEx0RUpJS2tDZE9CaTl2OF9hT183Y1FkVVZBcHdjcmwyY1lqZjhqMjJxYkcwTTU2UXpoQ2FaQ192ZENKV25JeVB2aTlMWnBjWHhLRUpwaVk3RjIyZ2lJNDBrSkphNEhqUkpWVU9DVVJSVVNFMENpZUdBZVQ5MDN6ZnhvUVdYNVlndw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-24T18:25+01:00",
-      "date": "2026-11-24",
-      "source": "Österreichisches Institut für Internationale Politik",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWRJUkNSVEx0RUpJS2tDZE9CaTl2OF9hT183Y1FkVVZBcHdjcmwyY1lqZjhqMjJxYkcwTTU2UXpoQ2FaQ192ZENKV25JeVB2aTlMWnBjWHhLRUpwaVk3RjIyZ2lJNDBrSkphNEhqUkpWVU9DVVJSVVNFMENpZUdBZVQ5MDN6ZnhvUVdYNVlndw?oc=5\" target=\"_blank\">A European Security Council: Who Defines Europe? • Publications</a> <font color=\"#6f6f6f\">Österreichisches Institut für Internationale Politik</font>",
-      "center_site": "https://oiip.ac.at/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "مجلس الأمن الأوروبي: من يحدد هوية أوروبا؟ • المنشورات - المعهد النمساوي للسياسة الدولية"
-    },
-    {
-      "center": "مركز الجزيرة للدراسات",
-      "center_short": "Al Jazeera Centre for Studies",
-      "title": "The War in Ukraine Returns to Its Starting Point: A New European Security Order",
-      "url": "https://studies.aljazeera.net/en/policy-briefs/war-ukraine-returns-its-starting-point-new-european-security-order",
-      "published": "2026-11-24T13:34+01:00",
-      "date": "2026-11-24",
-      "source": "Al Jazeera Centre for Studies",
-      "description": "There is no imminent end to the Russia-Ukraine war. Despite multiple rounds of talks, most recently in Abu Dhabi, Russia, Europe and the United States remain divided over Russia’s security demands, guarantees for Ukraine and a new European security order. <img loading=\"eager\" src=\"https://studies.aljazeera.net/sites/default/files/articles/2026-11/web-%281%29_0_0.jpg\" width=\"2500\" height=\"1405\" alt class=\"img-responsive\">",
-      "center_site": "https://studies.aljazeera.net/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "تعود الحرب في أوكرانيا إلى نقطة انطلاقها: نظام أمن أوروبي جديد"
     }
   ]
 }
