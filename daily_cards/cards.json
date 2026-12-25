@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T07:41:42.042326+00:00",
+  "updated": "2026-12-25T09:02:24.180204+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -16725,16 +16725,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 25/12/2026",
-      "generated_at": "2026-12-25T08:41:28.861154+01:00",
-      "source_fingerprint": "fe0bf1695646737762f86c3798450ba375672120ec5e82c838cdbb418fc02a75",
-      "source_news_count": 69,
+      "generated_at": "2026-12-25T10:02:11.404836+01:00",
+      "source_fingerprint": "3fa6f31148ca7ff671797d1ee17fe811ffc5ae998c6dae8f29b512f3130ee209",
+      "source_news_count": 72,
       "candidate_audit_attempt_date": "2026-12-25",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "fe0bf1695646737762f86c3798450ba375672120ec5e82c838cdbb418fc02a75",
+      "candidate_audit_fingerprint": "3fa6f31148ca7ff671797d1ee17fe811ffc5ae998c6dae8f29b512f3130ee209",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "fe0bf1695646737762f86c3798450ba375672120ec5e82c838cdbb418fc02a75",
+      "event_enrichment_fingerprint": "3fa6f31148ca7ff671797d1ee17fe811ffc5ae998c6dae8f29b512f3130ee209",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -16801,6 +16801,10 @@
             {
               "country": "باكستان",
               "text": "قُتل سبعة وعشرون شخصاً على الأقل وأُصيب العشرات في هجوم انتحاري استهدف صلاة جنازة في إقليم خيبر بختشوا شمال غربي باكستان المتاخم لأفغانستان، بينما نفت حركة طالبان باكستان تورطها في الهجوم بعد أن نسبت الشرطة المحلية الحادثة إلى جماعات مسلحة."
+            },
+            {
+              "country": "لبنان",
+              "text": "أصدر القاضي طارق البيطار القرار الاتهامي في ملف انفجار مرفأ بيروت، مستبعداً فرضية العمل الإرهابي ومشيراً إلى أنه ناتج عن تراكم أخطاء وإهمال مع تحميل ميشال عون المسؤولية."
             }
           ]
         },
@@ -16843,6 +16847,10 @@
             {
               "country": "اليمن",
               "text": "نفذ تحالف دعم الشرعية ضربات جوية نوعية استهدفت تحشيدات وثكنات لميليشيا الحوثي في محافظة تعز."
+            },
+            {
+              "country": "الأردن",
+              "text": "أضئت أشجار الميلاد في قرية حمود بمحافظة الكرك جنوبي الأردن دون احتفالات عامة، وسط استذكار ضحايا الاعتداء الذي استهدف كنيسة القديس جاورجيوس قبل نحو شهرين."
             }
           ]
         },
