@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:47+01:00",
+  "updated": "2026-12-25T01:17+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -622,6 +622,20 @@
       "title_ar": "الأثر المحدود للأكاديميات السياسية التونسية على تجديد النخب ومشاركة الشباب: نحو نموذج تمكين فعال - مبادرة الإصلاح العربي"
     },
     {
+      "center": "مبادرة الإصلاح العربي",
+      "center_short": "Arab Reform Initiative",
+      "title": "Youth Mental Health in Tunisia: Between Increased Awareness and Limited Access to Services - Arab Reform Initiative",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkNQbnhFd2hTT3JVX1VBSFNEX1RtbFVoa3ZuZHJ1M1lsUFl4Y253U3JFNnRrNV9CVFRXbllfbU5KOVRDV3M4MFAzS2xoLVRvTjJmd1JyTXZjOEFFQi1KS3g5YXpQa2xfTE9SSnV4TnJXZ1RrcWJQd1NBTGwzTkFTWDh1ZHpxNklfcTZadVRNSDV0WWRqYjFydWw0RExpc3N3WnZPZkhETmxjeGdoamtldVhBcURwZ2tTU3l6dHZIaUt0a19MLWtuUTJB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-22T18:31+01:00",
+      "date": "2026-12-22",
+      "source": "Arab Reform Initiative",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkNQbnhFd2hTT3JVX1VBSFNEX1RtbFVoa3ZuZHJ1M1lsUFl4Y253U3JFNnRrNV9CVFRXbllfbU5KOVRDV3M4MFAzS2xoLVRvTjJmd1JyTXZjOEFFQi1KS3g5YXpQa2xfTE9SSnV4TnJXZ1RrcWJQd1NBTGwzTkFTWDh1ZHpxNklfcTZadVRNSDV0WWRqYjFydWw0RExpc3N3WnZPZkhETmxjeGdoamtldVhBcURwZ2tTU3l6dHZIaUt0a19MLWtuUTJB?oc=5\" target=\"_blank\">Youth Mental Health in Tunisia: Between Increased Awareness and Limited Access to Services</a> <font color=\"#6f6f6f\">Arab Reform Initiative</font>",
+      "center_site": "https://arab-reform.net/",
+      "relevance_tier": 1,
+      "relevance_label": "تونس مباشرة",
+      "title_ar": "الصحة النفسية للشباب في تونس: بين زيادة الوعي ومحدودية الوصول إلى الخدمات - مبادرة الإصلاح العربي"
+    },
+    {
       "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
       "center_short": "ISSI",
       "title": "Press Release – In-House Meeting with Parliamentary Delegation of the Tunisia-Pakistan Parliamentary Friendship Group",
@@ -662,20 +676,6 @@
       "relevance_tier": 2,
       "relevance_label": "ليبيا والجزائر",
       "title_ar": "هل يتم جر ليبيا أكثر فأكثر إلى الحرب بين روسيا وأوكرانيا؟ - مشروع بيانات أحداث النزاع المسلح (ACLED)"
-    },
-    {
-      "center": "معهد هدسون",
-      "center_short": "Hudson Institute",
-      "title": "How Far Will Ukraine War Spread? Kyiv Targets Russian Vessels in Libya",
-      "url": "https://www.hudson.org/national-security-defense/how-far-will-ukraine-war-spread-kyiv-targets-russian-vessels-libya-bryan-clark",
-      "published": "2026-11-24T20:33+01:00",
-      "date": "2026-11-24",
-      "source": "Hudson Institute",
-      "description": "<span>How Far Will Ukraine War Spread? Kyiv Targets Russian Vessels in Libya</span> <span><span>bbert@hudson.org</span></span> <span><time datetime=\"2026-11-24T14:33:25-05:00\" title=\"Tuesday, November 24, 2026 - 14:33\">Tue, 11/24/2026 - 14:33</time> </span> <div class=\"hud-layout__short-form-article-hero hero hero--article-short hero--half-image-right\"> <div class=\"hero__inner\"> <div class=\"hero__content\"> <div class=\"layout__region layout__region--content-top hero__content-top\"> <div class=\"blo",
-      "center_site": "https://hudson.org/",
-      "relevance_tier": 2,
-      "relevance_label": "ليبيا والجزائر",
-      "title_ar": "إلى أي مدى ستنتشر الحرب في أوكرانيا؟ كييف تستهدف السفن الروسية في ليبيا"
     },
     {
       "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
