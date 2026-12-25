@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T00:34:35.357282+00:00",
+  "updated": "2026-12-25T00:59:46.367546+00:00",
   "items": [
     {
       "title": "القوات المسلحة الليبية العائلية",
@@ -194,7 +194,7 @@
       "region": "world"
     },
     {
-      "title": "أميرال الناتو يقيم التهديد بهجوم روسي ويشرح الظروف التي يمكن بموجبها تفعيل المادة الخامسة - Ukranews",
+      "title": "أميرال الناتو يقيم التهديد بهجوم روسي ويشرح تحت أي ظروف يمكن تفعيل المادة الخامسة - Ukranews",
       "description": "أميرال الناتو يقيم التهديد بهجوم روسي ويشرح تحت أي ظروف يمكن تفعيل المادة 5    Ukranews",
       "summary": "أميرال الناتو يقيم التهديد بهجوم روسي ويشرح تحت أي ظروف يمكن تفعيل المادة 5    Ukranews",
       "original_title": "NATO admiral assesses threat of russian attack and explains under what conditions Article 5 could be invoked - Ukranews",
@@ -207,8 +207,8 @@
     },
     {
       "title": "آبي أحمد يحذر قوات الدعم السريع شبه العسكرية السودانية من الابتعاد عن الحدود - الجزيرة",
-      "description": "رئيس إثيوبيا آبي أحمد يحذر قوات الدعم السريع السودانية من الابتعاد عن حدود الجزيرة",
-      "summary": "رئيس إثيوبيا آبي أحمد يحذر قوات الدعم السريع السودانية من الابتعاد عن حدود الجزيرة",
+      "description": "رئيس إثيوبيا آبي أحمد يحذر قوات الدعم السريع شبه العسكرية السودانية من الابتعاد عن حدود الجزيرة",
+      "summary": "رئيس إثيوبيا آبي أحمد يحذر قوات الدعم السريع شبه العسكرية السودانية من الابتعاد عن حدود الجزيرة",
       "original_title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border - Al Jazeera",
       "original_description": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border &nbsp;&nbsp; Al Jazeera",
       "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
@@ -334,6 +334,18 @@
       "url": "https://alikhbariya.net/stories/38d0b50c-3ad6-4882-bd3f-822d2e4f307d/%D8%A3%D9%88%D9%84-%D8%B1%D8%AD%D9%84%D8%A9-%D9%84%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D9%8A%D8%A8%D9%8A-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF%D8%AB-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%AA%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%82%D8%A2%D9%86",
       "source": "الشرق الأوسط",
       "published": "Thu, 24 Dec 2026 21:07:39 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان - وكالة الانباء الاردنية",
+      "description": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "summary": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "original_title": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان - وكالة الانباء الاردنية",
+      "original_description": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان &nbsp;&nbsp; وكالة الانباء الاردنية",
+      "url": "https://petra.gov.jo/cgi-bin/index.php/ar/news/13%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D8%B1%D9%8A-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
+      "source": "وكالة الانباء الاردنية",
+      "published": "Thu, 24 Dec 2026 21:03:28 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -591,10 +603,10 @@
     },
     {
       "title": "ترامب: سأقرر خلال أسابيع ما إن كنا سنشن عملا عسكريا ضد كوبا",
-      "description": "أعلن الرئيس الأميركي دونالد ترمب الخميس أنه سيقرّر «خلال الأسابيع المقبلة» ما إذا كانت الولايات المتحدة ستشنّ عملاً عسكرياً ضد كوبا — تغطية من 4 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار.",
-      "summary": "أعلن الرئيس الأميركي دونالد ترمب الخميس أنه سيقرّر «خلال الأسابيع المقبلة» ما إذا كانت الولايات المتحدة ستشنّ عملاً عسكرياً ضد كوبا — تغطية من 4 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار.",
+      "description": "أعلن الرئيس الأميركي دونالد ترمب الخميس أنه سيقرّر «خلال الأسابيع المقبلة» ما إذا كانت الولايات المتحدة ستشنّ عملاً عسكرياً ضد كوبا — تغطية من 5 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار، فرانس 24 عربي.",
+      "summary": "أعلن الرئيس الأميركي دونالد ترمب الخميس أنه سيقرّر «خلال الأسابيع المقبلة» ما إذا كانت الولايات المتحدة ستشنّ عملاً عسكرياً ضد كوبا — تغطية من 5 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار، فرانس 24 عربي.",
       "original_title": "ترامب: سأقرر خلال أسابيع ما إن كنا سنشن عملا عسكريا ضد كوبا",
-      "original_description": "أعلن الرئيس الأميركي دونالد ترمب الخميس أنه سيقرّر «خلال الأسابيع المقبلة» ما إذا كانت الولايات المتحدة ستشنّ عملاً عسكرياً ضد كوبا — تغطية من 4 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار.",
+      "original_description": "أعلن الرئيس الأميركي دونالد ترمب الخميس أنه سيقرّر «خلال الأسابيع المقبلة» ما إذا كانت الولايات المتحدة ستشنّ عملاً عسكرياً ضد كوبا — تغطية من 5 مصادر: الشرق الأوسط، العربي الجديد، القدس العربي، النهار، فرانس 24 عربي.",
       "url": "https://alikhbariya.net/stories/61a73abc-e3d8-4e87-8f70-4500db8d6eab/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%B3%D8%A3%D9%82%D8%B1%D8%B1-%D8%AE%D9%84%D8%A7%D9%84-%D8%A3%D8%B3%D8%A7%D8%A8%D9%8A%D8%B9-%D9%85%D8%A7-%D8%A5%D9%86-%D9%83%D9%86%D8%A7-%D8%B3%D9%86%D8%B4%D9%86-%D8%B9%D9%85%D9%84%D8%A7-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A7-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7",
       "source": "alikhbariya.net",
       "published": "Thu, 24 Dec 2026 19:24:00 GMT",
@@ -1143,8 +1155,8 @@
     },
     {
       "title": "مقتل 19 شخصا على الأقل في تفجير انتحاري خلال جنازة شمال غرب باكستان: الشرطة - سي بي سي",
-      "description": "مقتل 19 شخصًا على الأقل في تفجير انتحاري خلال جنازة شمال غرب باكستان: الشرطة    سي بي سي",
-      "summary": "مقتل 19 شخصًا على الأقل في تفجير انتحاري خلال جنازة شمال غرب باكستان: الشرطة    سي بي سي",
+      "description": "مقتل 19 شخصًا على الأقل في تفجير انتحاري خلال جنازة في شمال غرب باكستان: الشرطة    سي بي سي",
+      "summary": "مقتل 19 شخصًا على الأقل في تفجير انتحاري خلال جنازة في شمال غرب باكستان: الشرطة    سي بي سي",
       "original_title": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police - CBC",
       "original_description": "Suspected suicide bombing at funeral in northwest Pakistan kills at least 19: police &nbsp;&nbsp; CBC",
       "url": "https://www.cbc.ca/news/world/pakistan-bombing-funeral-9.7474143",
@@ -1188,18 +1200,6 @@
       "published": "Thu, 24 Dec 2026 17:08:53 GMT",
       "category": "north",
       "region": "africa"
-    },
-    {
-      "title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
-      "description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "summary": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "original_title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
-      "original_description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5298594-%D9%85%D8%B3%D8%AA%D8%B9%D9%8A%D9%86%D8%A7%D9%8B-%D8%A8%D9%80%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D9%81%D9%88%D8%B0%D9%87-%D8%AC%D9%86%D9%88%D8%A8%D8%A7%D9%8B%D8%9F",
-      "source": "الشرق الأوسط",
-      "published": "Thu, 24 Dec 2026 17:08:40 GMT",
-      "category": "rest",
-      "region": "world"
     },
     {
       "title": "رابع عيد بين الركام.. فما أمنية مسيحيي غزة؟",
@@ -1858,18 +1858,6 @@
       "url": "https://www.aljazeera.net/news/2026/12/24/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa%d9%8a-%d8%a7%d9%84%d8%af%d9%81%d8%a7%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%ac%d9%88%d9%8a%d8%a9-2?traffic_source=rss",
       "source": "aljazeera.net",
       "published": "Thu, 24 Dec 2026 17:05:33 +0300",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان - وكالة الانباء الاردنية",
-      "description": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "summary": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "original_title": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان - وكالة الانباء الاردنية",
-      "original_description": "13قتيلاً بهجوم انتحاري خلال مراسم تشييع شمال غربي باكستان &nbsp;&nbsp; وكالة الانباء الاردنية",
-      "url": "https://petra.gov.jo/FileSharing/index.php/ar/news/13%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%86%D8%AA%D8%AD%D8%A7%D8%B1%D9%8A-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D8%B1%D8%A7%D8%B3%D9%85-%D8%AA%D8%B4%D9%8A%D9%8A%D8%B9-%D8%B4%D9%85%D8%A7%D9%84-%D8%BA%D8%B1%D8%A8%D9%8A-%D8%A8%D8%A7%D9%83%D8%B3%D8%AA%D8%A7%D9%86",
-      "source": "وكالة الانباء الاردنية",
-      "published": "Thu, 24 Dec 2026 13:58:58 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -2606,7 +2594,7 @@
       "region": "world"
     },
     {
-      "title": "انتحاري يقتل 27 شخصا ويصيب نحو 20 خلال جنازة شمال غرب باكستان",
+      "title": "مقتل 27 شخصا وإصابة نحو 20 في تفجير انتحاري خلال جنازة شمال غرب باكستان - صحيفة الأيام البحرينية",
       "description": "انتحاري يقتل 27 شخصاً ويصيب نحو 20 آخرين خلال جنازة شمال غرب باكستان    The Tribune-Democrat",
       "summary": "انتحاري يقتل 27 شخصاً ويصيب نحو 20 آخرين خلال جنازة شمال غرب باكستان    The Tribune-Democrat",
       "original_title": "Suicide bomber kills 27 people, wounds about 20 at funeral in northwestern Pakistan - The Tribune-Democrat",
@@ -2654,9 +2642,9 @@
       "region": "africa"
     },
     {
-      "title": "المدير العام للشرطة المغربية يستقبل رئيس أمن الدولة بالنيابة المدير العام للمخابرات الوطنية - | ماب نيوز",
-      "description": "المدير العام للشرطة المغربية يستقبل رئيس أمن الدولة بالنيابة المدير العام للمخابرات الوطنية    | ماب نيوز",
-      "summary": "المدير العام للشرطة المغربية يستقبل رئيس أمن الدولة بالنيابة المدير العام للمخابرات الوطنية    | ماب نيوز",
+      "title": "المدير العام للشرطة المغربية يستقبل رئيس أمن الدولة بالنيابة المدير العام للمخابرات الوطنية - | أخبار الخريطة",
+      "description": "المدير العام للشرطة المغربية يستقبل رئيس أمن الدولة بالنيابة المدير العام للمخابرات الوطنية    | أخبار الخريطة",
+      "summary": "المدير العام للشرطة المغربية يستقبل رئيس أمن الدولة بالنيابة المدير العام للمخابرات الوطنية    | أخبار الخريطة",
       "original_title": "Morocco’s Top Police Chief Receives Kuwait’s Acting Head of State Security, Director General of National Intelligence - | MapNews",
       "original_description": "Morocco’s Top Police Chief Receives Kuwait’s Acting Head of State Security, Director General of National Intelligence &nbsp;&nbsp; | MapNews",
       "url": "https://www.mapnews.ma/en/actualites/politics/morocco%E2%80%99s-top-police-chief-receives-kuwait%E2%80%99s-acting-head-state-security-director",
@@ -2666,7 +2654,7 @@
       "region": "africa"
     },
     {
-      "title": "جيروم بونافونت، الممثل الدائم لفرنسا لدى الأمم المتحدة - بيان أمام مجلس الأمن الدولي حول الوضع في الشرق الأوسط، بما في ذلك القضية الفلسطينية - The America Times",
+      "title": "جيروم بونافونت، الممثل الدائم لفرنسا لدى الأمم المتحدة - بيان أمام مجلس الأمن التابع للأمم المتحدة حول الوضع في الشرق الأوسط، بما في ذلك القضية الفلسطينية - The America Times",
       "description": "جيروم بونافونت، الممثل الدائم لفرنسا لدى الأمم المتحدة - بيان أمام مجلس الأمن التابع للأمم المتحدة حول الوضع في الشرق الأوسط، بما في ذلك القضية الفلسطينية    The America Times",
       "summary": "جيروم بونافونت، الممثل الدائم لفرنسا لدى الأمم المتحدة - بيان أمام مجلس الأمن التابع للأمم المتحدة حول الوضع في الشرق الأوسط، بما في ذلك القضية الفلسطينية    The America Times",
       "original_title": "Jérôme Bonnafont, Permanent Representative of France to the United Nations — Statement at the UN Security Council on the Situation in the Middle East, Including the Palestinian Question - The America Times",
@@ -2679,8 +2667,8 @@
     },
     {
       "title": "مقتل 14 وإصابة العديد في تفجير انتحاري أثناء صلاة الجنازة في خيبر بختونخوا الباكستانية - جوجارات سماتشار",
-      "description": "مقتل 14 وإصابة العديد في تفجير انتحاري أثناء صلاة الجنازة في خيبر بختونخوا الباكستانية    ولاية غوجارات سماشار",
-      "summary": "مقتل 14 وإصابة العديد في تفجير انتحاري أثناء صلاة الجنازة في خيبر بختونخوا الباكستانية    ولاية غوجارات سماشار",
+      "description": "مقتل 14 وإصابة العديد في تفجير انتحاري أثناء صلاة الجنازة في خيبر بختونخوا الباكستانية    ولاية غوجارات سمشار",
+      "summary": "مقتل 14 وإصابة العديد في تفجير انتحاري أثناء صلاة الجنازة في خيبر بختونخوا الباكستانية    ولاية غوجارات سمشار",
       "original_title": "14 Killed, Several Injured in Suicide Bombing During Funeral Prayers in Pakistan's Khyber Pakhtunkhwa - Gujarat Samachar",
       "original_description": "14 Killed, Several Injured in Suicide Bombing During Funeral Prayers in Pakistan's Khyber Pakhtunkhwa &nbsp;&nbsp; Gujarat Samachar",
       "url": "https://english.gujaratsamachar.com/news/international/14-killed-several-injured-in-suicide-bombing-during-funeral-prayers-in-pakistans-khyber-pakhtunkhwa-49681242730",
@@ -2870,7 +2858,7 @@
       "region": "africa"
     },
     {
-      "title": "انتحاري يقتل 27 شخصا على الأقل ويصيب العشرات خلال جنازة في باكستان الإخبارية",
+      "title": "انتحاري يقتل ما لا يقل عن 27 ويصيب العشرات في جنازة باكستان – ABC News & Headlines – هيئة الإذاعة الأسترالية",
       "description": "انتحاري يقتل 27 شخصًا على الأقل ويصيب العشرات في جنازة باكستانية    ABC News & Headlines – هيئة الإذاعة الأسترالية",
       "summary": "انتحاري يقتل 27 شخصًا على الأقل ويصيب العشرات في جنازة باكستانية    ABC News & Headlines – هيئة الإذاعة الأسترالية",
       "original_title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -2918,7 +2906,7 @@
       "region": "africa"
     },
     {
-      "title": "مقتل 27 شخصا على الأقل في تفجير انتحاري شمال غرب باكستان - فرانس 24",
+      "title": "27 قتيلاً على الأقل في تفجير انتحاري شمال غرب باكستان - فرانس 24",
       "description": "27 قتيلا على الأقل في تفجير انتحاري شمال غرب باكستان    فرانس 24",
       "summary": "27 قتيلا على الأقل في تفجير انتحاري شمال غرب باكستان    فرانس 24",
       "original_title": "At least 27 killed in suicide bombing in northwest Pakistan - France 24",
@@ -3530,7 +3518,7 @@
       "region": "world"
     },
     {
-      "title": "الأمم المتحدة تجدد مهمة الاتحاد الأفريقي لحفظ السلام في الصومال مع استمرار الشكوك في التمويل - واشنطن بوست",
+      "title": "الأمم المتحدة تجدد مهمة الاتحاد الأفريقي لحفظ السلام في الصومال مع استمرار الشكوك حول التمويل - واشنطن بوست",
       "description": "الأمم المتحدة تجدد مهمة الاتحاد الأفريقي لحفظ السلام في الصومال مع استمرار الشكوك حول التمويل    واشنطن بوست",
       "summary": "الأمم المتحدة تجدد مهمة الاتحاد الأفريقي لحفظ السلام في الصومال مع استمرار الشكوك حول التمويل    واشنطن بوست",
       "original_title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger - The Washington Post",
@@ -3543,8 +3531,8 @@
     },
     {
       "title": "ليبيا: صدام حفتر يتولى قيادة جيش الشرق ويعزز قبضة عائلته - Africanews",
-      "description": "ليبيا: صدام حفتر يتولى قيادة جيش الشرق ويعزز قبضة عائلته أخبار أفريقيا",
-      "summary": "ليبيا: صدام حفتر يتولى قيادة جيش الشرق ويعزز قبضة عائلته أخبار أفريقيا",
+      "description": "ليبيا: صدام حفتر يتولى قيادة الجيش الشرقي ويعزز قبضة عائلته أفريكا نيوز",
+      "summary": "ليبيا: صدام حفتر يتولى قيادة الجيش الشرقي ويعزز قبضة عائلته أفريكا نيوز",
       "original_title": "Libye : Saddam Haftar prend la tête de l’armée de l’Est et renforce l’emprise de sa famille - Africanews",
       "original_description": "Libye : Saddam Haftar prend la tête de l’armée de l’Est et renforce l’emprise de sa famille &nbsp;&nbsp; Africanews",
       "url": "https://fr.africanews.com/2026/12/24/libye-saddam-haftar-prend-la-tete-de-larmee-de-lest-et-renforce-lemprise-de-sa-famille",
@@ -3662,7 +3650,7 @@
       "region": "world"
     },
     {
-      "title": "وتقول الشرطة إن عدة أشخاص قتلوا في تفجير في منطقة خيبر بولاية خيبر",
+      "title": "الشرطة تقول إن عدة أشخاص قتلوا في تفجير في منطقة خيبر بولاية خيبر",
       "description": "قالت الشرطة إن عدة أشخاص قتلوا في تفجير وقع في منطقة خيبر بولاية خيبر    Business Recorder",
       "summary": "قالت الشرطة إن عدة أشخاص قتلوا في تفجير وقع في منطقة خيبر بولاية خيبر    Business Recorder",
       "original_title": "Several people killed in bombing in KP's Khyber distrit, police say - Business Recorder",
@@ -4534,6 +4522,18 @@
       "url": "https://alikhbariya.net/stories/26bba1d9-300c-4abe-93af-130a3f96a848/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B9%D9%84%D9%86-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D9%85%D9%86-%D9%88%D9%82%D9%81-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D9%85%D8%B9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7",
       "source": "الجزيرة نت",
       "published": "Thu, 24 Dec 2026 00:20:34 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "هجوم في بروكسل يخلف قتيلين على الأقل - معلومات TF1",
+      "description": "هجوم في بروكسل يخلف قتيلين على الأقل من TF1 Info",
+      "summary": "هجوم في بروكسل يخلف قتيلين على الأقل من TF1 Info",
+      "original_title": "Un attentat à Bruxelles fait au moins deux morts - TF1 Info",
+      "original_description": "Un attentat à Bruxelles fait au moins deux morts &nbsp;&nbsp; TF1 Info",
+      "url": "https://www.tf1info.fr/actualite/un-attentat-a-bruxelles-en-belgique-fait-au-moins-deux-morts-13454",
+      "source": "TF1 Info",
+      "published": "Thu, 24 Dec 2026 00:19:05 GMT",
       "category": "rest",
       "region": "world"
     },
@@ -5942,7 +5942,7 @@
       "region": "world"
     },
     {
-      "title": "لجنة الحرية الدينية الأمريكية تحذر من هجمات محتملة في عيد الميلاد في كوجي، هضبة - الحقيقة نيجيريا",
+      "title": "لجنة الحرية الدينية الأمريكية تحذر من هجمات محتملة في عيد الميلاد في كوجي، بلاتو - الحقيقة نيجيريا",
       "description": "لجنة الحرية الدينية الأمريكية تحذر من هجمات محتملة في عيد الميلاد في كوجي، الهضبة    الحقيقة نيجيريا",
       "summary": "لجنة الحرية الدينية الأمريكية تحذر من هجمات محتملة في عيد الميلاد في كوجي، الهضبة    الحقيقة نيجيريا",
       "original_title": "U.S. Religious Freedom Panel Warns of Possible Christmas Attacks in Kogi, Plateau - Truth Nigeria",
@@ -6218,6 +6218,18 @@
       "region": "world"
     },
     {
+      "title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
+      "description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "summary": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "original_title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
+      "original_description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5298594-%D9%85%D8%B3%D8%AA%D8%B9%D9%8A%D9%86%D8%A7%D9%8B-%D8%A8%D9%80%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D9%81%D9%88%D8%B0%D9%87-%D8%AC%D9%86%D9%88%D8%A8%D8%A7%D9%8B%D8%9F",
+      "source": "الشرق الأوسط",
+      "published": "Wed, 23 Dec 2026 15:18:59 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "الكويت: إحباط مخططين إرهابيين لاستهداف منشآت حيوية ومناسبات دينية بالبلاد",
       "description": "كونا عن وزارة الداخلية الكويتية: إحباط مخططين إرهابيين لاستهداف منشآت حيوية ومناسبات دينية لأحد المذاهب في البلاد، وضبط مواطنَين، أحدهما ينتمي إلى تنظيم الدولة والآخر إلى تنظيم القاعدة، قبل تنفيذ المخططين #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebo…",
       "summary": "كونا عن وزارة الداخلية الكويتية: إحباط مخططين إرهابيين لاستهداف منشآت حيوية ومناسبات دينية لأحد المذاهب في البلاد، وضبط مواطنَين، أحدهما ينتمي إلى تنظيم الدولة والآخر إلى تنظيم القاعدة، قبل تنفيذ المخططين #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebo…",
@@ -6482,9 +6494,9 @@
       "region": "world"
     },
     {
-      "title": "Loudyi يستقبل رئيس أركان الجيش الهندي - | ماب نيوز",
-      "description": "لودي يستقبل رئيس أركان الجيش الهندي    | ماب نيوز",
-      "summary": "لودي يستقبل رئيس أركان الجيش الهندي    | ماب نيوز",
+      "title": "Loudyi يستقبل رئيس أركان الجيش الهندي - | أخبار الخريطة",
+      "description": "لودي يستقبل رئيس أركان الجيش الهندي    | أخبار الخريطة",
+      "summary": "لودي يستقبل رئيس أركان الجيش الهندي    | أخبار الخريطة",
       "original_title": "Loudyi Receives Receives Chief of Army Staff of Indian Army - | MapNews",
       "original_description": "Loudyi Receives Receives Chief of Army Staff of Indian Army &nbsp;&nbsp; | MapNews",
       "url": "https://www.mapnews.ma/en/actualites/politics/loudyi-receives-receives-chief-army-staff-indian-army",
@@ -6710,9 +6722,9 @@
       "region": "world"
     },
     {
-      "title": "بعد الهجوم العنصري في إيفلين، مسيرة مرسيليا-ترابس \"هي لحظة رائعة مع الكثير من الأخوة\"، كما وصف المنظم - فرانشيسكو",
-      "description": "بعد الهجوم العنصري في إيفلين، مسيرة مرسيليا-ترابس \"هي لحظة رائعة مليئة بالكثير من الأخوة\"، كما تصف المنظمة فرانس إنفو",
-      "summary": "بعد الهجوم العنصري في إيفلين، مسيرة مرسيليا-ترابس \"هي لحظة رائعة مليئة بالكثير من الأخوة\"، كما تصف المنظمة فرانس إنفو",
+      "title": "بعد الهجوم العنصري في إيفلين، مسيرة مرسيليا-ترابس \"هي لحظة رائعة مليئة بالأخوة\"، كما يصف المنظمون - فرانشيسكو إنفو",
+      "description": "بعد الهجوم العنصري في إيفلين، مسيرة مرسيليا-ترابس \"هي لحظة رائعة مع الكثير من الأخوة\"، كما تصف المنظمة فرانس إنفو",
+      "summary": "بعد الهجوم العنصري في إيفلين، مسيرة مرسيليا-ترابس \"هي لحظة رائعة مع الكثير من الأخوة\"، كما تصف المنظمة فرانس إنفو",
       "original_title": "Après l'attentat raciste dans les Yvelines, la marche Marseille-Trappes \"est un moment formidable avec beaucoup de fraternité\", décrit l'organisateur - franceinfo",
       "original_description": "Après l'attentat raciste dans les Yvelines, la marche Marseille-Trappes \"est un moment formidable avec beaucoup de fraternité\", décrit l'organisateur &nbsp;&nbsp; franceinfo",
       "url": "https://www.franceinfo.fr/faits-divers/terrorisme/attentat-raciste-a-trappes/apres-l-attentat-raciste-dans-les-yvelines-la-marche-marseille-trappes-est-un-moment-formidable-avec-beaucoup-de-fraternite-decrit-l-organisateur_8341523.html",
@@ -7347,8 +7359,8 @@
     },
     {
       "title": "يقترب ثاني أكبر جيش في الناتو والقوة العسكرية الرائدة في الخليج: تخطط تركيا والمملكة العربية السعودية للمشاركة في إنتاج المقاتلة الشبح والطائرات بدون طيار KAAN - BFM",
-      "description": "يقترب ثاني أكبر جيش في حلف شمال الأطلسي (الناتو) والقوة العسكرية الرائدة في الخليج: تخطط تركيا والمملكة العربية السعودية للمشاركة في إنتاج مقاتلة الشبح والطائرات بدون طيار KAAN    BFM",
-      "summary": "يقترب ثاني أكبر جيش في حلف شمال الأطلسي (الناتو) والقوة العسكرية الرائدة في الخليج: تخطط تركيا والمملكة العربية السعودية للمشاركة في إنتاج مقاتلة الشبح والطائرات بدون طيار KAAN    BFM",
+      "description": "يقترب ثاني أكبر جيش في حلف شمال الأطلسي (الناتو) والقوة العسكرية الرائدة في الخليج: تخطط تركيا والمملكة العربية السعودية للمشاركة في إنتاج مقاتلة الشبح KAAN والطائرات بدون طيار    BFM",
+      "summary": "يقترب ثاني أكبر جيش في حلف شمال الأطلسي (الناتو) والقوة العسكرية الرائدة في الخليج: تخطط تركيا والمملكة العربية السعودية للمشاركة في إنتاج مقاتلة الشبح KAAN والطائرات بدون طيار    BFM",
       "original_title": "La deuxième armée de l'Otan en volume et la première puissance militaire du Golfe se rapprochent: la Turquie et l’Arabie saoudite envisagent de coproduire le chasseur furtif KAAN et des drones - BFM",
       "original_description": "La deuxième armée de l'Otan en volume et la première puissance militaire du Golfe se rapprochent: la Turquie et l’Arabie saoudite envisagent de coproduire le chasseur furtif KAAN et des drones &nbsp;&nbsp; BFM",
       "url": "https://www.bfmtv.com/economie/entreprises/defense/la-deuxieme-armee-de-l-otan-en-volume-et-la-premiere-puissance-militaire-du-golfe-se-rapprochent-la-turquie-et-l-arabie-saoudite-envisagent-de-coproduire-le-chasseur-furtif-kaan-et-des-drones_AD-202612230356.html",
@@ -7707,8 +7719,8 @@
     },
     {
       "title": "بعد كوريا، الملك محمد السادس يتوقع زيارة خاصة إلى سنغافورة - Hespress Français - أخبار من المغرب",
-      "description": "بعد كوريا، الملك محمد السادس يتوقع وصوله إلى سنغافورة في زيارة خاصة    Hespress Français - أخبار من المغرب",
-      "summary": "بعد كوريا، الملك محمد السادس يتوقع وصوله إلى سنغافورة في زيارة خاصة    Hespress Français - أخبار من المغرب",
+      "description": "بعد كوريا، من المتوقع أن يصل الملك محمد السادس إلى سنغافورة في زيارة خاصة   Hespress Français - أخبار من المغرب",
+      "summary": "بعد كوريا، من المتوقع أن يصل الملك محمد السادس إلى سنغافورة في زيارة خاصة   Hespress Français - أخبار من المغرب",
       "original_title": "Après la Corée, le Roi Mohammed VI attendu à Singapour pour une visite privée - Hespress Français - Actualités du Maroc",
       "original_description": "Après la Corée, le Roi Mohammed VI attendu à Singapour pour une visite privée &nbsp;&nbsp; Hespress Français - Actualités du Maroc",
       "url": "https://fr.hespress.com/501590-apres-la-coree-du-sud-le-roi-mohammed-vi-attendu-a-singapour-pour-une-visite-privee.html",
@@ -7803,8 +7815,8 @@
     },
     {
       "title": "غارة جوية في مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا، الجيش يضرب مخبأ للمتشددين، ويقتل أعضاء في حركة نصرة الإسلام والمسلمين - بي بي سي",
-      "description": "غارة جوية في مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يضرب مخبأ للمسلحين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين    بي بي سي",
-      "summary": "غارة جوية في مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يضرب مخبأ للمسلحين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين    بي بي سي",
+      "description": "غارة جوية في مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يضرب مخبأ للمتشددين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين    بي بي سي",
+      "summary": "غارة جوية في مالي: الجيش بقيادة زعيم المجلس العسكري عاصمي غويتا يضرب مخبأ للمتشددين ويقتل أعضاء في حركة نصرة الإسلام والمسلمين    بي بي سي",
       "original_title": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members - BBC",
       "original_description": "Mali airstrike: Army under junta leader Assimi GoïtaArmy strike militant hideout, kill JNIM members &nbsp;&nbsp; BBC",
       "url": "https://www.bbc.com/pidgin/articles/cw777x8zn52jo",
@@ -7827,8 +7839,8 @@
     },
     {
       "title": "مقتل مراهق وتهجير عائلات واعتقال العشرات... الجيش الإسرائيلي ينفذ \"أكبر مداهمة له منذ سنوات\" في الضفة الغربية المحتلة - لومانيتي",
-      "description": "مقتل مراهق وتهجير عائلات واعتقال العشرات... الجيش الإسرائيلي ينفذ \"أكبر مداهمة له منذ سنوات\" في الضفة الغربية المحتلة",
-      "summary": "مقتل مراهق وتهجير عائلات واعتقال العشرات... الجيش الإسرائيلي ينفذ \"أكبر مداهمة له منذ سنوات\" في الضفة الغربية المحتلة",
+      "description": "مقتل مراهق وتهجير عائلات واعتقال العشرات... الجيش الإسرائيلي ينفذ \"أكبر مداهمة له منذ سنوات\" في الضفة الغربية المحتلة لومانيتي",
+      "summary": "مقتل مراهق وتهجير عائلات واعتقال العشرات... الجيش الإسرائيلي ينفذ \"أكبر مداهمة له منذ سنوات\" في الضفة الغربية المحتلة لومانيتي",
       "original_title": "Adolescent tué, familles expulsées, dizaines d'arrestations… En Cisjordanie occupée, l'armée israélienne réalise son raid « le plus vaste depuis des années - L'Humanité",
       "original_description": "Adolescent tué, familles expulsées, dizaines d'arrestations… En Cisjordanie occupée, l'armée israélienne réalise son raid « le plus vaste depuis des années &nbsp;&nbsp; L'Humanité",
       "url": "https://www.humanite.fr/monde/cisjordanie/familles-expulsees-dizaines-darrestations-en-cisjordanie-le-camp-de-balata-victime-du-raid-israelien-le-plus-vaste-depuis-des-annees",
@@ -7886,7 +7898,7 @@
       "region": "world"
     },
     {
-      "title": "فنلندا تعزز علاقاتها العسكرية مع حلف شمال الأطلسي والسويد - سياسة ماتان",
+      "title": "فنلندا تعزز علاقاتها العسكرية مع حلف شمال الأطلسي والسويد - سياسة ماتين",
       "description": "فنلندا تعزز علاقاتها العسكرية مع حلف شمال الأطلسي والسويد سياسة الصباح",
       "summary": "فنلندا تعزز علاقاتها العسكرية مع حلف شمال الأطلسي والسويد سياسة الصباح",
       "original_title": "La Finlande resserre ses liens militaires avec l’OTAN et la Suède - Politique Matin",
@@ -8043,8 +8055,8 @@
     },
     {
       "title": "حمى الذهب تثير صراعا مسلحا في الصحراء الأفريقية – Laodong.vn",
-      "description": "حمى الذهب تثير الصراع المسلح في الصحراء الأفريقية    Laodong.vn",
-      "summary": "حمى الذهب تثير الصراع المسلح في الصحراء الأفريقية    Laodong.vn",
+      "description": "حمى الذهب تثير الصراع المسلح في الصحراء الأفريقية   Laodong.vn",
+      "summary": "حمى الذهب تثير الصراع المسلح في الصحراء الأفريقية   Laodong.vn",
       "original_title": "La fièvre de l'or déclenche un conflit armé dans le désert africain - Laodong.vn",
       "original_description": "La fièvre de l'or déclenche un conflit armé dans le désert africain &nbsp;&nbsp; Laodong.vn",
       "url": "https://fr.laodong.vn/the-gioi/con-sot-vang-cham-ngoi-xung-dot-vu-trang-giua-sa-mac-chau-phi-1821644.ldo",
@@ -9063,8 +9075,8 @@
     },
     {
       "title": "الدخل من الذهب التشادي: ميليشيا في مسكي تواجه الجيش وتتهم الحكومة - مجلة الصفحات الصفراء",
-      "description": "الدخل من الذهب التشادي: مليشيا في مسكي تواجه الجيش وتتهم السلطة    صفحات المجلة الصفراء",
-      "summary": "الدخل من الذهب التشادي: مليشيا في مسكي تواجه الجيش وتتهم السلطة    صفحات المجلة الصفراء",
+      "description": "الدخل من الذهب التشادي: في مسكي مليشيا تواجه الجيش وتتهم السلطة    صفحات المجلة الصفراء",
+      "summary": "الدخل من الذهب التشادي: في مسكي مليشيا تواجه الجيش وتتهم السلطة    صفحات المجلة الصفراء",
       "original_title": "Revenus de l’or tchadien : à Miski, une milice affronte l’armée et accuse le pouvoir - Magazine Pages Jaunes",
       "original_description": "Revenus de l’or tchadien : à Miski, une milice affronte l’armée et accuse le pouvoir &nbsp;&nbsp; Magazine Pages Jaunes",
       "url": "https://magazine.pagesjaunes.online/revenus-de-lor-tchadien-a-miski-une-milice-affronte-larmee-et-accuse-le-pouvoir",
@@ -42742,18 +42754,6 @@
       "url": "https://www.alaraby.co.uk/politics/%D9%85%D8%AF%D8%A7%D9%87%D9%85%D8%A7%D8%AA-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B1%D9%8A%D9%81-%D8%A7%D9%84%D9%82%D9%86%D9%8A%D8%B7%D8%B1%D8%A9-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%AE%D9%85%D8%B3%D8%A9-%D8%B9%D9%86%D8%A7%D8%B5%D8%B1-%D8%A3%D9%85%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%AF%D8%A7%D8%A1",
       "source": "alaraby.co.uk",
       "published": "Wed, 16 Dec 2026 02:44:28 +0200",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "هجوم في بروكسل يخلف قتيلين على الأقل - معلومات TF1",
-      "description": "هجوم في بروكسل يخلف قتيلين على الأقل من TF1 Info",
-      "summary": "هجوم في بروكسل يخلف قتيلين على الأقل من TF1 Info",
-      "original_title": "Un attentat à Bruxelles fait au moins deux morts - TF1 Info",
-      "original_description": "Un attentat à Bruxelles fait au moins deux morts &nbsp;&nbsp; TF1 Info",
-      "url": "https://www.tf1info.fr/actualite/un-attentat-a-bruxelles-en-belgique-fait-au-moins-deux-morts-13454",
-      "source": "TF1 Info",
-      "published": "Wed, 16 Dec 2026 00:42:46 GMT",
       "category": "rest",
       "region": "world"
     },
