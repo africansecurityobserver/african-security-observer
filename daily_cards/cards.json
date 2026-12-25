@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T14:33:25.383520+00:00",
+  "updated": "2026-12-25T15:21:35.654874+00:00",
   "cards": [
     {
       "date": "2026-10-07",
@@ -16725,16 +16725,16 @@
       "slot": "daily",
       "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
       "title": "الحوصلة الإخبارية ليوم 25/12/2026",
-      "generated_at": "2026-12-25T15:32:38.848172+01:00",
-      "source_fingerprint": "a2698da0b3b0faddffa7d115feb2994d2a7d8abb9697bbcee9db5967f8ceed34",
+      "generated_at": "2026-12-25T16:21:17.683609+01:00",
+      "source_fingerprint": "bd69e8cb8c2e89b075d3c2f7884e52e2f6eafd977f44ec7a0fe0cdc30b42b431",
       "source_news_count": 180,
       "candidate_audit_attempt_date": "2026-12-25",
       "candidate_audit_completed": true,
-      "candidate_audit_fingerprint": "a2698da0b3b0faddffa7d115feb2994d2a7d8abb9697bbcee9db5967f8ceed34",
+      "candidate_audit_fingerprint": "bd69e8cb8c2e89b075d3c2f7884e52e2f6eafd977f44ec7a0fe0cdc30b42b431",
       "candidate_audit_version": 3,
       "event_enrichment_version": 4,
       "event_enrichment_attempted": true,
-      "event_enrichment_fingerprint": "a2698da0b3b0faddffa7d115feb2994d2a7d8abb9697bbcee9db5967f8ceed34",
+      "event_enrichment_fingerprint": "bd69e8cb8c2e89b075d3c2f7884e52e2f6eafd977f44ec7a0fe0cdc30b42b431",
       "event_enrichment_completed": false,
       "event_enrichment_sources": [],
       "sections": [
@@ -16759,6 +16759,10 @@
             {
               "country": "الجزائر",
               "text": "ترأس الرئيس الجزائري عبد المجيد تبون جلسة حوار وطني مع رؤساء الأحزاب السياسية الممثلة في البرلمان بمركز عبد اللطيف رحال الدولي للمؤتمرات في الجزائر العاصمة."
+            },
+            {
+              "country": "الجزائر",
+              "text": "شرع الفريق أول السعيد شنقريحة، الوزير المنتدب لدى وزير الدفاع الوطني، رئيس أركان الجيش الجزائري، في زيارة رسمية إلى النيجر لبحث سبل تعزيز التعاون العسكري مع المسؤولين النيجريين."
             },
             {
               "country": "الجزائر",
@@ -16867,6 +16871,10 @@
             {
               "country": "الأردن",
               "text": "أضئت أشجار الميلاد في قرية حمود بمحافظة الكرك جنوبي الأردن دون احتفالات عامة، وسط استذكار ضحايا الاعتداء الذي استهدف كنيسة القديس جاورجيوس قبل نحو شهرين."
+            },
+            {
+              "country": "سوريا",
+              "text": "كشفت التحقيقات تورط سوري من بلدة حضر بريف القنيطرة في تسليم شحنات أسلحة لجندي إسرائيلي داخل الأراضي السورية تمهيداً لتهريبها عبر الحدود."
             }
           ]
         },
