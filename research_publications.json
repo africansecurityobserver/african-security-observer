@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T09:42+01:00",
+  "updated": "2026-12-26T17:52+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 48,
+  "count": 47,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -1264,20 +1264,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "ورشة عمل حول التقنيات الناشئة والتحويلية التي يمكن أن تعزز الدفاع الأوروبي والنمو الاقتصادي والأهمية - معهد الاتحاد الأوروبي للدراسات الأمنية |"
-    },
-    {
-      "center": "مركز الجزيرة للدراسات",
-      "center_short": "Al Jazeera Centre for Studies",
-      "title": "The US-Israeli War on Iran and Its Impacts on Energy Security and Import Dependency in Sub-Saharan Africa",
-      "url": "https://studies.aljazeera.net/en/analyses/us-israeli-war-iran-and-its-impacts-energy-security-and-import-dependency-sub-saharan",
-      "published": "2026-11-26T13:25+01:00",
-      "date": "2026-11-26",
-      "source": "Al Jazeera Centre for Studies",
-      "description": "The war on Iran exposed Africa’s vulnerability to energy shocks, highlighting its dependence on imported refined fuels, fragile supply chains and limited domestic refining capacity. The crisis underlines the need to strengthen regional energy integration, diversify energy sources and build greater energy resilience. <img loading=\"eager\" src=\"https://studies.aljazeera.net/sites/default/files/articles/2026-11/web-%283%29_0.jpg\" width=\"2500\" height=\"1405\" alt class=\"img-responsive\">",
-      "center_site": "https://studies.aljazeera.net/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الحرب الأمريكية الإسرائيلية على إيران وآثارها على أمن الطاقة والاعتماد على الواردات في أفريقيا جنوب الصحراء الكبرى"
     }
   ]
 }
