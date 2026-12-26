@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T08:48:23+01:00",
+  "updated": "2026-12-26T19:21:38+01:00",
   "years": [
     {
       "year": "2026",
@@ -198,6 +198,16 @@
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
             {
+              "date": "2026-12-14",
+              "title": "أخبار وآراء ACDC للفترة من 3 ديسمبر إلى 9 ديسمبر",
+              "subject": "أخبار وآراء ACDC للفترة من 3 ديسمبر إلى 9 ديسمبر",
+              "path": "2026-12/20261214_3a0057ae78dc.json",
+              "center": "معهد الدراسات الدفاعية والاستراتيجية في إسلام آباد",
+              "source_title": "ACDC News and Views Decemeber 3 – December 9",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
               "date": "2026-12-10",
               "title": "Why Jordan’s conference on the laws of war matters",
               "subject": "Why Jordan’s conference on the laws of war matters",
@@ -279,6 +289,16 @@
               "path": "2026-11/20261128_a1f768009bb3.json",
               "center": "معهد كوينسي للحكم المسؤول",
               "source_title": "The Peace Process as Seen from Moscow",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "هل يتم جر ليبيا أكثر فأكثر إلى الحرب بين روسيا وأوكرانيا؟ - مشروع بيانات أحداث النزاع المسلح (ACLED)",
+              "subject": "هل يتم جر ليبيا أكثر فأكثر إلى الحرب بين روسيا وأوكرانيا؟ - مشروع بيانات أحداث النزاع المسلح (ACLED)",
+              "path": "2026-11/20261127_293c612601e0.json",
+              "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
+              "source_title": "Is Libya being drawn further into the war between Russia and Ukraine? - ACLED",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
