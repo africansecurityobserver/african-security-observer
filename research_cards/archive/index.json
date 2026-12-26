@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:33:34+01:00",
+  "updated": "2026-12-26T08:48:23+01:00",
   "years": [
     {
       "year": "2026",
@@ -184,6 +184,16 @@
               "path": "2026-12/20261214_be6d5d2a7b5c.json",
               "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
               "source_title": "Global powers will carve out spheres of influence around chokepoints and ports",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-14",
+              "title": "الجغرافيا السياسية الجديدة للنقاط الحرجة: كيف تسعى البلدان إلى تسليح الترابط العالمي",
+              "subject": "الجغرافيا السياسية الجديدة للنقاط الحرجة: كيف تسعى البلدان إلى تسليح الترابط العالمي",
+              "path": "2026-12/20261214_48283e3c0cac.json",
+              "center": "مركز الدراسات الاستراتيجية والأمنية في بنغلادش",
+              "source_title": "The New Geopolitics of Chokepoints: How Countriesare Weaponizing Global Connectivity",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
