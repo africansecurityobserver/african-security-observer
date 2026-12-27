@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:50+01:00",
+  "updated": "2026-12-27T19:53+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 47,
+  "count": 44,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -662,20 +662,6 @@
       "relevance_tier": 1,
       "relevance_label": "تونس مباشرة",
       "title_ar": "حماية البنية التحتية الحيوية من التهديدات الهجينة، الجزء الثاني: تجربة أوكرانيا في الحماية المادية والأطر القانونية والتعافي السريع"
-    },
-    {
-      "center": "مركز تحليل البيانات المتعلقة بالنزاعات المسلحة (ACLED)",
-      "center_short": "ACLED",
-      "title": "Is Libya being drawn further into the war between Russia and Ukraine? - ACLED",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFpEdnRFS0w5N245Z2pzdnJJb1owWHZFeFdVR2o3V3M4MklVMThHNWNXTlROVmFqNWZKbWkxaVhGSzdLeW45aE9RQ0hzWjE5RmplM1JjRWtna0h1eHNZZ19ESk5PMUlNVmlleXhiYl9wVFNDN3hzU21SSWI0M09Nanh4ZmVDa3hTRmFudUhPSTFsT1RPODI3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-27T16:05+01:00",
-      "date": "2026-11-27",
-      "source": "ACLED",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFpEdnRFS0w5N245Z2pzdnJJb1owWHZFeFdVR2o3V3M4MklVMThHNWNXTlROVmFqNWZKbWkxaVhGSzdLeW45aE9RQ0hzWjE5RmplM1JjRWtna0h1eHNZZ19ESk5PMUlNVmlleXhiYl9wVFNDN3hzU21SSWI0M09Nanh4ZmVDa3hTRmFudUhPSTFsT1RPODI3dw?oc=5\" target=\"_blank\">Is Libya being drawn further into the war between Russia and Ukraine?</a> <font color=\"#6f6f6f\">ACLED</font>",
-      "center_site": "https://acleddata.com/",
-      "relevance_tier": 2,
-      "relevance_label": "ليبيا والجزائر",
-      "title_ar": "هل يتم جر ليبيا أكثر فأكثر إلى الحرب بين روسيا وأوكرانيا؟ - مشروع بيانات أحداث النزاع المسلح (ACLED)"
     },
     {
       "center": "معهد الدراسات الأمنية الإفريقي (ISS Africa)",
@@ -1236,34 +1222,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "هل حلف شمال الأطلسي قوي وموحّد كما يدعي مارك روته؟ - مركز الأمن الأمريكي الجديد | CNAS"
-    },
-    {
-      "center": "تشاتام هاوس",
-      "center_short": "Chatham House",
-      "title": "Africa Aware: What the latest pan-African survey reveals about what African citizens want - Chatham House",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONU84SkVFQjRNTEM2WENOZ2lNeVg1RWpWQTdCaXVWY1lHR3pERlhtYXFmdHN5MjVQRjhUek5tMXFYdkk4cXJqdm13ZUhJalFJcnJjRkpFbElhUGxyamc2YjloRjNodDBvSk04M01iMVhwT0pVNkpCNExIR2IwcGlHb0NsTUhkZWVkQmdiNFhIUmwzVlRVOUhBVWRGTTFjVjNtMUU5N2s5N3hoaEJNWnZtQ1FIb1dRWS12TlVuOVlB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-27T17:38+01:00",
-      "date": "2026-11-27",
-      "source": "Chatham House",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxONU84SkVFQjRNTEM2WENOZ2lNeVg1RWpWQTdCaXVWY1lHR3pERlhtYXFmdHN5MjVQRjhUek5tMXFYdkk4cXJqdm13ZUhJalFJcnJjRkpFbElhUGxyamc2YjloRjNodDBvSk04M01iMVhwT0pVNkpCNExIR2IwcGlHb0NsTUhkZWVkQmdiNFhIUmwzVlRVOUhBVWRGTTFjVjNtMUU5N2s5N3hoaEJNWnZtQ1FIb1dRWS12TlVuOVlB?oc=5\" target=\"_blank\">Africa Aware: What the latest pan-African survey reveals about what African citizens want</a> <font color=\"#6f6f6f\">Chatham House</font>",
-      "center_site": "https://chathamhouse.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "دراسة \"أفريقيا واعية\": ما تكشفه أحدث دراسة استقصائية لعموم أفريقيا عن رغبات المواطنين الأفارقة - تشاتام هاوس"
-    },
-    {
-      "center": "معهد الدراسات الأمنية الأوروبي (EUISS)",
-      "center_short": "EUISS",
-      "title": "Workshop on the Emerging and Disruptive Technologies that can bolster European defence, economic growth, and indispensability - European Union Institute for Security Studies |",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQk50cXdIWHdxNExMQU1iZzlFYnZVM25OelVNS296OFM4VEE1MDBVVk1zV0FLTVM2TlZ1M0JPWjdiWFNRZGhuTDlvNEVsTnNscjB2cHRCc2taU0lFeU12OWxCR0dCazRNOU1uR0lDSkNTSXlOOUtKZld3NDlKX2pBNk9YNzU2YzBYaEpnNFlEUXJhR2Vab05SWnFJRjF3Y2g1X2VscWFVYlRYRGllY0NRY1ZXZW4xVkZ2OFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-11-27T15:45+01:00",
-      "date": "2026-11-27",
-      "source": "European Union Institute for Security Studies |",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNQk50cXdIWHdxNExMQU1iZzlFYnZVM25OelVNS296OFM4VEE1MDBVVk1zV0FLTVM2TlZ1M0JPWjdiWFNRZGhuTDlvNEVsTnNscjB2cHRCc2taU0lFeU12OWxCR0dCazRNOU1uR0lDSkNTSXlOOUtKZld3NDlKX2pBNk9YNzU2YzBYaEpnNFlEUXJhR2Vab05SWnFJRjF3Y2g1X2VscWFVYlRYRGllY0NRY1ZXZW4xVkZ2OFE?oc=5\" target=\"_blank\">Workshop on the Emerging and Disruptive Technologies that can bolster European defence, economic growth, and indispensability</a> <font color=\"#6f6f6f\">European Union Institute",
-      "center_site": "https://iss.europa.eu/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "ورشة عمل حول التقنيات الناشئة والتحويلية التي يمكن أن تعزز الدفاع الأوروبي والنمو الاقتصادي والأهمية - معهد الاتحاد الأوروبي للدراسات الأمنية |"
     }
   ]
 }
