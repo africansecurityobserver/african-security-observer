@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 29/12/2026",
-  "generated_at": "2026-12-29T17:57:43.754337+01:00",
-  "source_fingerprint": "78bc34a3fcf85d19d90b41723ca63e4decec41f9d0b652277533f925a73db9c6",
+  "generated_at": "2026-12-29T19:31:36.326243+01:00",
+  "source_fingerprint": "3bbc4071741e640bf79f3c995d45a05d045c1e36a6bb2043117dd043d2df45f2",
   "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-29",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "78bc34a3fcf85d19d90b41723ca63e4decec41f9d0b652277533f925a73db9c6",
+  "candidate_audit_fingerprint": "3bbc4071741e640bf79f3c995d45a05d045c1e36a6bb2043117dd043d2df45f2",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "78bc34a3fcf85d19d90b41723ca63e4decec41f9d0b652277533f925a73db9c6",
+  "event_enrichment_fingerprint": "3bbc4071741e640bf79f3c995d45a05d045c1e36a6bb2043117dd043d2df45f2",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -84,7 +84,7 @@
         },
         {
           "country": "تونس",
-          "text": "درست تونس والجزائر وضع آلية مشتركة للإنذار المبكر في مجال الأمن المائي."
+          "text": "درست تونس والجزائر وضع آلية مشتركة للإنذار المبكر في مجال الأمن المائي وتعزيز التعاون في المياه المشتركة."
         },
         {
           "country": "الكاميرون",
