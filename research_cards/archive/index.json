@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:30:59+01:00",
+  "updated": "2026-12-29T09:49:01+01:00",
   "years": [
     {
       "year": "2026",
@@ -24,6 +24,16 @@
               "path": "2026-12/20261222_ab19ca67cf76.json",
               "center": "مبادرة الإصلاح العربي",
               "source_title": "Youth Mental Health in Tunisia: Between Increased Awareness and Limited Access to Services - Arab Reform Initiative",
+              "slot": "research",
+              "kind_label": "بطاقة استراتيجية من مراكز البحث"
+            },
+            {
+              "date": "2026-12-22",
+              "title": "الأثر المحدود للأكاديميات السياسية التونسية على تجديد النخب ومشاركة الشباب: نحو نموذج تمكين فعال - مبادرة الإصلاح العربي",
+              "subject": "الأثر المحدود للأكاديميات السياسية التونسية على تجديد النخب ومشاركة الشباب: نحو نموذج تمكين فعال - مبادرة الإصلاح العربي",
+              "path": "2026-12/20261222_a7317ab7816b.json",
+              "center": "مبادرة الإصلاح العربي",
+              "source_title": "The Limited Impact of Tunisian Political Academies on Elite Renewal and Youth Participation: Toward an Effective Empowerment Model - Arab Reform Initiative",
               "slot": "research",
               "kind_label": "بطاقة استراتيجية من مراكز البحث"
             },
