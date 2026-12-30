@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:14+01:00",
+  "updated": "2026-12-30T04:32+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 44,
+  "count": 45,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -746,6 +746,20 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "ديناميكيات مكافحة انتشار المنظمات الإسلامية المتطرفة في منطقة الساحل – لمحة عامة عن الوضع - المعهد الدولي لمكافحة الإرهاب"
+    },
+    {
+      "center": "مركز أبحاث الخليج",
+      "center_short": "Gulf Research Center",
+      "title": "Froilan Malit Jr.: A National Security Turn? Stepwise Migration of Skilled Labour and National Security Dilemmas in the Gulf. - GLMM - Gulf Labour Markets, Migration and Population",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc05hOU9NU1NTLW9JYmF1UV9CMnNzdnFsTm83ei1nV3NMMjRHWUdKY1V0NVFxX3ZhR184bFgtRER3Z3BfY3F3MmlkU0Z6R3ZsVjU4WHpKdWVkdEVRU2MyZVJxMHlKTG1jU2V1MUdGYVkwWnVZaDBsRGFvQm0yaV9ybUYtV0FNQWFucVd4Z2lMRkJTVVVjY1pYdW5tZWpHb2d0bnViMTM5Y2lLZ0Q3bkp4dnlBUE9Ic2NJYnV4djFZRHNCRHlIajBjdnpHbnc3U3piWmNJRVk0UzkzcnlaQ0JoQVpQNURvQ3E0TXIzTC1iaXFhdGJXWDJV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-29T13:03+01:00",
+      "date": "2026-12-29",
+      "source": "Gulf Labour Markets, Migration and Population",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc05hOU9NU1NTLW9JYmF1UV9CMnNzdnFsTm83ei1nV3NMMjRHWUdKY1V0NVFxX3ZhR184bFgtRER3Z3BfY3F3MmlkU0Z6R3ZsVjU4WHpKdWVkdEVRU2MyZVJxMHlKTG1jU2V1MUdGYVkwWnVZaDBsRGFvQm0yaV9ybUYtV0FNQWFucVd4Z2lMRkJTVVVjY1pYdW5tZWpHb2d0bnViMTM5Y2lLZ0Q3bkp4dnlBUE9Ic2NJYnV4djFZRHNCRHlIajBjdnpHbnc3U3piWmNJRVk0UzkzcnlaQ0JoQVpQNURvQ3E0TXIzTC1iaXFhdGJXWDJV?oc=5\" target=\"_blank\">Froilan Malit Jr.: A National Security Turn? Stepwise Migration of Skilled Labour and National ",
+      "center_site": "https://grc.net/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "فرويلان ماليت الابن: تحول في الأمن القومي؟ الهجرة التدريجية للعمالة الماهرة ومعضلات الأمن الوطني في منطقة الخليج. - GLMM - أسواق العمل والهجرة والسكان في منطقة الخليج"
     },
     {
       "center": "مركز الأمن الأمريكي الجديد (CNAS)",
