@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 30/12/2026",
-  "generated_at": "2026-12-30T13:41:11.465425+01:00",
-  "source_fingerprint": "6fa44647d1a18d9a2218ea0c695f149a333fcff7df74d5383af2a26731ac95e1",
-  "source_news_count": 177,
+  "generated_at": "2026-12-30T19:15:41.462606+01:00",
+  "source_fingerprint": "96e7af6942587ed2ecd231677c7042b2da25ba976f2b78cd783df0e40b48198f",
+  "source_news_count": 180,
   "candidate_audit_attempt_date": "2026-12-30",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "6fa44647d1a18d9a2218ea0c695f149a333fcff7df74d5383af2a26731ac95e1",
+  "candidate_audit_fingerprint": "96e7af6942587ed2ecd231677c7042b2da25ba976f2b78cd783df0e40b48198f",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "6fa44647d1a18d9a2218ea0c695f149a333fcff7df74d5383af2a26731ac95e1",
+  "event_enrichment_fingerprint": "96e7af6942587ed2ecd231677c7042b2da25ba976f2b78cd783df0e40b48198f",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -31,6 +31,10 @@
         {
           "country": "ليبيا",
           "text": "اتفق السودان وليبيا على التنسيق الأمني وتأمين الحدود المشتركة."
+        },
+        {
+          "country": "ليبيا",
+          "text": "سقوط طائرة عسكرية في مطار الأبرق ومقتل طاقمها."
         }
       ]
     },
@@ -45,6 +49,10 @@
         {
           "country": "الجزائر",
           "text": "جدد وزير الدولة، وزير الشؤون الخارجية والجالية الوطنية بالخارج والشؤون الإفريقية أحمد عطاف التأكيد على موقف الجزائر الثابت الداعم لسيادة جمهورية السودان ووحدتها الوطنية وسلامة أراضيها."
+        },
+        {
+          "country": "الجزائر",
+          "text": "وقّع بنك الجزائر الخارجي وشركة \"Tala للتأمين\" اتفاقية شراكة لتوفير تغطية تأمينية لقروض الاستغلال \"BEA DRIVE\"، الموجهة لمهنيي قطاع النقل."
         },
         {
           "country": "الجزائر",
@@ -153,6 +161,10 @@
         {
           "country": "سوريا",
           "text": "نفذ فرع مكافحة المخدرات في درعا عملية أمنية أسفرت عن ضبط أكثر من 800 ألف حبة كبتاغون في مستودع بريف درعا الشرقي."
+        },
+        {
+          "country": "لبنان",
+          "text": "أعلن الجيش الإسرائيلي استهداف شحنة أسلحة كانت في طريقها لحزب الله عبر مركبة مدنية وحافلة قادمة من دمشق عند المدخل الشمالي لمدينة طرابلس."
         }
       ]
     },
