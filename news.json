@@ -1,17 +1,341 @@
 {
-  "updated": "2026-12-30T10:41:34.108483+00:00",
+  "updated": "2026-12-30T12:01:19.948424+00:00",
   "items": [
     {
-      "title": "نازحو العراق في 2026.. عام استعادة المدن من قبضة الفصائل المسلحة",
-      "description": "مخيم للنازحين جنوبي بغداد، 16 ديسمبر 2026 (أحمد الربيعي/فرانس برس)",
-      "summary": "مخيم للنازحين جنوبي بغداد، 16 ديسمبر 2026 (أحمد الربيعي/فرانس برس)",
-      "original_title": "نازحو العراق في 2026.. عام استعادة المدن من قبضة الفصائل المسلحة",
-      "original_description": "مخيم للنازحين جنوبي بغداد، 16 ديسمبر 2026 (أحمد الربيعي/فرانس برس)",
-      "url": "https://www.alaraby.co.uk/society/%D9%86%D8%A7%D8%B2%D8%AD%D9%88-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-2026-%D8%B9%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D9%85%D9%86-%D9%82%D8%A8%D8%B6%D8%A9-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9",
-      "source": "alaraby.co.uk",
-      "published": "Wed, 30 Dec 2026 13:09:06 +0200",
+      "title": "الكاميرون تقول إن 12 جنديا قتلوا في كمين نصبه متشددون بالقرب من حدود نيجيريا - آخر الأخبار من أذربيجان",
+      "description": "الكاميرون تقول إن 12 جنديًا قتلوا في كمين نصبه مسلحون بالقرب من حدود نيجيريا    آخر الأخبار من أذربيجان",
+      "summary": "الكاميرون تقول إن 12 جنديًا قتلوا في كمين نصبه مسلحون بالقرب من حدود نيجيريا    آخر الأخبار من أذربيجان",
+      "original_title": "Cameroon says 12 soldiers killed in militant ambush near Nigeria border - Latest news from Azerbaijan",
+      "original_description": "Cameroon says 12 soldiers killed in militant ambush near Nigeria border &nbsp;&nbsp; Latest news from Azerbaijan",
+      "url": "https://news.az/news/cameroon-says-12-soldiers-killed-in-militant-ambush-near-nigeria-border",
+      "source": "Latest news from Azerbaijan",
+      "published": "Wed, 30 Dec 2026 11:51:39 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "تشاجر ممثلون كوبيون وأمريكيون في اجتماع طارئ لمجلس الأمن الدولي يوم الثلاثاء. وجاءت المواجهة بعد يوم من مهاجمة الولايات المتحدة منشأة عسكرية كوبية. - فيسبوك",
+      "description": "تشاجر ممثلون كوبيون وأمريكيون في اجتماع طارئ لمجلس الأمن الدولي يوم الثلاثاء. وجاءت المواجهة بعد يوم من مهاجمة الولايات المتحدة منشأة عسكرية كوبية.    فيسبوك",
+      "summary": "تشاجر ممثلون كوبيون وأمريكيون في اجتماع طارئ لمجلس الأمن الدولي يوم الثلاثاء. وجاءت المواجهة بعد يوم من مهاجمة الولايات المتحدة منشأة عسكرية كوبية.    فيسبوك",
+      "original_title": "Cuban and U.S. representatives sparred at an emergency meeting of the U.N. Security Council on Tuesday. The confrontation came a day after the U.S. attacked a Cuban military installation. - Facebook",
+      "original_description": "Cuban and U.S. representatives sparred at an emergency meeting of the U.N. Security Council on Tuesday. The confrontation came a day after the U.S. attacked a Cuban military installation. &nbsp;&nbsp; Facebook",
+      "url": "https://www.facebook.com/nytimes/posts/cuban-and-us-representatives-sparred-at-an-emergency-meeting-of-the-un-security/1600981021884355",
+      "source": "Facebook",
+      "published": "Wed, 30 Dec 2026 11:49:46 GMT",
       "category": "rest",
       "region": "world"
+    },
+    {
+      "title": "هجوم إلكتروني يُسقط موقع الجمعية الوطنية الفرنسية",
+      "description": "مقر الجمعية الوطنية الفرنسية في باريس، 7 يوليو 2011 (طارق السومباتي/ Getty)",
+      "summary": "مقر الجمعية الوطنية الفرنسية في باريس، 7 يوليو 2011 (طارق السومباتي/ Getty)",
+      "original_title": "هجوم إلكتروني يُسقط موقع الجمعية الوطنية الفرنسية",
+      "original_description": "مقر الجمعية الوطنية الفرنسية في باريس، 7 يوليو 2011 (طارق السومباتي/ Getty)",
+      "url": "https://www.alaraby.co.uk/entertainment_media/%D9%87%D8%AC%D9%88%D9%85-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%8A%D9%8F%D8%B3%D9%82%D8%B7-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
+      "source": "alaraby.co.uk",
+      "published": "Wed, 30 Dec 2026 13:43:02 +0200",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "مكافحة حرائق الغابات واستقبال رمضان.. ملفات على طاولة الحكومة",
+      "description": "ترأس الوزير الأول، سيفي غريب، اليوم الأربعاء، اجتماعًا للحكومة، خُصص لدراسة عدد من الملفات، أبرزها التحضيرات لمخطط مكافحة حرائق الغابات لسنة 2027، والتدابير الرامية إلى ضمان وفرة المواد واسعة الاستهلاك خلال شهر رمضان المقبل، إلى جانب متابعة مشروع المركب الرياضي بولاية بشار. وحسب بيان لمصالح الوزير…",
+      "summary": "ترأس الوزير الأول، سيفي غريب، اليوم الأربعاء، اجتماعًا للحكومة، خُصص لدراسة عدد من الملفات، أبرزها التحضيرات لمخطط مكافحة حرائق الغابات لسنة 2027، والتدابير الرامية إلى ضمان وفرة المواد واسعة الاستهلاك خلال شهر رمضان المقبل، إلى جانب متابعة مشروع المركب الرياضي بولاية بشار. وحسب بيان لمصالح الوزير…",
+      "original_title": "مكافحة حرائق الغابات واستقبال رمضان.. ملفات على طاولة الحكومة",
+      "original_description": "ترأس الوزير الأول، سيفي غريب، اليوم الأربعاء، اجتماعًا للحكومة، خُصص لدراسة عدد من الملفات، أبرزها التحضيرات لمخطط مكافحة حرائق الغابات لسنة 2027، والتدابير الرامية إلى ضمان وفرة المواد واسعة الاستهلاك خلال شهر رمضان المقبل، إلى جانب متابعة مشروع المركب الرياضي بولاية بشار. وحسب بيان لمصالح الوزير…",
+      "url": "https://alikhbariya.net/stories/6eef3e4e-99e1-45df-8c88-66eebd4025c1/%D9%85%D9%83%D8%A7%D9%81%D8%AD%D8%A9-%D8%AD%D8%B1%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%B7%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
+      "source": "الشروق أونلاين",
+      "published": "Wed, 30 Dec 2026 11:40:55 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "بعد الضربات.. خريطة ترصد تحركات الطائرات العسكرية الأمريكية حول كوبا",
+      "description": "تُظهر بيانات تتبّع الرحلات الجوية أن القوات الجوية الأمريكية واصلت عملياتها حول كوبا منذ الضربات التي وقعت صباح الاثنين.",
+      "summary": "تُظهر بيانات تتبّع الرحلات الجوية أن القوات الجوية الأمريكية واصلت عملياتها حول كوبا منذ الضربات التي وقعت صباح الاثنين.",
+      "original_title": "بعد الضربات.. خريطة ترصد تحركات الطائرات العسكرية الأمريكية حول كوبا",
+      "original_description": "تُظهر بيانات تتبّع الرحلات الجوية أن القوات الجوية الأمريكية واصلت عملياتها حول كوبا منذ الضربات التي وقعت صباح الاثنين.",
+      "url": "https://alikhbariya.net/stories/4ee2aaa9-a12e-4404-b891-f0b4d0207adf/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%AE%D8%B1%D9%8A%D8%B7%D8%A9-%D8%AA%D8%B1%D8%B5%D8%AF-%D8%AA%D8%AD%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D8%A7%D8%A6%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D9%83%D9%88%D8%A8%D8%A7",
+      "source": "سي إن إن بالعربية",
+      "published": "Wed, 30 Dec 2026 11:37:15 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "من هو هاكان فيدان؟ مسيرته من رئاسة الاستخبارات التركية إلى وزارة الخارجية",
+      "description": "يحل وزير الخارجية التركي هاكان فيدان، إلى جانب الرئيس التركي رجب طيب أردوغان، في صدارة المشهد السياسي التركي، هو الذي انتقل من أروقة الاستخبارات والمفاوضات الأمنية إلى رأس الديبلوماسية التركية.على مدى سنوات، راكم فيدان خبرة واسعة في الملفات الأمنية والسياسية الإقليمية، وتولّى أدواراً حسّاسة في العل…",
+      "summary": "يحل وزير الخارجية التركي هاكان فيدان، إلى جانب الرئيس التركي رجب طيب أردوغان، في صدارة المشهد السياسي التركي، هو الذي انتقل من أروقة الاستخبارات والمفاوضات الأمنية إلى رأس الديبلوماسية التركية.على مدى سنوات، راكم فيدان خبرة واسعة في الملفات الأمنية والسياسية الإقليمية، وتولّى أدواراً حسّاسة في العل…",
+      "original_title": "من هو هاكان فيدان؟ مسيرته من رئاسة الاستخبارات التركية إلى وزارة الخارجية",
+      "original_description": "يحل وزير الخارجية التركي هاكان فيدان، إلى جانب الرئيس التركي رجب طيب أردوغان، في صدارة المشهد السياسي التركي، هو الذي انتقل من أروقة الاستخبارات والمفاوضات الأمنية إلى رأس الديبلوماسية التركية.على مدى سنوات، راكم فيدان خبرة واسعة في الملفات الأمنية والسياسية الإقليمية، وتولّى أدواراً حسّاسة في العل…",
+      "url": "https://alikhbariya.net/stories/93d7cabd-818b-476c-ab52-94ffb93dd3f0/%D9%85%D9%86-%D9%87%D9%88-%D9%87%D8%A7%D9%83%D8%A7%D9%86-%D9%81%D9%8A%D8%AF%D8%A7%D9%86-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D9%85%D9%86-%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9",
+      "source": "النهار",
+      "published": "Wed, 30 Dec 2026 11:31:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "بإسناد جوي... بوابة تعز الشرقية تفشل هجوماً للحوثيين",
+      "description": "أحبطت القوات اليمنية هجوماً حوثياً جديداً شرقي مدينة تعز بإسناد جوي فيما أعلن محور تعز مقتل 182 حوثياً خلال 24 ساعة بالتزامن مع تقدم حكومي في الضالع ولحج",
+      "summary": "أحبطت القوات اليمنية هجوماً حوثياً جديداً شرقي مدينة تعز بإسناد جوي فيما أعلن محور تعز مقتل 182 حوثياً خلال 24 ساعة بالتزامن مع تقدم حكومي في الضالع ولحج",
+      "original_title": "بإسناد جوي... بوابة تعز الشرقية تفشل هجوماً للحوثيين",
+      "original_description": "أحبطت القوات اليمنية هجوماً حوثياً جديداً شرقي مدينة تعز بإسناد جوي فيما أعلن محور تعز مقتل 182 حوثياً خلال 24 ساعة بالتزامن مع تقدم حكومي في الضالع ولحج",
+      "url": "https://alikhbariya.net/stories/14e7eee0-b36e-4462-9d28-80670de83102/%D8%A8%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%AC%D9%88%D9%8A-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%AA%D8%B9%D8%B2-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%AA%D9%81%D8%B4%D9%84-%D9%87%D8%AC%D9%88%D9%85%D8%A7-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86",
+      "source": "الشرق الأوسط",
+      "published": "Wed, 30 Dec 2026 11:30:14 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "استثمار دفاعي هندي مرتقب بالمغرب",
+      "description": "تخطط شركة الصناعات الدفاعية الهندية “SMPP”، المتخصصة في تصنيع السترات الواقية من الرصاص والخوذات العسكرية وأنظمة التدريع، لإقامة مصنع بالمغرب بشراكة مع فاعل محلي، وفق ما كشفته صحيفة “تايمز أوف إنديا”. وأفادت الصحيفة الهندية بأن الشركة، التي سبق أن زودت المغرب بسترات واقية من الرصاص وخوذات عسكرية، ت…",
+      "summary": "تخطط شركة الصناعات الدفاعية الهندية “SMPP”، المتخصصة في تصنيع السترات الواقية من الرصاص والخوذات العسكرية وأنظمة التدريع، لإقامة مصنع بالمغرب بشراكة مع فاعل محلي، وفق ما كشفته صحيفة “تايمز أوف إنديا”. وأفادت الصحيفة الهندية بأن الشركة، التي سبق أن زودت المغرب بسترات واقية من الرصاص وخوذات عسكرية، ت…",
+      "original_title": "استثمار دفاعي هندي مرتقب بالمغرب",
+      "original_description": "تخطط شركة الصناعات الدفاعية الهندية “SMPP”، المتخصصة في تصنيع السترات الواقية من الرصاص والخوذات العسكرية وأنظمة التدريع، لإقامة مصنع بالمغرب بشراكة مع فاعل محلي، وفق ما كشفته صحيفة “تايمز أوف إنديا”. وأفادت الصحيفة الهندية بأن الشركة، التي سبق أن زودت المغرب بسترات واقية من الرصاص وخوذات عسكرية، ت…",
+      "url": "https://alikhbariya.net/stories/cadf665d-e1b1-4eee-ba35-677cdd198076/%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%AF%D9%81%D8%A7%D8%B9%D9%8A-%D9%87%D9%86%D8%AF%D9%8A-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8",
+      "source": "هسبريس",
+      "published": "Wed, 30 Dec 2026 11:29:18 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "القائد العسكري لحلف شمال الأطلسي يشيد بشكل خاص بأوكرانيا في خطابه بمناسبة عطلة نهاية العام - صوت أوكرانيا الجديد",
+      "description": "القائد العسكري لحلف شمال الأطلسي يشيد بشكل خاص بأوكرانيا في خطابه بمناسبة عطلة نهاية العام    صوت أوكرانيا الجديد",
+      "summary": "القائد العسكري لحلف شمال الأطلسي يشيد بشكل خاص بأوكرانيا في خطابه بمناسبة عطلة نهاية العام    صوت أوكرانيا الجديد",
+      "original_title": "NATO military chief pays special tribute to Ukraine in year-end holiday address - The New Voice of Ukraine",
+      "original_description": "NATO military chief pays special tribute to Ukraine in year-end holiday address &nbsp;&nbsp; The New Voice of Ukraine",
+      "url": "https://english.nv.ua/nation/nato-military-chief-delivers-year-end-holiday-message-50672018.html",
+      "source": "The New Voice of Ukraine",
+      "published": "Wed, 30 Dec 2026 11:28:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "أوكرانيا تحت القصف الروسي قبيل الهدنة... وهجوم على كورسك يخلّف 10 قتلى",
+      "description": "أعلن الرئيس الأوكراني فولوديمير زيلينسكي، اليوم الأربعاء، أنّ روسيا شنّت هجوماً واسعاً على البنية التحتية الحيوية في أوكرانيا، مستخدمةً أكثر من 50 صاروخاً ونحو 350 مسيّرة، وذلك قبل ساعات من بدء هدنة رأس السنة بين البلدين.زيلينسكي: استهداف منشآت الطاقة والتدفئة والمياهوأوضح زيلينسكي، في منشور عبر وس…",
+      "summary": "أعلن الرئيس الأوكراني فولوديمير زيلينسكي، اليوم الأربعاء، أنّ روسيا شنّت هجوماً واسعاً على البنية التحتية الحيوية في أوكرانيا، مستخدمةً أكثر من 50 صاروخاً ونحو 350 مسيّرة، وذلك قبل ساعات من بدء هدنة رأس السنة بين البلدين.زيلينسكي: استهداف منشآت الطاقة والتدفئة والمياهوأوضح زيلينسكي، في منشور عبر وس…",
+      "original_title": "أوكرانيا تحت القصف الروسي قبيل الهدنة... وهجوم على كورسك يخلّف 10 قتلى",
+      "original_description": "أعلن الرئيس الأوكراني فولوديمير زيلينسكي، اليوم الأربعاء، أنّ روسيا شنّت هجوماً واسعاً على البنية التحتية الحيوية في أوكرانيا، مستخدمةً أكثر من 50 صاروخاً ونحو 350 مسيّرة، وذلك قبل ساعات من بدء هدنة رأس السنة بين البلدين.زيلينسكي: استهداف منشآت الطاقة والتدفئة والمياهوأوضح زيلينسكي، في منشور عبر وس…",
+      "url": "https://alikhbariya.net/stories/e3ec6944-2255-4319-a74f-30e9cc29dbe6/%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%AD%D8%AA-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A-%D9%82%D8%A8%D9%8A%D9%84-%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9-%D9%88%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%B1%D8%B3%D9%83-%D9%8A%D8%AE%D9%84%D9%81-10-%D9%82%D8%AA%D9%84%D9%89",
+      "source": "النهار",
+      "published": "Wed, 30 Dec 2026 11:19:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "هجوم نيجيريا يخلف 18 قتيلاً بينما يحذر الجمهوريون من اضطهاد المسيحيين - نيوزويك",
+      "description": "هجوم نيجيريا يخلف 18 قتيلاً بينما يحذر الجمهوريون من اضطهاد المسيحيين    نيوزويك",
+      "summary": "هجوم نيجيريا يخلف 18 قتيلاً بينما يحذر الجمهوريون من اضطهاد المسيحيين    نيوزويك",
+      "original_title": "Nigeria Attack Leaves 18 Dead as Republican Warns of Christian Persecution - Newsweek",
+      "original_description": "Nigeria Attack Leaves 18 Dead as Republican Warns of Christian Persecution &nbsp;&nbsp; Newsweek",
+      "url": "https://www.newsweek.com/nigeria-attack-leaves-18-dead-republican-warns-christian-persecution-12893857",
+      "source": "Newsweek",
+      "published": "Wed, 30 Dec 2026 11:11:00 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "الكاميرون تقول إن 12 جنديا قتلوا في كمين ببحيرة تشاد - أنتيغوا نيوز",
+      "description": "الكاميرون تقول إن 12 جنديًا قتلوا في كمين ببحيرة تشاد    أنتيغوا نيوز",
+      "summary": "الكاميرون تقول إن 12 جنديًا قتلوا في كمين ببحيرة تشاد    أنتيغوا نيوز",
+      "original_title": "Cameroon says 12 soldiers killed in Lake Chad ambush - Antigua News",
+      "original_description": "Cameroon says 12 soldiers killed in Lake Chad ambush &nbsp;&nbsp; Antigua News",
+      "url": "https://antigua.news/2026/12/30/cameroon-lake-chad-ambush-soldiers-nigeria-border",
+      "source": "Antigua News",
+      "published": "Wed, 30 Dec 2026 11:05:07 GMT",
+      "category": "sahel",
+      "region": "africa"
+    },
+    {
+      "title": "القوات الروسية تتسلم عددًا أقل من مقاتلات Su-35 في عام 2026 مع تحويل الإنتاج لتسليح إيران وإثيوبيا - مجلة Military Watch",
+      "description": "تلقت القوات الروسية عددًا أقل من مقاتلات Su-35 في عام 2026 مع تحويل الإنتاج لتسليح إيران وإثيوبيا    مجلة Military Watch",
+      "summary": "تلقت القوات الروسية عددًا أقل من مقاتلات Su-35 في عام 2026 مع تحويل الإنتاج لتسليح إيران وإثيوبيا    مجلة Military Watch",
+      "original_title": "Russian Forces Received Less Su-35 Fighters in 2026 as Production Diverted to Arm Iran and Ethiopia - Military Watch Magazine",
+      "original_description": "Russian Forces Received Less Su-35 Fighters in 2026 as Production Diverted to Arm Iran and Ethiopia &nbsp;&nbsp; Military Watch Magazine",
+      "url": "https://militarywatchmagazine.com/article/russian-forces-less-su35-2026-arm-iran-ethiopia",
+      "source": "Military Watch Magazine",
+      "published": "Wed, 30 Dec 2026 11:02:27 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "ستنفق أوكرانيا مليار يورو من قرضها الدفاعي للاتحاد الأوروبي على الطائرات بدون طيار والصواريخ وإنتاج الدفاع الجوي - صناعة الدفاع أوروبا",
+      "description": "ستنفق أوكرانيا مليار يورو من قرضها الدفاعي من الاتحاد الأوروبي على الطائرات بدون طيار والصواريخ وإنتاج الدفاع الجوي    صناعة الدفاع في أوروبا",
+      "summary": "ستنفق أوكرانيا مليار يورو من قرضها الدفاعي من الاتحاد الأوروبي على الطائرات بدون طيار والصواريخ وإنتاج الدفاع الجوي    صناعة الدفاع في أوروبا",
+      "original_title": "Ukraine will spend €1 billion of its EU defence loan on drones, missiles and air defence production - Defence Industry Europe",
+      "original_description": "Ukraine will spend €1 billion of its EU defence loan on drones, missiles and air defence production &nbsp;&nbsp; Defence Industry Europe",
+      "url": "https://defence-industry.eu/ukraine-will-spend-e1-billion-of-its-eu-defence-loan-on-drones-missiles-and-air-defence-production",
+      "source": "Defence Industry Europe",
+      "published": "Wed, 30 Dec 2026 10:58:20 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "المتحدث باسم الأمن الوطني العراقي أرشد الحاكم: ضبط أكثر من 155 صهريجًا لتهريب النفط",
+      "description": "المتحدث باسم الأمن الوطني العراقي أرشد الحاكم: ضبط أكثر من 155 صهريجًا لتهريب النفط و4 آلاف طن من المواد الغذائية المهربة.. واسترداد أكثر من 1.7 تريليون دينار إلى خزينة الدولة #العربية",
+      "summary": "المتحدث باسم الأمن الوطني العراقي أرشد الحاكم: ضبط أكثر من 155 صهريجًا لتهريب النفط و4 آلاف طن من المواد الغذائية المهربة.. واسترداد أكثر من 1.7 تريليون دينار إلى خزينة الدولة #العربية",
+      "original_title": "المتحدث باسم الأمن الوطني العراقي أرشد الحاكم: ضبط أكثر من 155 صهريجًا لتهريب النفط",
+      "original_description": "المتحدث باسم الأمن الوطني العراقي أرشد الحاكم: ضبط أكثر من 155 صهريجًا لتهريب النفط و4 آلاف طن من المواد الغذائية المهربة.. واسترداد أكثر من 1.7 تريليون دينار إلى خزينة الدولة #العربية",
+      "url": "https://alikhbariya.net/stories/153712cb-6d3b-45f3-bae9-1046730d1dbc/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%AB-%D8%A8%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D8%A3%D8%B1%D8%B4%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D9%83%D9%85-%D8%B6%D8%A8%D8%B7-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-155-%D8%B5%D9%87%D8%B1%D9%8A%D8%AC%D8%A7-%D9%84%D8%AA%D9%87%D8%B1%D9%8A%D8%A8",
+      "source": "العربية",
+      "published": "Wed, 30 Dec 2026 10:56:20 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "الجيش الإيراني: سنواجه أي تهديد أو اعتداء برد فوري وحاسم",
+      "description": "طهران: أعلن الجيش الإيراني في بيان له أن عناصر الجيش “لن يتوانوا عن صون استقلال البلاد وأمنها وسلامة أراضيها، وسيواجهون أي تهديد أو اعتداء يستهدف إيران بِرد فوري، وحاسم، ومؤثر”. ونقلت وكالة الجمهورية الإسلامية للأنباء (إرنا)، الأربعاء، عن الجيش الإيراني تأکيده في بيان أصدره بمناسبة ذكرى ملحمة “9 دي…",
+      "summary": "طهران: أعلن الجيش الإيراني في بيان له أن عناصر الجيش “لن يتوانوا عن صون استقلال البلاد وأمنها وسلامة أراضيها، وسيواجهون أي تهديد أو اعتداء يستهدف إيران بِرد فوري، وحاسم، ومؤثر”. ونقلت وكالة الجمهورية الإسلامية للأنباء (إرنا)، الأربعاء، عن الجيش الإيراني تأکيده في بيان أصدره بمناسبة ذكرى ملحمة “9 دي…",
+      "original_title": "الجيش الإيراني: سنواجه أي تهديد أو اعتداء برد فوري وحاسم",
+      "original_description": "طهران: أعلن الجيش الإيراني في بيان له أن عناصر الجيش “لن يتوانوا عن صون استقلال البلاد وأمنها وسلامة أراضيها، وسيواجهون أي تهديد أو اعتداء يستهدف إيران بِرد فوري، وحاسم، ومؤثر”. ونقلت وكالة الجمهورية الإسلامية للأنباء (إرنا)، الأربعاء، عن الجيش الإيراني تأکيده في بيان أصدره بمناسبة ذكرى ملحمة “9 دي…",
+      "url": "https://alikhbariya.net/stories/f8fcd1e0-377b-4563-a916-daf956f8f252/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%B3%D9%86%D9%88%D8%A7%D8%AC%D9%87-%D8%A3%D9%8A-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A3%D9%88-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A8%D8%B1%D8%AF-%D9%81%D9%88%D8%B1%D9%8A-%D9%88%D8%AD%D8%A7%D8%B3%D9%85",
+      "source": "القدس العربي",
+      "published": "Wed, 30 Dec 2026 10:53:44 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "وفد بيروتي لنواف لسلام: أين الأجهزة الأمنية مما يحصل؟",
+      "description": "استقبل رئيس الحكومة اللبنانينواف سلام في السرايا الحكومية وفد لقاء الأربعاء البيروتي برئاسة المحامي رامي عيتاني،الذي عبّر عن دعمه للرئيس سلام والمواقف التي يتّخذها.وألقى المحامي عيتاني كلمةً قال فيها:دولة الرئيس جئنا اليوم لنعبّر لكم عن اعتزازنا بمسيرتكم القضائية والديبلوماسية، ونفخر بابن بيروت الذ…",
+      "summary": "استقبل رئيس الحكومة اللبنانينواف سلام في السرايا الحكومية وفد لقاء الأربعاء البيروتي برئاسة المحامي رامي عيتاني،الذي عبّر عن دعمه للرئيس سلام والمواقف التي يتّخذها.وألقى المحامي عيتاني كلمةً قال فيها:دولة الرئيس جئنا اليوم لنعبّر لكم عن اعتزازنا بمسيرتكم القضائية والديبلوماسية، ونفخر بابن بيروت الذ…",
+      "original_title": "وفد بيروتي لنواف لسلام: أين الأجهزة الأمنية مما يحصل؟",
+      "original_description": "استقبل رئيس الحكومة اللبنانينواف سلام في السرايا الحكومية وفد لقاء الأربعاء البيروتي برئاسة المحامي رامي عيتاني،الذي عبّر عن دعمه للرئيس سلام والمواقف التي يتّخذها.وألقى المحامي عيتاني كلمةً قال فيها:دولة الرئيس جئنا اليوم لنعبّر لكم عن اعتزازنا بمسيرتكم القضائية والديبلوماسية، ونفخر بابن بيروت الذ…",
+      "url": "https://alikhbariya.net/stories/b7a2be6d-d3a1-4348-9586-48731d6f4831/%D9%88%D9%81%D8%AF-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA%D9%8A-%D9%84%D9%86%D9%88%D8%A7%D9%81-%D9%84%D8%B3%D9%84%D8%A7%D9%85-%D8%A3%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%85%D9%85%D8%A7-%D9%8A%D8%AD%D8%B5%D9%84",
+      "source": "النهار",
+      "published": "Wed, 30 Dec 2026 10:53:00 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "مجمع الشفاء الطبي يعلن استشهاد فلسطيني متأثرا بجراحه إثر غارة إسرائيلية سابقة",
+      "description": "استشهاد فلسطيني متأثرا بجراحه إثر غارة إسرائيلية سابقة على مخيم جباليا بالتزامن مع قصف مدفعي وإطلاق نار متواصل على مناطق مختلفة بغزة #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.c…",
+      "summary": "استشهاد فلسطيني متأثرا بجراحه إثر غارة إسرائيلية سابقة على مخيم جباليا بالتزامن مع قصف مدفعي وإطلاق نار متواصل على مناطق مختلفة بغزة #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.c…",
+      "original_title": "مجمع الشفاء الطبي يعلن استشهاد فلسطيني متأثرا بجراحه إثر غارة إسرائيلية سابقة",
+      "original_description": "استشهاد فلسطيني متأثرا بجراحه إثر غارة إسرائيلية سابقة على مخيم جباليا بالتزامن مع قصف مدفعي وإطلاق نار متواصل على مناطق مختلفة بغزة #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶ https://instagram.c…",
+      "url": "https://alikhbariya.net/stories/7667cae1-701c-4287-ba3f-2a22cdee4480/%D9%85%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D8%B4%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D8%B7%D8%A8%D9%8A-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D8%B4%D9%87%D8%A7%D8%AF-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A-%D9%85%D8%AA%D8%A3%D8%AB%D8%B1%D8%A7-%D8%A8%D8%AC%D8%B1%D8%A7%D8%AD%D9%87-%D8%A5%D8%AB%D8%B1-%D8%BA%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B3%D8%A7%D8%A8%D9%82%D8%A9",
+      "source": "الجزيرة نت",
+      "published": "Wed, 30 Dec 2026 10:49:57 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "صدام حفتر يؤدي اليمين قائداً لجيش شرق ليبيا - The Defense Post",
+      "description": "صدام حفتر يؤدي اليمين قائداً لجيش شرق ليبيا    مركز الدفاع",
+      "summary": "صدام حفتر يؤدي اليمين قائداً لجيش شرق ليبيا    مركز الدفاع",
+      "original_title": "Saddam Haftar Sworn In as Commander of Eastern Libya’s Army - The Defense Post",
+      "original_description": "Saddam Haftar Sworn In as Commander of Eastern Libya’s Army &nbsp;&nbsp; The Defense Post",
+      "url": "https://thedefensepost.com/2026/12/30/libya-saddam-haftar-sworn-in",
+      "source": "The Defense Post",
+      "published": "Wed, 30 Dec 2026 10:45:39 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "النشرة الصباحية | الجيش السوداني يسقط 25 مسيّرة قادمة من إثيوبيا.. والخرطوم تتوعد بالأدلة",
+      "description": "أعلن مصدر عسكري سوداني أن الجيش أسقط 25 مسيّرة انتحارية في أجواء مدينة القضارف شرقي البلاد، مؤكداً أن المسيّرات انطلقت من قاعدة أسوسا داخل إثيوبيا، وحاولت استهداف مواقع مدنية وعسكرية، قبل أن تتعامل معها الدفاعات الجوية وتدمرها. وفي تصعيد سياسي، دعا رئيس الوزراء السوداني كامل إدريس مجلس الأمن إلى عق…",
+      "summary": "أعلن مصدر عسكري سوداني أن الجيش أسقط 25 مسيّرة انتحارية في أجواء مدينة القضارف شرقي البلاد، مؤكداً أن المسيّرات انطلقت من قاعدة أسوسا داخل إثيوبيا، وحاولت استهداف مواقع مدنية وعسكرية، قبل أن تتعامل معها الدفاعات الجوية وتدمرها. وفي تصعيد سياسي، دعا رئيس الوزراء السوداني كامل إدريس مجلس الأمن إلى عق…",
+      "original_title": "النشرة الصباحية | الجيش السوداني يسقط 25 مسيّرة قادمة من إثيوبيا.. والخرطوم تتوعد بالأدلة",
+      "original_description": "أعلن مصدر عسكري سوداني أن الجيش أسقط 25 مسيّرة انتحارية في أجواء مدينة القضارف شرقي البلاد، مؤكداً أن المسيّرات انطلقت من قاعدة أسوسا داخل إثيوبيا، وحاولت استهداف مواقع مدنية وعسكرية، قبل أن تتعامل معها الدفاعات الجوية وتدمرها. وفي تصعيد سياسي، دعا رئيس الوزراء السوداني كامل إدريس مجلس الأمن إلى عق…",
+      "url": "https://alikhbariya.net/stories/5a5ad947-e850-494c-b0f0-3171b70c2eb5/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%8A%D8%B3%D9%82%D8%B7-25-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D9%82%D8%A7%D8%AF%D9%85%D8%A9-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85-%D8%AA%D8%AA%D9%88%D8%B9%D8%AF",
+      "source": "العربية",
+      "published": "Wed, 30 Dec 2026 10:40:49 GMT",
+      "category": "international",
+      "region": "africa"
+    },
+    {
+      "title": "النرويج تقول إنه تم تركيب أول رادار من أصل 11 رادارًا من طراز Lockheed Martin TPY-4، مما يعزز \"عيون الناتو في الشمال\" - صناعة الدفاع أوروبا",
+      "description": "النرويج تعلن عن تركيب أول رادار من أصل 11 رادارًا من طراز Lockheed Martin TPY-4، مما يعزز \"عيون الناتو في الشمال\"    Defense Industry Europe",
+      "summary": "النرويج تعلن عن تركيب أول رادار من أصل 11 رادارًا من طراز Lockheed Martin TPY-4، مما يعزز \"عيون الناتو في الشمال\"    Defense Industry Europe",
+      "original_title": "Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening 'NATO's eyes in the north' - Defence Industry Europe",
+      "original_description": "Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening 'NATO's eyes in the north' &nbsp;&nbsp; Defence Industry Europe",
+      "url": "https://defence-industry.eu/norway-says-first-of-11-lockheed-martin-tpy-4-radars-installed-strengthening-natos-eyes-in-the-north",
+      "source": "Defence Industry Europe",
+      "published": "Wed, 30 Dec 2026 10:39:54 GMT",
+      "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "الكاميرون تقول إن متشددين قتلوا 12 جنديا في كمين على الحدود - Reuters",
+      "description": "الكاميرون تقول إن مسلحين قتلوا 12 جنديًا في كمين على الحدود    رويترز",
+      "summary": "الكاميرون تقول إن مسلحين قتلوا 12 جنديًا في كمين على الحدود    رويترز",
+      "original_title": "Cameroon says militants kill 12 soldiers in border ambush - Reuters",
+      "original_description": "Cameroon says militants kill 12 soldiers in border ambush &nbsp;&nbsp; Reuters",
+      "url": "https://www.reuters.com/world/africa/cameroon-says-militants-kill-12-soldiers-border-ambush-2026-12-30",
+      "source": "Reuters",
+      "published": "Wed, 30 Dec 2026 10:36:18 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "الكاميرون تقول إن مسلحين قتلوا 12 جنديا في كمين على الحدود - إنترناسيونالي",
+      "description": "الكاميرون تقول إن المسلحين قتلوا 12 جنديًا في كمين على الحدود    إنترناسيونالي",
+      "summary": "الكاميرون تقول إن المسلحين قتلوا 12 جنديًا في كمين على الحدود    إنترناسيونالي",
+      "original_title": "Cameroon says militants kill 12 soldiers in border ambush - Internazionale",
+      "original_description": "Cameroon says militants kill 12 soldiers in border ambush &nbsp;&nbsp; Internazionale",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/cameroon-says-militants-kill-12-soldiers-in-border-ambush",
+      "source": "Internazionale",
+      "published": "Wed, 30 Dec 2026 10:36:02 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "المغرب: البرلمان يوافق على إنشاء وكالة الصناعات الدفاعية DIFAA - Atlasinfo",
+      "description": "المغرب: البرلمان يوافق على إنشاء وكالة الصناعات الدفاعية DIFAA   Atlasinfo",
+      "summary": "المغرب: البرلمان يوافق على إنشاء وكالة الصناعات الدفاعية DIFAA   Atlasinfo",
+      "original_title": "Maroc : le Parlement approuve la création de l’Agence de l’industrie de défense DIFAA - Atlasinfo",
+      "original_description": "Maroc : le Parlement approuve la création de l’Agence de l’industrie de défense DIFAA &nbsp;&nbsp; Atlasinfo",
+      "url": "https://atlasinfo.fr/maroc-le-parlement-approuve-la-creation-de-lagence-de-lindustrie-de-defense-difaa",
+      "source": "Atlasinfo",
+      "published": "Wed, 30 Dec 2026 10:35:26 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "من منطقة الساحل إلى الصومال، يشكل تهديد العبوات الناسفة في أفريقيا اختبارًا للأنظمة الوطنية - DefenceWeb",
+      "description": "من منطقة الساحل إلى الصومال، يشكل تهديد العبوات الناسفة في أفريقيا اختبارًا للأنظمة الوطنية    DefenseWeb",
+      "summary": "من منطقة الساحل إلى الصومال، يشكل تهديد العبوات الناسفة في أفريقيا اختبارًا للأنظمة الوطنية    DefenseWeb",
+      "original_title": "From the Sahel to Somalia, Africa’s IED threat is testing national systems - DefenceWeb",
+      "original_description": "From the Sahel to Somalia, Africa’s IED threat is testing national systems &nbsp;&nbsp; DefenceWeb",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0NZLS1qaThpeVlwNXZRbHJJMmF4b2pxZk1RWkhuX1p4RHo2ek5mNDVwMlVVcEVjTl9CSVlSeTUzZkc5ZVZZQk0tZklLSkkyaVk3aTlRRlVEUG14cHlGanBFNDlaLXhXR285TS1TVzAxTDVSZ1AwSFZhOFR6RG9ZMW54YU1IM3pUcm5EeVFOeGQxZ1otQmtzNVBENHVBUDVNMi1NMTVkNkxlMDhIc3lGUkFQRQ?oc=5",
+      "source": "DefenceWeb",
+      "published": "Wed, 30 Dec 2026 10:35:11 GMT",
+      "category": "sahel",
+      "region": "africa"
+    },
+    {
+      "title": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود - صحيفة بيتسفيل ديلي جارد",
+      "description": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    The Batesville Daily Guard",
+      "summary": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    The Batesville Daily Guard",
+      "original_title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting - The Batesville Daily Guard",
+      "original_description": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting &nbsp;&nbsp; The Batesville Daily Guard",
+      "url": "https://www.guardonline.com/news/world/ethiopia-accuses-sudan-s-army-of-trying-to-drag-it-into-civil-war-as-thousands/article_0924af63-1b53-5bfc-8ce4-05f391d72327.html",
+      "source": "The Batesville Daily Guard",
+      "published": "Wed, 30 Dec 2026 10:35:03 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود - Goshen News",
+      "description": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    Goshen News",
+      "summary": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    Goshen News",
+      "original_title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting - Goshen News",
+      "original_description": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting &nbsp;&nbsp; Goshen News",
+      "url": "https://www.goshennews.com/news/national_news/ethiopia-accuses-sudan-s-army-of-trying-to-drag-it-into-civil-war-as-thousands/article_63da2eca-4c04-5aa8-93cf-8c08857cecdd.html",
+      "source": "Goshen News",
+      "published": "Wed, 30 Dec 2026 10:35:03 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود - ذا هيل",
+      "description": "تتهم إثيوبيا الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    التل",
+      "summary": "تتهم إثيوبيا الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    التل",
+      "original_title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting - The Hill",
+      "original_description": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting &nbsp;&nbsp; The Hill",
+      "url": "https://thehill.com/homenews/ap/ap-international/ap-ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting",
+      "source": "The Hill",
+      "published": "Wed, 30 Dec 2026 10:35:00 GMT",
+      "category": "rest",
+      "region": "africa"
     },
     {
       "title": "إثيوبيا تتهم الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود - واشنطن بوست",
@@ -26,6 +350,30 @@
       "region": "africa"
     },
     {
+      "title": "تقوم دولتان من دول الناتو بشراء رادارات جديدة في وقت واحد لتحسين مراقبة مجالهما الجوي. -Vietnam.vn",
+      "description": "تقوم دولتان من دول الناتو بشراء رادارات جديدة في وقت واحد لتحسين مراقبة مجالهما الجوي.    فيتنام.vn",
+      "summary": "تقوم دولتان من دول الناتو بشراء رادارات جديدة في وقت واحد لتحسين مراقبة مجالهما الجوي.    فيتنام.vn",
+      "original_title": "Deux pays de l'OTAN achètent simultanément de nouveaux radars pour améliorer la surveillance de leur espace aérien. - Vietnam.vn",
+      "original_description": "Deux pays de l'OTAN achètent simultanément de nouveaux radars pour améliorer la surveillance de leur espace aérien. &nbsp;&nbsp; Vietnam.vn",
+      "url": "https://www.vietnam.vn/fr/hai-nuoc-nato-dong-loat-mua-radar-moi-tang-cuong-giam-sat-khong-phan",
+      "source": "Vietnam.vn",
+      "published": "Wed, 30 Dec 2026 10:33:33 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "نازحو العراق في 2026.. عام استعادة المدن من قبضة الفصائل المسلحة",
+      "description": "مخيم للنازحين جنوبي بغداد، 16 ديسمبر 2026 (أحمد الربيعي/فرانس برس)",
+      "summary": "مخيم للنازحين جنوبي بغداد، 16 ديسمبر 2026 (أحمد الربيعي/فرانس برس)",
+      "original_title": "نازحو العراق في 2026.. عام استعادة المدن من قبضة الفصائل المسلحة",
+      "original_description": "مخيم للنازحين جنوبي بغداد، 16 ديسمبر 2026 (أحمد الربيعي/فرانس برس)",
+      "url": "https://www.alaraby.co.uk/society/%D9%86%D8%A7%D8%B2%D8%AD%D9%88-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%81%D9%8A-2026-%D8%B9%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86-%D9%85%D9%86-%D9%82%D8%A8%D8%B6%D8%A9-%D8%A7%D9%84%D9%81%D8%B5%D8%A7%D8%A6%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%AD%D8%A9",
+      "source": "alaraby.co.uk",
+      "published": "Wed, 30 Dec 2026 12:31:54 +0200",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "بنغلادش: عملية أمنية واسعة بعد تعثر عودة الشيخة حسينة",
       "description": "الشيخة حسينة لدى وصولها إلى معبر بيتربول الحدودي، 28 ديسمبر 2026 (Getty)",
       "summary": "الشيخة حسينة لدى وصولها إلى معبر بيتربول الحدودي، 28 ديسمبر 2026 (Getty)",
@@ -38,6 +386,30 @@
       "region": "world"
     },
     {
+      "title": "اشتباكات عنيفة في جبهات تعز وسط تصعيد حوثي ومعاناة إنسانية متفاقمة جراء الحصار",
+      "description": "في تعز اليمنية، تتواصل الاشتباكات العنيفة على جبهات عدة، وسط اتهامات للحوثيين باستهداف أحياء سكنية ومحاولات التسلل إلى مواقع القوات الحكومية وأسفرت المواجهات، وفق مكتب شؤون الحصار، عن مقتل مدنيين بينهم طفل وإصابة 7 آخرين، بالتزامن مع تفاقم الأزمة الإنسانية جراء الحصار، رغم إدخال الصليب الأحمر 6 شاح…",
+      "summary": "في تعز اليمنية، تتواصل الاشتباكات العنيفة على جبهات عدة، وسط اتهامات للحوثيين باستهداف أحياء سكنية ومحاولات التسلل إلى مواقع القوات الحكومية وأسفرت المواجهات، وفق مكتب شؤون الحصار، عن مقتل مدنيين بينهم طفل وإصابة 7 آخرين، بالتزامن مع تفاقم الأزمة الإنسانية جراء الحصار، رغم إدخال الصليب الأحمر 6 شاح…",
+      "original_title": "اشتباكات عنيفة في جبهات تعز وسط تصعيد حوثي ومعاناة إنسانية متفاقمة جراء الحصار",
+      "original_description": "في تعز اليمنية، تتواصل الاشتباكات العنيفة على جبهات عدة، وسط اتهامات للحوثيين باستهداف أحياء سكنية ومحاولات التسلل إلى مواقع القوات الحكومية وأسفرت المواجهات، وفق مكتب شؤون الحصار، عن مقتل مدنيين بينهم طفل وإصابة 7 آخرين، بالتزامن مع تفاقم الأزمة الإنسانية جراء الحصار، رغم إدخال الصليب الأحمر 6 شاح…",
+      "url": "https://alikhbariya.net/stories/0d7597f1-c11b-415e-bbf1-10344af67db8/%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%81%D9%8A-%D8%AC%D8%A8%D9%87%D8%A7%D8%AA-%D8%AA%D8%B9%D8%B2-%D9%88%D8%B3%D8%B7-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%AD%D9%88%D8%AB%D9%8A-%D9%88%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%A9-%D8%A5%D9%86%D8%B3%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D8%AA%D9%81%D8%A7%D9%82%D9%85%D8%A9-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1",
+      "source": "الجزيرة نت",
+      "published": "Wed, 30 Dec 2026 10:30:21 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
+      "title": "تقرير: قصف الحوثيين للسعودية فائدة اقتصادية للإمارات... كيف؟",
+      "description": "هوت حرب إيران بنشاط الصفقات في الخليج، من اندماج واستحواذ وطروحات عامة أولية، إلى أدنى مستوى منذ ثماني سنوات. مصرفيون في الإمارات يبدون تفاؤلاً، لكنهم يتوقعون تراجعاً في السعودية، التي تملك أكبر اقتصاد في العالم العربي.",
+      "summary": "هوت حرب إيران بنشاط الصفقات في الخليج، من اندماج واستحواذ وطروحات عامة أولية، إلى أدنى مستوى منذ ثماني سنوات. مصرفيون في الإمارات يبدون تفاؤلاً، لكنهم يتوقعون تراجعاً في السعودية، التي تملك أكبر اقتصاد في العالم العربي.",
+      "original_title": "تقرير: قصف الحوثيين للسعودية فائدة اقتصادية للإمارات... كيف؟",
+      "original_description": "هوت حرب إيران بنشاط الصفقات في الخليج، من اندماج واستحواذ وطروحات عامة أولية، إلى أدنى مستوى منذ ثماني سنوات. مصرفيون في الإمارات يبدون تفاؤلاً، لكنهم يتوقعون تراجعاً في السعودية، التي تملك أكبر اقتصاد في العالم العربي.",
+      "url": "https://alikhbariya.net/stories/41ed25c0-c8e2-49df-b2d1-d81ccebfe9d8/%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D9%82%D8%B5%D9%81-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%84%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D9%8A%D9%81",
+      "source": "دويتشه فيله عربية",
+      "published": "Wed, 30 Dec 2026 10:29:00 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
       "title": "الكاميرون: مقتل 12 جنديًا في هجوم قرب الحدود مع نيجيريا - الأناضول أجانسي",
       "description": "الكاميرون: مقتل 12 جنديًا في هجوم قرب الحدود مع نيجيريا    Anadolu Ajansı",
       "summary": "الكاميرون: مقتل 12 جنديًا في هجوم قرب الحدود مع نيجيريا    Anadolu Ajansı",
@@ -45,9 +417,21 @@
       "original_description": "Cameroun : 12 militaires tués dans une attaque près de la frontière avec le Nigéria &nbsp;&nbsp; Anadolu Ajansı",
       "url": "https://www.aa.com.tr/fr/politique/cameroun-12-militaires-tu%C3%A9s-dans-une-attaque-pr%C3%A8s-de-la-fronti%C3%A8re-avec-le-nig%C3%A9ria/4175654",
       "source": "Anadolu Ajansı",
-      "published": "Wed, 30 Dec 2026 10:26:06 GMT",
+      "published": "Wed, 30 Dec 2026 10:26:50 GMT",
       "category": "rest",
       "region": "africa"
+    },
+    {
+      "title": "التحالف يعلن اعتراض مسيرتين جنوب وغرب السعودية وصاروخي كروز",
+      "description": "التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقهما الحوثيين باتجاه جنوب وغرب المملكة، وسنرد عسكريا على مصادر التهديد لحماية المدنيين والأعيان المدنية #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶…",
+      "summary": "التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقهما الحوثيين باتجاه جنوب وغرب المملكة، وسنرد عسكريا على مصادر التهديد لحماية المدنيين والأعيان المدنية #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶…",
+      "original_title": "التحالف يعلن اعتراض مسيرتين جنوب وغرب السعودية وصاروخي كروز",
+      "original_description": "التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقهما الحوثيين باتجاه جنوب وغرب المملكة، وسنرد عسكريا على مصادر التهديد لحماية المدنيين والأعيان المدنية #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerachannel ▶Instagram▶…",
+      "url": "https://alikhbariya.net/stories/98c8074e-1049-4a2e-9beb-8d8558681b8d/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%8A%D9%86-%D8%AC%D9%86%D9%88%D8%A8-%D9%88%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A-%D9%83%D8%B1%D9%88%D8%B2",
+      "source": "الجزيرة نت",
+      "published": "Wed, 30 Dec 2026 10:26:00 GMT",
+      "category": "rest",
+      "region": "world"
     },
     {
       "title": "الجزائر تتخذ \"خطوة استثنائية\" بقواتها في النيجر - DefenceWeb",
@@ -74,15 +458,39 @@
       "region": "africa"
     },
     {
+      "title": "تتهم إثيوبيا الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود",
+      "description": "تتهم إثيوبيا الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    WSLS",
+      "summary": "تتهم إثيوبيا الجيش السوداني بمحاولة جره إلى حرب أهلية مع فرار الآلاف من القتال على الحدود    WSLS",
+      "original_title": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting - WSLS",
+      "original_description": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting &nbsp;&nbsp; WSLS",
+      "url": "https://www.wsls.com/news/world/2026/12/30/ethiopia-accuses-sudans-army-of-trying-to-drag-it-into-civil-war-as-thousands-flee-border-fighting",
+      "source": "WSLS",
+      "published": "Wed, 30 Dec 2026 10:20:20 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
       "title": "صدام حفتر يؤدي القسم كقائد للجيش الليبي - صوت نيجيريا",
-      "description": "صدام حفتر في ليبيا يؤدي القسم كقائد للجيش    صوت نيجيريا",
-      "summary": "صدام حفتر في ليبيا يؤدي القسم كقائد للجيش    صوت نيجيريا",
+      "description": "صدام حفتر في ليبيا يؤدي اليمين كقائد للجيش    صوت نيجيريا",
+      "summary": "صدام حفتر في ليبيا يؤدي اليمين كقائد للجيش    صوت نيجيريا",
       "original_title": "Libya’s Saddam Haftar Takes Oath as Army Chief - Voice of Nigeria",
       "original_description": "Libya’s Saddam Haftar Takes Oath as Army Chief &nbsp;&nbsp; Voice of Nigeria",
       "url": "https://von.gov.ng/libyas-saddam-haftar-takes-oath-as-army-chief",
       "source": "Voice of Nigeria",
       "published": "Wed, 30 Dec 2026 10:14:51 GMT",
       "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "موزمبيق: آفاق أمنية واقتصادية هشة - كريندو",
+      "description": "موزمبيق: آفاق أمنية واقتصادية هشة    Credendo",
+      "summary": "موزمبيق: آفاق أمنية واقتصادية هشة    Credendo",
+      "original_title": "Mozambique: A fragile security and economic outlook - Credendo",
+      "original_description": "Mozambique: A fragile security and economic outlook &nbsp;&nbsp; Credendo",
+      "url": "https://credendo.com/en/knowledge-hub/mozambique-fragile-security-and-economic-outlook",
+      "source": "Credendo",
+      "published": "Wed, 30 Dec 2026 10:14:27 GMT",
+      "category": "rest",
       "region": "africa"
     },
     {
@@ -122,9 +530,21 @@
       "region": "world"
     },
     {
+      "title": "اعتقالات بالضفة وغارات باليمن وتصعيد في أوكرانيا - مرصد الظهيرة",
+      "description": "مرصد الظهيرة | حملة اعتقالات إسرائيلية بالضفة، وغارات باليمن، وتصعيد روسي أوكراني، ومسيرات في دكا ترفض عودة الشيخة حسينة وسط قلق من التسهيلات الهندية #الجزيرة #الأخبار #مرصد_الظهيرة #الضفة_الغربية #اليمن #روسيا_وأوكرانيا #بنغلاديش #الشيخة_حسينة ===================== تابعونا على منصات الجزيرة الرقمي…",
+      "summary": "مرصد الظهيرة | حملة اعتقالات إسرائيلية بالضفة، وغارات باليمن، وتصعيد روسي أوكراني، ومسيرات في دكا ترفض عودة الشيخة حسينة وسط قلق من التسهيلات الهندية #الجزيرة #الأخبار #مرصد_الظهيرة #الضفة_الغربية #اليمن #روسيا_وأوكرانيا #بنغلاديش #الشيخة_حسينة ===================== تابعونا على منصات الجزيرة الرقمي…",
+      "original_title": "اعتقالات بالضفة وغارات باليمن وتصعيد في أوكرانيا - مرصد الظهيرة",
+      "original_description": "مرصد الظهيرة | حملة اعتقالات إسرائيلية بالضفة، وغارات باليمن، وتصعيد روسي أوكراني، ومسيرات في دكا ترفض عودة الشيخة حسينة وسط قلق من التسهيلات الهندية #الجزيرة #الأخبار #مرصد_الظهيرة #الضفة_الغربية #اليمن #روسيا_وأوكرانيا #بنغلاديش #الشيخة_حسينة ===================== تابعونا على منصات الجزيرة الرقمي…",
+      "url": "https://alikhbariya.net/stories/d9f77f95-6200-43c1-888f-763d6149dece/%D8%A7%D8%B9%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B6%D9%81%D8%A9-%D9%88%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%88%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%85%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D8%B8%D9%87%D9%8A%D8%B1%D8%A9",
+      "source": "الجزيرة نت",
+      "published": "Wed, 30 Dec 2026 10:05:10 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة - ستريتس تايمز",
-      "description": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    The Straits Times",
-      "summary": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    The Straits Times",
+      "description": "رئيس جمهورية الكونغو ساسو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    The Straits Times",
+      "summary": "رئيس جمهورية الكونغو ساسو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    The Straits Times",
       "original_title": "Congo Republic's Sassou pardons two former challengers accused of amassing weapons - The Straits Times",
       "original_description": "Congo Republic's Sassou pardons two former challengers accused of amassing weapons &nbsp;&nbsp; The Straits Times",
       "url": "https://www.straitstimes.com/world/congo-republics-sassou-pardons-two-former-challengers-accused-of-amassing-weapons",
@@ -158,9 +578,9 @@
       "region": "world"
     },
     {
-      "title": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة - إنترناسيونالي",
-      "description": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    إنترناسيونالي",
-      "summary": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    إنترناسيونالي",
+      "title": "ساسو من جمهورية الكونغو يعفو عن اثنين من المنافسين السابقين المتهمين بجمع الأسلحة - إنترناسيونالي",
+      "description": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    الانترناسيونالي",
+      "summary": "ساسو من جمهورية الكونغو يعفو عن اثنين من منافسيه السابقين المتهمين بجمع الأسلحة    الانترناسيونالي",
       "original_title": "Congo Republic’s Sassou pardons two former challengers accused of amassing weapons - Internazionale",
       "original_description": "Congo Republic’s Sassou pardons two former challengers accused of amassing weapons &nbsp;&nbsp; Internazionale",
       "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/congo-republic-s-sassou-pardons-two-former-challengers-accused-of-amassing-weapons",
@@ -218,7 +638,7 @@
       "region": "world"
     },
     {
-      "title": "فرنسا تفتح الباب لإسقاط الصواريخ الروسية فوق أوكرانيا - UNITED24 Media",
+      "title": "فرنسا تفتح الباب أمام إسقاط الصواريخ الروسية فوق أوكرانيا الإخبارية",
       "description": "فرنسا تفتح الباب أمام إسقاط الصواريخ الروسية فوق أوكرانيا    وسائل الإعلام UNITED24",
       "summary": "فرنسا تفتح الباب أمام إسقاط الصواريخ الروسية فوق أوكرانيا    وسائل الإعلام UNITED24",
       "original_title": "France Opens Door to Shooting Down Russian Missiles Over Ukraine - UNITED24 Media",
@@ -273,18 +693,18 @@
       "original_description": "\"Important in the defense of Sweden and our allies in NATO\": Stockholm stocks its far north with $12 million of meals that keep for 25 years &nbsp;&nbsp; Euromaidan Press",
       "url": "https://euromaidanpress.com/2026/12/30/important-in-the-defense-of-sweden-and-our-allies-in-nato-stockholm-stocks-its-far-north-with-12-million-of-meals-that-keep-for-25-years",
       "source": "Euromaidan Press",
-      "published": "Wed, 30 Dec 2026 09:40:35 GMT",
+      "published": "Wed, 30 Dec 2026 09:41:34 GMT",
       "category": "international",
       "region": "world"
     },
     {
       "title": "بنغلادش تطلق حملة أمنية بعد تعثر عودة الشيخة حسينة من الهند",
-      "description": "أطلقت بنغلادش عملية أمنية على مستوى البلاد بمشاركة الجيش والشرطة وأجهزة المخابرات، بعدما أثار تعثر محاولة رئيسة الوزراء السابقة المعزولة الشيخة حسينة العودة من الهند أعمال عنف ومخاوف من حملة أوسع ضد حزبها وأنصاره.وقال وزير الداخلية صلاح الدين أحمد في وقت متأخر من مساء أمس الثلاثاء إنَّ العملية تهدف…",
-      "summary": "أطلقت بنغلادش عملية أمنية على مستوى البلاد بمشاركة الجيش والشرطة وأجهزة المخابرات، بعدما أثار تعثر محاولة رئيسة الوزراء السابقة المعزولة الشيخة حسينة العودة من الهند أعمال عنف ومخاوف من حملة أوسع ضد حزبها وأنصاره.وقال وزير الداخلية صلاح الدين أحمد في وقت متأخر من مساء أمس الثلاثاء إنَّ العملية تهدف…",
+      "description": "أطلقت بنغلادش عملية أمنية على مستوى البلاد بمشاركة الجيش والشرطة وأجهزة المخابرات، بعدما أثار تعثر محاولة رئيسة الوزراء السابقة المعزولة الشيخة حسينة العودة من الهند أعمال عنف ومخاوف من حملة أوسع ضد حزبها وأنصاره.وقال وزير الداخلية صلاح الدين أحمد في وقت متأخر من مساء أمس الثلاثاء إنَّ العملية تهدف… — تغطية من 3 مصادر: العربي الجديد، القدس العربي، النهار.",
+      "summary": "أطلقت بنغلادش عملية أمنية على مستوى البلاد بمشاركة الجيش والشرطة وأجهزة المخابرات، بعدما أثار تعثر محاولة رئيسة الوزراء السابقة المعزولة الشيخة حسينة العودة من الهند أعمال عنف ومخاوف من حملة أوسع ضد حزبها وأنصاره.وقال وزير الداخلية صلاح الدين أحمد في وقت متأخر من مساء أمس الثلاثاء إنَّ العملية تهدف… — تغطية من 3 مصادر: العربي الجديد، القدس العربي، النهار.",
       "original_title": "بنغلادش تطلق حملة أمنية بعد تعثر عودة الشيخة حسينة من الهند",
-      "original_description": "أطلقت بنغلادش عملية أمنية على مستوى البلاد بمشاركة الجيش والشرطة وأجهزة المخابرات، بعدما أثار تعثر محاولة رئيسة الوزراء السابقة المعزولة الشيخة حسينة العودة من الهند أعمال عنف ومخاوف من حملة أوسع ضد حزبها وأنصاره.وقال وزير الداخلية صلاح الدين أحمد في وقت متأخر من مساء أمس الثلاثاء إنَّ العملية تهدف…",
+      "original_description": "أطلقت بنغلادش عملية أمنية على مستوى البلاد بمشاركة الجيش والشرطة وأجهزة المخابرات، بعدما أثار تعثر محاولة رئيسة الوزراء السابقة المعزولة الشيخة حسينة العودة من الهند أعمال عنف ومخاوف من حملة أوسع ضد حزبها وأنصاره.وقال وزير الداخلية صلاح الدين أحمد في وقت متأخر من مساء أمس الثلاثاء إنَّ العملية تهدف… — تغطية من 3 مصادر: العربي الجديد، القدس العربي، النهار.",
       "url": "https://alikhbariya.net/stories/ba024797-15f6-41af-853a-8232ec9bb454/%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D8%B4-%D8%AA%D8%B7%D9%84%D9%82-%D8%AD%D9%85%D9%84%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%86%D8%AF",
-      "source": "النهار",
+      "source": "alikhbariya.net",
       "published": "Wed, 30 Dec 2026 09:40:00 GMT",
       "category": "rest",
       "region": "world"
@@ -387,8 +807,8 @@
     },
     {
       "title": "ويقول ترامب إن إيران ربما زودت كوبا بالتكنولوجيا العسكرية",
-      "description": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إن إيران ربما قدمت التكنولوجيا المستخدمة في الأسلحة التي يقال إن كوبا خزنتها، مما يشير إلى أن بعض المعدات التي استهدفتها الضربات الأمريكية الأخيرة على هافانا ربما جاءت من طهران. خلال…",
-      "summary": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إن إيران ربما قدمت التكنولوجيا المستخدمة في الأسلحة التي يقال إن كوبا خزنتها، مما يشير إلى أن بعض المعدات التي استهدفتها الضربات الأمريكية الأخيرة على هافانا ربما جاءت من طهران. خلال…",
+      "description": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إن إيران ربما تكون قدمت التكنولوجيا المستخدمة في الأسلحة التي يُزعم أن كوبا قامت بتخزينها، مما يشير إلى أن بعض المعدات التي استهدفت في الضربات الأمريكية الأخيرة على هافانا ربما جاءت من طهران. خلال…",
+      "summary": "قال الرئيس الأمريكي دونالد ترامب يوم الثلاثاء إن إيران ربما تكون قدمت التكنولوجيا المستخدمة في الأسلحة التي يُزعم أن كوبا قامت بتخزينها، مما يشير إلى أن بعض المعدات التي استهدفت في الضربات الأمريكية الأخيرة على هافانا ربما جاءت من طهران. خلال…",
       "original_title": "Trump affirme que l’Iran pourrait avoir fourni à Cuba des technologies militaires",
       "original_description": "Le président américain Donald Trump a déclaré mardi que l’Iran pourrait avoir fourni les technologies utilisées dans les armes que Cuba aurait stockées, laissant entendre qu’une partie des équipements visés par les récentes frappes américaines sur La Havane pourrait provenir de Téhéran. Lors d’une…",
       "url": "https://alikhbariya.net/stories/55748b52-9f00-4c19-960d-19bf892f0a75/trump-affirme-que-l-iran-pourrait-avoir-fourni-%C3%A0-cuba-des-technologies",
@@ -435,8 +855,8 @@
     },
     {
       "title": "روته يحذر من احتمال وجود أسلحة نووية روسية في الفضاء - تركيا اليوم",
-      "description": "روته يحذر من أن الناتو يستعد لأسلحة نووية روسية محتملة في الفضاء",
-      "summary": "روته يحذر من أن الناتو يستعد لأسلحة نووية روسية محتملة في الفضاء",
+      "description": "حلف شمال الأطلسي يستعد لاحتمال وجود أسلحة نووية روسية في الفضاء، حسبما حذر روته    تركيا اليوم",
+      "summary": "حلف شمال الأطلسي يستعد لاحتمال وجود أسلحة نووية روسية في الفضاء، حسبما حذر روته    تركيا اليوم",
       "original_title": "NATO braces for possible Russian nuclear weapons in space, Rutte warns - Türkiye Today",
       "original_description": "NATO braces for possible Russian nuclear weapons in space, Rutte warns &nbsp;&nbsp; Türkiye Today",
       "url": "https://www.turkiyetoday.com/world/nato-braces-for-possible-russian-nuclear-weapons-in-space-rutte-warns-3235549",
@@ -483,8 +903,8 @@
     },
     {
       "title": "بوكو حرام وتنظيم الدولة الإسلامية في غرب أفريقيا يقتلان 12 جنديا كاميرونيا والكاميرون تقول: كيف لفّق 16 منفذا الأمر؟",
-      "description": "بوكو حرام وتنظيم الدولة الإسلامية في غرب أفريقيا يقتلان 12 جنديًا كاميرونيًا، والكاميرون تقول: كيف لفقتها 16 جهة    NewsCord",
-      "summary": "بوكو حرام وتنظيم الدولة الإسلامية في غرب أفريقيا يقتلان 12 جنديًا كاميرونيًا، والكاميرون تقول: كيف لفقتها 16 جهة    NewsCord",
+      "description": "بوكو حرام وداعش في غرب أفريقيا قتلوا 12 جنديًا كاميرونيًا، والكاميرون تقول: كيف لفقتها 16 جهة    NewsCord",
+      "summary": "بوكو حرام وداعش في غرب أفريقيا قتلوا 12 جنديًا كاميرونيًا، والكاميرون تقول: كيف لفقتها 16 جهة    NewsCord",
       "original_title": "Boko Haram, ISWAP Killed 12 Cameroonian Soldiers, Cameroon Says: how 16 outlets framed it - NewsCord",
       "original_description": "Boko Haram, ISWAP Killed 12 Cameroonian Soldiers, Cameroon Says: how 16 outlets framed it &nbsp;&nbsp; NewsCord",
       "url": "https://newscord.org/article/boko-haram-iswap-killed-12-cameroonian-soldiers-cameroon-says--Story_20261230_12CameroonSoldiersKi910b7952",
@@ -603,12 +1023,12 @@
     },
     {
       "title": "الجمعية الوطنية والانتخابات التشريعية في فرنسا تتعرض لهجوم إلكتروني",
-      "description": "تعرض الموقعان الرسميان لهجوم إلكتروني ليلة الثلاثاء إلى الأربعاء، حيث يظهر على الصفحات الرئيسية بدلاً من المحتوى المعتاد رسالة من القرصان المعلوماتي.",
-      "summary": "تعرض الموقعان الرسميان لهجوم إلكتروني ليلة الثلاثاء إلى الأربعاء، حيث يظهر على الصفحات الرئيسية بدلاً من المحتوى المعتاد رسالة من القرصان المعلوماتي.",
+      "description": "تعرّض موقع الجمعية الوطنية الفرنسية لهجوم إلكتروني ليلة أمس، ما أخرجه عن الخدمة، بحسب ما ذكرته وكالة فرانس برس. ولساعات عدة عرض الموقع صفحة سوداء. — تغطية من مصدرين: العربي الجديد، يورونيوز عربي.",
+      "summary": "تعرّض موقع الجمعية الوطنية الفرنسية لهجوم إلكتروني ليلة أمس، ما أخرجه عن الخدمة، بحسب ما ذكرته وكالة فرانس برس. ولساعات عدة عرض الموقع صفحة سوداء. — تغطية من مصدرين: العربي الجديد، يورونيوز عربي.",
       "original_title": "الجمعية الوطنية والانتخابات التشريعية في فرنسا تتعرض لهجوم إلكتروني",
-      "original_description": "تعرض الموقعان الرسميان لهجوم إلكتروني ليلة الثلاثاء إلى الأربعاء، حيث يظهر على الصفحات الرئيسية بدلاً من المحتوى المعتاد رسالة من القرصان المعلوماتي.",
+      "original_description": "تعرّض موقع الجمعية الوطنية الفرنسية لهجوم إلكتروني ليلة أمس، ما أخرجه عن الخدمة، بحسب ما ذكرته وكالة فرانس برس. ولساعات عدة عرض الموقع صفحة سوداء. — تغطية من مصدرين: العربي الجديد، يورونيوز عربي.",
       "url": "https://alikhbariya.net/stories/579f2641-f8c3-4021-89c1-25dfd9e412bb/%D8%A7%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B4%D8%B1%D9%8A%D8%B9%D9%8A%D8%A9-%D9%81%D9%8A-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%AA%D8%AA%D8%B9%D8%B1%D8%B6-%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
-      "source": "يورونيوز عربي",
+      "source": "alikhbariya.net",
       "published": "Wed, 30 Dec 2026 07:46:13 GMT",
       "category": "rest",
       "region": "world"
@@ -663,12 +1083,12 @@
     },
     {
       "title": "بعملية أمنية... ضبط أكثر من 800 ألف حبة كبتاغون بريف درعا الشرقي",
-      "description": "نفّذ فرع مكافحة المخدرات في محافظة درعا عملية أمنية محكمة ونوعية، استهدفت مستودعاً يُستخدم لتخزين وتهريب المواد المخدّرة في الريف الشرقي للمحافظة، وذلك عقب عمليات رصد ومتابعة ميدانية دقيقة أسفرت عن تحديد الموقع ورصد التحركات المشبوهة داخله.وبحسب ما أعلنته إدارة مكافحة المخدرات، فقد أسفرت مداهمة الم…",
-      "summary": "نفّذ فرع مكافحة المخدرات في محافظة درعا عملية أمنية محكمة ونوعية، استهدفت مستودعاً يُستخدم لتخزين وتهريب المواد المخدّرة في الريف الشرقي للمحافظة، وذلك عقب عمليات رصد ومتابعة ميدانية دقيقة أسفرت عن تحديد الموقع ورصد التحركات المشبوهة داخله.وبحسب ما أعلنته إدارة مكافحة المخدرات، فقد أسفرت مداهمة الم…",
+      "description": "نفّذ فرع مكافحة المخدرات في محافظة درعا عملية أمنية محكمة ونوعية، استهدفت مستودعاً يُستخدم لتخزين وتهريب المواد المخدّرة في الريف الشرقي للمحافظة، وذلك عقب عمليات رصد ومتابعة ميدانية دقيقة أسفرت عن تحديد الموقع ورصد التحركات المشبوهة داخله.وبحسب ما أعلنته إدارة مكافحة المخدرات، فقد أسفرت مداهمة الم… — تغطية من مصدرين: العربي الجديد، النهار.",
+      "summary": "نفّذ فرع مكافحة المخدرات في محافظة درعا عملية أمنية محكمة ونوعية، استهدفت مستودعاً يُستخدم لتخزين وتهريب المواد المخدّرة في الريف الشرقي للمحافظة، وذلك عقب عمليات رصد ومتابعة ميدانية دقيقة أسفرت عن تحديد الموقع ورصد التحركات المشبوهة داخله.وبحسب ما أعلنته إدارة مكافحة المخدرات، فقد أسفرت مداهمة الم… — تغطية من مصدرين: العربي الجديد، النهار.",
       "original_title": "بعملية أمنية... ضبط أكثر من 800 ألف حبة كبتاغون بريف درعا الشرقي",
-      "original_description": "نفّذ فرع مكافحة المخدرات في محافظة درعا عملية أمنية محكمة ونوعية، استهدفت مستودعاً يُستخدم لتخزين وتهريب المواد المخدّرة في الريف الشرقي للمحافظة، وذلك عقب عمليات رصد ومتابعة ميدانية دقيقة أسفرت عن تحديد الموقع ورصد التحركات المشبوهة داخله.وبحسب ما أعلنته إدارة مكافحة المخدرات، فقد أسفرت مداهمة الم…",
+      "original_description": "نفّذ فرع مكافحة المخدرات في محافظة درعا عملية أمنية محكمة ونوعية، استهدفت مستودعاً يُستخدم لتخزين وتهريب المواد المخدّرة في الريف الشرقي للمحافظة، وذلك عقب عمليات رصد ومتابعة ميدانية دقيقة أسفرت عن تحديد الموقع ورصد التحركات المشبوهة داخله.وبحسب ما أعلنته إدارة مكافحة المخدرات، فقد أسفرت مداهمة الم… — تغطية من مصدرين: العربي الجديد، النهار.",
       "url": "https://alikhbariya.net/stories/1420e357-c9d6-4c15-9c6a-ce9e354daf7f/%D8%A8%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D8%B6%D8%A8%D8%B7-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-800-%D8%A3%D9%84%D9%81-%D8%AD%D8%A8%D8%A9-%D9%83%D8%A8%D8%AA%D8%A7%D8%BA%D9%88%D9%86-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AF%D8%B1%D8%B9%D8%A7-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A",
-      "source": "النهار",
+      "source": "alikhbariya.net",
       "published": "Wed, 30 Dec 2026 07:39:00 GMT",
       "category": "rest",
       "region": "world"
@@ -684,6 +1104,18 @@
       "published": "Wed, 30 Dec 2026 07:31:30 GMT",
       "category": "international",
       "region": "world"
+    },
+    {
+      "title": "23 هجوما على 21 منشأة.. خريطة استهداف الكهرباء بالسودان خلال عام 2026",
+      "description": "رصد تحليل لصور الأقمار الصناعية وبيانات الإضاءة الليلية تعرض 21 منشأة كهرباء في 11 ولاية سودانية لـ23 هجوما بالمسيّرات خلال عام 2026، تركز معظمها في خريف العام وألحقت أضرارا بمحطات رئيسية.",
+      "summary": "رصد تحليل لصور الأقمار الصناعية وبيانات الإضاءة الليلية تعرض 21 منشأة كهرباء في 11 ولاية سودانية لـ23 هجوما بالمسيّرات خلال عام 2026، تركز معظمها في خريف العام وألحقت أضرارا بمحطات رئيسية.",
+      "original_title": "23 هجوما على 21 منشأة.. خريطة استهداف الكهرباء بالسودان خلال عام 2026",
+      "original_description": "رصد تحليل لصور الأقمار الصناعية وبيانات الإضاءة الليلية تعرض 21 منشأة كهرباء في 11 ولاية سودانية لـ23 هجوما بالمسيّرات خلال عام 2026، تركز معظمها في خريف العام وألحقت أضرارا بمحطات رئيسية.",
+      "url": "https://www.aljazeera.net/news/2026/12/30/23-%d9%87%d8%ac%d9%88%d9%85%d8%a7-%d9%8821-%d9%85%d9%86%d8%b4%d8%a3%d8%a9-%d8%ae%d8%b1%d9%8a%d8%b7%d8%a9-%d8%a7%d8%b3%d8%aa%d9%87%d8%af%d8%a7%d9%81-%d8%a7%d9%84%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1?traffic_source=rss",
+      "source": "aljazeera.net",
+      "published": "Wed, 30 Dec 2026 10:26:33 +0300",
+      "category": "rest",
+      "region": "africa"
     },
     {
       "title": "“الجزائر قوة إقليمية لا يمكن تجاوزها”.. تحذيرات من طوق استراتيجي حولها",
@@ -759,8 +1191,8 @@
     },
     {
       "title": "رومانيا تلتزم بمبلغ 60 مليون دولار لبرنامج الناتو لشراء أسلحة أمريكية لأوكرانيا - The Defense Post",
-      "description": "رومانيا تلتزم بمبلغ 60 مليون دولار لبرنامج الناتو لشراء الأسلحة الأمريكية لأوكرانيا    The Defense Post",
-      "summary": "رومانيا تلتزم بمبلغ 60 مليون دولار لبرنامج الناتو لشراء الأسلحة الأمريكية لأوكرانيا    The Defense Post",
+      "description": "رومانيا تلتزم بمبلغ 60 مليون دولار لبرنامج الناتو لشراء أسلحة أمريكية لأوكرانيا    The Defense Post",
+      "summary": "رومانيا تلتزم بمبلغ 60 مليون دولار لبرنامج الناتو لشراء أسلحة أمريكية لأوكرانيا    The Defense Post",
       "original_title": "Romania Commits $60 Million to NATO Program Buying US Arms for Ukraine - The Defense Post",
       "original_description": "Romania Commits $60 Million to NATO Program Buying US Arms for Ukraine &nbsp;&nbsp; The Defense Post",
       "url": "https://thedefensepost.com/2026/12/30/romania-commits-60-million-to-nato-program-buying-us-arms-for-ukraine",
@@ -1491,10 +1923,10 @@
     },
     {
       "title": "استخبارات سيول تتهم بيونغ يانغ بسرقة 7 مليارات دولار مشفرة",
-      "description": "أفاد تقرير لخدمة الاستخبارات الوطنية في كوريا الجنوبية، أمس الثلاثاء، بأن كوريا الشمالية سرقت مبلغاً قياسياً قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهدافها شركات أصول افتراضية خارجية، من بينها منصة بينانس.وأوضح التقرير أن هذا المبلغ يمثل أكبر حصيلة من العملات المشفرة تحصل عليها كور… — تغطية من 3 مصادر: الشرق الأوسط، العربي الجديد، النهار.",
-      "summary": "أفاد تقرير لخدمة الاستخبارات الوطنية في كوريا الجنوبية، أمس الثلاثاء، بأن كوريا الشمالية سرقت مبلغاً قياسياً قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهدافها شركات أصول افتراضية خارجية، من بينها منصة بينانس.وأوضح التقرير أن هذا المبلغ يمثل أكبر حصيلة من العملات المشفرة تحصل عليها كور… — تغطية من 3 مصادر: الشرق الأوسط، العربي الجديد، النهار.",
+      "description": "أفاد تقرير لخدمة الاستخبارات الوطنية في كوريا الجنوبية، أمس الثلاثاء، بأن كوريا الشمالية سرقت مبلغاً قياسياً قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهدافها شركات أصول افتراضية خارجية، من بينها منصة بينانس.وأوضح التقرير أن هذا المبلغ يمثل أكبر حصيلة من العملات المشفرة تحصل عليها كور… — تغطية من 5 مصادر: الجزيرة نت، الشرق الأوسط، العربي الجديد، النهار، يورونيوز عربي.",
+      "summary": "أفاد تقرير لخدمة الاستخبارات الوطنية في كوريا الجنوبية، أمس الثلاثاء، بأن كوريا الشمالية سرقت مبلغاً قياسياً قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهدافها شركات أصول افتراضية خارجية، من بينها منصة بينانس.وأوضح التقرير أن هذا المبلغ يمثل أكبر حصيلة من العملات المشفرة تحصل عليها كور… — تغطية من 5 مصادر: الجزيرة نت، الشرق الأوسط، العربي الجديد، النهار، يورونيوز عربي.",
       "original_title": "استخبارات سيول تتهم بيونغ يانغ بسرقة 7 مليارات دولار مشفرة",
-      "original_description": "أفاد تقرير لخدمة الاستخبارات الوطنية في كوريا الجنوبية، أمس الثلاثاء، بأن كوريا الشمالية سرقت مبلغاً قياسياً قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهدافها شركات أصول افتراضية خارجية، من بينها منصة بينانس.وأوضح التقرير أن هذا المبلغ يمثل أكبر حصيلة من العملات المشفرة تحصل عليها كور… — تغطية من 3 مصادر: الشرق الأوسط، العربي الجديد، النهار.",
+      "original_description": "أفاد تقرير لخدمة الاستخبارات الوطنية في كوريا الجنوبية، أمس الثلاثاء، بأن كوريا الشمالية سرقت مبلغاً قياسياً قدره 7 مليارات دولار من العملات المشفرة عام 2026، عبر استهدافها شركات أصول افتراضية خارجية، من بينها منصة بينانس.وأوضح التقرير أن هذا المبلغ يمثل أكبر حصيلة من العملات المشفرة تحصل عليها كور… — تغطية من 5 مصادر: الجزيرة نت، الشرق الأوسط، العربي الجديد، النهار، يورونيوز عربي.",
       "url": "https://alikhbariya.net/stories/05a35f95-9c84-4831-98c3-3af36514b763/%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B3%D9%8A%D9%88%D9%84-%D8%AA%D8%AA%D9%87%D9%85-%D8%A8%D9%8A%D9%88%D9%86%D8%BA-%D9%8A%D8%A7%D9%86%D8%BA-%D8%A8%D8%B3%D8%B1%D9%82%D8%A9-7-%D9%85%D9%84%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%B4%D9%81%D8%B1%D8%A9",
       "source": "alikhbariya.net",
       "published": "Wed, 30 Dec 2026 01:08:00 GMT",
@@ -1502,7 +1934,7 @@
       "region": "africa"
     },
     {
-      "title": "ساحل العاج تبدأ في نشر أكثر من 700 جندي في هايتي",
+      "title": "ساحل العاج تبدأ في نشر أكثر من 700 جندي في هايتي - lenouvelliste.com",
       "description": "ساحل العاج تبدأ بنشر أكثر من 700 جندي في هايتي    lenouvelliste.com",
       "summary": "ساحل العاج تبدأ بنشر أكثر من 700 جندي في هايتي    lenouvelliste.com",
       "original_title": "Ivory Coast Begins Deployment of Over 700 Soldiers to Haiti - lenouvelliste.com",
@@ -1695,20 +2127,20 @@
     },
     {
       "title": "كيم جونغ أون يُدين الهجوم على كوبا ويؤكد انفتاحه على ترامب",
-      "description": "أدان الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت به وكالة الأنباء المركزية الكورية فجر اليوم الأربعاء.وأوردت الوكالة في خطاب لكيم قوله: نحن ندين بأشد العبارات الهجوم العسكري الأميركي على كوبا... باعتباره أخطر أشكال انتهاك السيادة.كيم يؤ…",
-      "summary": "أدان الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت به وكالة الأنباء المركزية الكورية فجر اليوم الأربعاء.وأوردت الوكالة في خطاب لكيم قوله: نحن ندين بأشد العبارات الهجوم العسكري الأميركي على كوبا... باعتباره أخطر أشكال انتهاك السيادة.كيم يؤ…",
+      "description": "أدان الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت به وكالة الأنباء المركزية الكورية فجر اليوم الأربعاء.وأوردت الوكالة في خطاب لكيم قوله: نحن ندين بأشد العبارات الهجوم العسكري الأميركي على كوبا... باعتباره أخطر أشكال انتهاك السيادة.كيم يؤ… — تغطية من مصدرين: الشروق أونلاين، النهار.",
+      "summary": "أدان الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت به وكالة الأنباء المركزية الكورية فجر اليوم الأربعاء.وأوردت الوكالة في خطاب لكيم قوله: نحن ندين بأشد العبارات الهجوم العسكري الأميركي على كوبا... باعتباره أخطر أشكال انتهاك السيادة.كيم يؤ… — تغطية من مصدرين: الشروق أونلاين، النهار.",
       "original_title": "كيم جونغ أون يُدين الهجوم على كوبا ويؤكد انفتاحه على ترامب",
-      "original_description": "أدان الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت به وكالة الأنباء المركزية الكورية فجر اليوم الأربعاء.وأوردت الوكالة في خطاب لكيم قوله: نحن ندين بأشد العبارات الهجوم العسكري الأميركي على كوبا... باعتباره أخطر أشكال انتهاك السيادة.كيم يؤ…",
+      "original_description": "أدان الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأميركي على كوبا، ووصفه بأنه انتهاك خطير لسيادتها، وفق ما أفادت به وكالة الأنباء المركزية الكورية فجر اليوم الأربعاء.وأوردت الوكالة في خطاب لكيم قوله: نحن ندين بأشد العبارات الهجوم العسكري الأميركي على كوبا... باعتباره أخطر أشكال انتهاك السيادة.كيم يؤ… — تغطية من مصدرين: الشروق أونلاين، النهار.",
       "url": "https://alikhbariya.net/stories/833603a9-290c-4dea-84f4-d937573f14ef/%D9%83%D9%8A%D9%85-%D8%AC%D9%88%D9%86%D8%BA-%D8%A3%D9%88%D9%86-%D9%8A%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D9%8A%D8%A4%D9%83%D8%AF-%D8%A7%D9%86%D9%81%D8%AA%D8%A7%D8%AD%D9%87-%D8%B9%D9%84%D9%89-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-      "source": "النهار",
+      "source": "alikhbariya.net",
       "published": "Tue, 29 Dec 2026 23:01:00 GMT",
       "category": "sahel",
       "region": "africa"
     },
     {
       "title": "موقع جيش صدام حفتر المحمي بالمحكمة في شرق ليبيا - DNE Africa",
-      "description": "موقع جيش صدام حفتر المحمي بالمحكمة في شرق ليبيا    DNE Africa",
-      "summary": "موقع جيش صدام حفتر المحمي بالمحكمة في شرق ليبيا    DNE Africa",
+      "description": "موقع جيش صدام حفتر المحمي من قبل المحكمة في شرق ليبيا    DNE Africa",
+      "summary": "موقع جيش صدام حفتر المحمي من قبل المحكمة في شرق ليبيا    DNE Africa",
       "original_title": "Saddam Haftar’s army post shielded by court in eastern Libya - DNE Africa",
       "original_description": "Saddam Haftar’s army post shielded by court in eastern Libya &nbsp;&nbsp; DNE Africa",
       "url": "https://africa.dailynewsegypt.com/saddam-haftar-court-ruling",
@@ -1731,8 +2163,8 @@
     },
     {
       "title": "جاء هجوم داعش حيث تم قطع رؤوس 34 مسيحيًا بعد أن قال الإسلاميون للسكان: \"تحولوا أو ادفعوا أو يموتوا\" - نيويورك بوست",
-      "description": "جاء هجوم تنظيم داعش حيث تم قطع رؤوس 34 مسيحيًا بعد أن قال الإسلاميون للسكان: \"اعتنقوا دينكم أو ادفعوا أو متوا\"    نيويورك بوست",
-      "summary": "جاء هجوم تنظيم داعش حيث تم قطع رؤوس 34 مسيحيًا بعد أن قال الإسلاميون للسكان: \"اعتنقوا دينكم أو ادفعوا أو متوا\"    نيويورك بوست",
+      "description": "جاء هجوم داعش حيث تم قطع رؤوس 34 مسيحيًا بعد أن قال الإسلاميون للسكان: \"تحولوا أو ادفعوا أو يموتوا\"    نيويورك بوست",
+      "summary": "جاء هجوم داعش حيث تم قطع رؤوس 34 مسيحيًا بعد أن قال الإسلاميون للسكان: \"تحولوا أو ادفعوا أو يموتوا\"    نيويورك بوست",
       "original_title": "ISIS attack where 34 Christians were beheaded came after Islamists told population: ‘Convert, pay or die’ - New York Post",
       "original_description": "ISIS attack where 34 Christians were beheaded came after Islamists told population: ‘Convert, pay or die’ &nbsp;&nbsp; New York Post",
       "url": "https://nypost.com/2026/12/29/world-news/inside-the-bloody-isis-terror-campaign-beheading-mozambiques-christians",
@@ -1850,7 +2282,7 @@
       "region": "africa"
     },
     {
-      "title": "إلفيس \"بومبر\" مويو يدعو لمزيد من التحرك في زيمبابوي - Herald.co.zw",
+      "title": "إلفيس \"بومبر\" مويو يدعو لمزيد من التحرك في زيمبابوي",
       "description": "إلفيس \"بومبر\" مويو يدعو لمزيد من التحرك في زيمبابوي    Herald.co.zw",
       "summary": "إلفيس \"بومبر\" مويو يدعو لمزيد من التحرك في زيمبابوي    Herald.co.zw",
       "original_title": "Elvis ‘Bomber’ Moyo calls for more Zimbabwe action - Herald.co.zw",
@@ -1871,18 +2303,6 @@
       "source": "النهار",
       "published": "Tue, 29 Dec 2026 22:00:00 GMT",
       "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "النرويج تقول إنه تم تركيب أول رادار من أصل 11 رادارًا من طراز Lockheed Martin TPY-4، مما يعزز \"عيون الناتو في الشمال\" - صناعة الدفاع أوروبا",
-      "description": "النرويج تعلن عن تركيب أول رادار من أصل 11 رادارًا من طراز Lockheed Martin TPY-4، مما يعزز \"عيون الناتو في الشمال\"    صناعة الدفاع أوروبا",
-      "summary": "النرويج تعلن عن تركيب أول رادار من أصل 11 رادارًا من طراز Lockheed Martin TPY-4، مما يعزز \"عيون الناتو في الشمال\"    صناعة الدفاع أوروبا",
-      "original_title": "Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening 'NATO's eyes in the north' - Defence Industry Europe",
-      "original_description": "Norway says first of 11 Lockheed Martin TPY-4 radars installed, strengthening 'NATO's eyes in the north' &nbsp;&nbsp; Defence Industry Europe",
-      "url": "https://defence-industry.eu/norway-says-first-of-11-lockheed-martin-tpy-4-radars-installed-strengthening-natos-eyes-in-the-north",
-      "source": "Defence Industry Europe",
-      "published": "Tue, 29 Dec 2026 21:56:47 GMT",
-      "category": "international",
       "region": "world"
     },
     {
@@ -2054,7 +2474,7 @@
       "region": "africa"
     },
     {
-      "title": "وتقول جماعة إغاثة إن أكثر من 5700 شخص لقوا حتفهم أثناء محاولتهم الوصول إلى إسبانيا هذا العام",
+      "title": "وتقول جماعات الإغاثة إن أكثر من 5700 شخص لقوا حتفهم أثناء محاولتهم الوصول إلى إسبانيا هذا العام",
       "description": "وتقول جماعة الإغاثة إن أكثر من 5700 شخص لقوا حتفهم أثناء محاولتهم الوصول إلى إسبانيا هذا العام",
       "summary": "وتقول جماعة الإغاثة إن أكثر من 5700 شخص لقوا حتفهم أثناء محاولتهم الوصول إلى إسبانيا هذا العام",
       "original_title": "Over 5,700 people died trying to reach Spain this year, aid group says - Al Jazeera",
@@ -2355,8 +2775,8 @@
     },
     {
       "title": "#فيديو_أخبار:- وزير الخارجية جيديون يتهم الجيش السوداني بالسعي إلى \"صراع بين الدول\"، ويحث على إنهاء دعم #تيغراي - Facebook",
-      "description": "#فيديو_أخبار:- وزير الخارجية جيديون يتهم جيش #السودان بالسعي إلى \"صراع بين الدول\"، ويحث على إنهاء دعم #تيغراي    Facebook",
-      "summary": "#فيديو_أخبار:- وزير الخارجية جيديون يتهم جيش #السودان بالسعي إلى \"صراع بين الدول\"، ويحث على إنهاء دعم #تيغراي    Facebook",
+      "description": "#فيديو_أخبار:- وزير الخارجية جيديون يتهم جيش #السودان بالسعي إلى \"صراع بين الدول\"، ويحث على إنهاء دعم #جبهة تحرير شعب تيغراي    Facebook",
+      "summary": "#فيديو_أخبار:- وزير الخارجية جيديون يتهم جيش #السودان بالسعي إلى \"صراع بين الدول\"، ويحث على إنهاء دعم #جبهة تحرير شعب تيغراي    Facebook",
       "original_title": "#Video_News:- FM Gedion accuses #Sudan’s army of seeking ‘interstate conflict’, urges end to support for #TPLF - Facebook",
       "original_description": "#Video_News:- FM Gedion accuses #Sudan’s army of seeking ‘interstate conflict’, urges end to support for #TPLF &nbsp;&nbsp; Facebook",
       "url": "https://www.facebook.com/AddisstandardEng/videos/video_news-fm-gedion-accuses-sudans-army-of-seeking-interstate-conflict-urges-en/3234151173454488",
@@ -2415,8 +2835,8 @@
     },
     {
       "title": "من قمبر خيل إلى كابول: التحدي غير المكتمل المتمثل في الإرهاب العابر للحدود - مقال افتتاحية - أوراسيا ريفيو",
-      "description": "من قمبر خيل إلى كابول: التحدي غير المكتمل المتمثل في الإرهاب العابر للحدود - مقال افتتاحي    Eurasia Review",
-      "summary": "من قمبر خيل إلى كابول: التحدي غير المكتمل المتمثل في الإرهاب العابر للحدود - مقال افتتاحي    Eurasia Review",
+      "description": "من قمبر خيل إلى كابول: التحدي غير المكتمل المتمثل في الإرهاب العابر للحدود - مقالة افتتاحية    Eurasia Review",
+      "summary": "من قمبر خيل إلى كابول: التحدي غير المكتمل المتمثل في الإرهاب العابر للحدود - مقالة افتتاحية    Eurasia Review",
       "original_title": "From Qambar Khel To Kabul: The Unfinished Challenge of Cross-Border Terrorism – OpEd - Eurasia Review",
       "original_description": "From Qambar Khel To Kabul: The Unfinished Challenge of Cross-Border Terrorism – OpEd &nbsp;&nbsp; Eurasia Review",
       "url": "https://www.eurasiareview.com/29122026-from-qambar-khel-to-kabul-the-unfinished-challenge-of-cross-border-terrorism-oped",
@@ -2954,7 +3374,7 @@
       "region": "world"
     },
     {
-      "title": "وزير الأمن الصومالي ينفي قيام كينيا بتزويد الجماعات المسلحة بطائرات بدون طيار",
+      "title": "وزير الأمن الصومالي ينفي تزويد كينيا بطائرات بدون طيار للجماعات المسلحة",
       "description": "وزير الأمن الصومالي ينفي قيام كينيا بتزويد الجماعات المسلحة بطائرات بدون طيار    The Eastleigh Voice",
       "summary": "وزير الأمن الصومالي ينفي قيام كينيا بتزويد الجماعات المسلحة بطائرات بدون طيار    The Eastleigh Voice",
       "original_title": "Somalia security Minister denies Kenya supplied drones to armed groups - The Eastleigh Voice",
@@ -3038,7 +3458,7 @@
       "region": "world"
     },
     {
-      "title": "تصريحات في اجتماع مجلس الأمن التابع للأمم المتحدة بشأن كوبا - بعثة الولايات المتحدة لدى الأمم المتحدة (.gov)",
+      "title": "ملاحظات في اجتماع مجلس الأمن التابع للأمم المتحدة بشأن كوبا - بعثة الولايات المتحدة لدى الأمم المتحدة (.gov)",
       "description": "ملاحظات في اجتماع مجلس الأمن التابع للأمم المتحدة بشأن كوبا    بعثة الولايات المتحدة لدى الأمم المتحدة (.gov)",
       "summary": "ملاحظات في اجتماع مجلس الأمن التابع للأمم المتحدة بشأن كوبا    بعثة الولايات المتحدة لدى الأمم المتحدة (.gov)",
       "original_title": "Remarks at a UN Security Council Meeting on Cuba - United States Mission to the United Nations (.gov)",
@@ -3119,6 +3539,18 @@
       "source": "الجزيرة نت",
       "published": "Tue, 29 Dec 2026 17:36:39 GMT",
       "category": "international",
+      "region": "world"
+    },
+    {
+      "title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
+      "description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "summary": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "original_title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
+      "original_description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5298594-%D9%85%D8%B3%D8%AA%D8%B9%D9%8A%D9%86%D8%A7%D9%8B-%D8%A8%D9%80%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D9%81%D9%88%D8%B0%D9%87-%D8%AC%D9%86%D9%88%D8%A8%D8%A7%D9%8B%D8%9F",
+      "source": "الشرق الأوسط",
+      "published": "Tue, 29 Dec 2026 17:35:27 GMT",
+      "category": "rest",
       "region": "world"
     },
     {
@@ -3360,6 +3792,18 @@
       "published": "Tue, 29 Dec 2026 17:06:26 GMT",
       "category": "international",
       "region": "world"
+    },
+    {
+      "title": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري - الشرق الأوسط",
+      "description": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري &nbsp;&nbsp; الشرق الأوسط",
+      "summary": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري &nbsp;&nbsp; الشرق الأوسط",
+      "original_title": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري - الشرق الأوسط",
+      "original_description": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري &nbsp;&nbsp; الشرق الأوسط",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5340550-%D8%B4%D8%B1%D9%82-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D9%85%D8%AA%D8%B3%D8%A7%D8%B1%D8%B9%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
+      "source": "الشرق الأوسط",
+      "published": "Tue, 29 Dec 2026 17:03:59 GMT",
+      "category": "north",
+      "region": "africa"
     },
     {
       "title": "«صراع النفوذ» يربك ترتيبات إنهاء الاستنفار في العاصمة الليبية",
@@ -3674,7 +4118,7 @@
       "region": "world"
     },
     {
-      "title": "لماذا تحتاج اتصالات الأقمار الصناعية التابعة لحلف شمال الأطلسي (الناتو) بشكل عاجل إلى ترقية أمنية؟",
+      "title": "لماذا تحتاج اتصالات الأقمار الصناعية التابعة لحلف الناتو بشكل عاجل إلى ترقية أمنية؟",
       "description": "لماذا تحتاج اتصالات الأقمار الصناعية التابعة لحلف الناتو بشكل عاجل إلى ترقية أمنية    المصلحة الوطنية",
       "summary": "لماذا تحتاج اتصالات الأقمار الصناعية التابعة لحلف الناتو بشكل عاجل إلى ترقية أمنية    المصلحة الوطنية",
       "original_title": "Why NATO’s Satellite Communications Urgently Need a Security Upgrade - The National Interest",
@@ -3783,8 +4227,8 @@
     },
     {
       "title": "شاهد: دبلوماسيون أمريكيون وكوبيون يتشاجرون في اجتماع طارئ لمجلس الأمن التابع للأمم المتحدة – PBS",
-      "description": "شاهد: دبلوماسيون أمريكيون وكوبيون يتجادلون في الاجتماع الطارئ لمجلس الأمن التابع للأمم المتحدة    PBS",
-      "summary": "شاهد: دبلوماسيون أمريكيون وكوبيون يتجادلون في الاجتماع الطارئ لمجلس الأمن التابع للأمم المتحدة    PBS",
+      "description": "شاهد: شجار بين الدبلوماسيين الأمريكيين والكوبيين في الاجتماع الطارئ لمجلس الأمن التابع للأمم المتحدة    PBS",
+      "summary": "شاهد: شجار بين الدبلوماسيين الأمريكيين والكوبيين في الاجتماع الطارئ لمجلس الأمن التابع للأمم المتحدة    PBS",
       "original_title": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting - PBS",
       "original_description": "WATCH: U.S. and Cuban diplomats spar at emergency United Nations Security Council meeting &nbsp;&nbsp; PBS",
       "url": "https://www.pbs.org/newshour/world/watch-live-united-nations-security-council-holds-emergency-meeting-on-u-s-strike-in-cuba",
@@ -4706,7 +5150,7 @@
       "region": "africa"
     },
     {
-      "title": "ساحل العاج تبدأ بإرسال 750 جنديا لمحاربة العصابات في هايتي - جاكسونفيل ديلي بروجريس",
+      "title": "ساحل العاج تبدأ بإرسال 750 جنديا لمحاربة العصابات في هايتي",
       "description": "ساحل العاج تبدأ بإرسال 750 جنديًا لمحاربة العصابات في هايتي    جاكسونفيل ديلي بروجريس",
       "summary": "ساحل العاج تبدأ بإرسال 750 جنديًا لمحاربة العصابات في هايتي    جاكسونفيل ديلي بروجريس",
       "original_title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti - Jacksonville Daily Progress",
@@ -4730,7 +5174,7 @@
       "region": "africa"
     },
     {
-      "title": "ساحل العاج تبدأ بإرسال 750 جنديًا لمحاربة العصابات في هايتي - WaltonTribune.com",
+      "title": "ساحل العاج تبدأ بإرسال 750 جنديًا لمحاربة العصابات في هايتي",
       "description": "ساحل العاج تبدأ بإرسال 750 جنديًا لمحاربة العصابات في هايتي    WaltonTribune.com",
       "summary": "ساحل العاج تبدأ بإرسال 750 جنديًا لمحاربة العصابات في هايتي    WaltonTribune.com",
       "original_title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti - WaltonTribune.com",
@@ -4766,7 +5210,7 @@
       "region": "world"
     },
     {
-      "title": "الجنرال برونو كليرمون: \"هل ينبغي لفرنسا أن تترك الهيكل العسكري المتكامل لحلف شمال الأطلسي - القيم الحالية",
+      "title": "الجنرال برونو كليرمون: \"هل ينبغي لفرنسا أن تغادر الهيكل العسكري المتكامل لحلف شمال الأطلسي - القيم الحالية",
       "description": "الجنرال برونو كليرمونت: \"هل ينبغي لفرنسا أن تترك الهيكل العسكري المتكامل لحلف شمال الأطلسي؟ القيم الحالية",
       "summary": "الجنرال برونو كليرمونت: \"هل ينبغي لفرنسا أن تترك الهيكل العسكري المتكامل لحلف شمال الأطلسي؟ القيم الحالية",
       "original_title": "Général Bruno Clermont : « La France doit-elle sortir de la structure militaire intégrée de l’OTAN - Valeurs actuelles",
@@ -4958,7 +5402,7 @@
       "region": "world"
     },
     {
-      "title": "تقرير: تصاعد الهجمات المسلحة في باكستان عام 2026 مع ارتفاع استخدام الطائرات بدون طيار بشكل حاد",
+      "title": "تقرير: تصاعد الهجمات المسلحة في باكستان في عام 2026 مع ارتفاع استخدام الطائرات بدون طيار بشكل حاد - ايداهو ستيت جورنال",
       "description": "يقول التقرير إن الهجمات المسلحة تصاعدت في باكستان في عام 2026 مع ارتفاع استخدام الطائرات بدون طيار بشكل حاد    Idaho State Journal",
       "summary": "يقول التقرير إن الهجمات المسلحة تصاعدت في باكستان في عام 2026 مع ارتفاع استخدام الطائرات بدون طيار بشكل حاد    Idaho State Journal",
       "original_title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says - Idaho State Journal",
@@ -5246,7 +5690,7 @@
       "region": "world"
     },
     {
-      "title": "مبعوث السودان يقدم تفاصيل جديدة لمجلس الأمن بشأن الهجمات من إثيوبيا - سودان تربيون",
+      "title": "المبعوث السوداني يقدم تفاصيل جديدة لمجلس الأمن بشأن الهجمات من إثيوبيا - سودان تربيون",
       "description": "مبعوث السودان يقدم تفاصيل جديدة لمجلس الأمن بشأن الهجمات من إثيوبيا    سودان تربيون",
       "summary": "مبعوث السودان يقدم تفاصيل جديدة لمجلس الأمن بشأن الهجمات من إثيوبيا    سودان تربيون",
       "original_title": "Sudan envoy presents new details to Security Council on attacks from Ethiopia - Sudan Tribune",
@@ -5511,8 +5955,8 @@
     },
     {
       "title": "الولايات المتحدة توسع إعفاء إعادة تصدير الأسلحة لحلف شمال الأطلسي واليابان وكوريا الجنوبية وحلفاء آخرين - The Defense Post",
-      "description": "الولايات المتحدة توسع إعفاء إعادة تصدير الأسلحة لحلف شمال الأطلسي واليابان وكوريا الجنوبية وحلفاء آخرين    The Defense Post",
-      "summary": "الولايات المتحدة توسع إعفاء إعادة تصدير الأسلحة لحلف شمال الأطلسي واليابان وكوريا الجنوبية وحلفاء آخرين    The Defense Post",
+      "description": "الولايات المتحدة توسع نطاق إعفاء إعادة تصدير الأسلحة لحلف شمال الأطلسي واليابان وكوريا الجنوبية وحلفاء آخرين    The Defense Post",
+      "summary": "الولايات المتحدة توسع نطاق إعفاء إعادة تصدير الأسلحة لحلف شمال الأطلسي واليابان وكوريا الجنوبية وحلفاء آخرين    The Defense Post",
       "original_title": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies - The Defense Post",
       "original_description": "US Widens Arms Re-Export Exemption for NATO, Japan, South Korea, Other Allies &nbsp;&nbsp; The Defense Post",
       "url": "https://thedefensepost.com/2026/12/29/us-arms-reexport-exemption",
@@ -5631,12 +6075,12 @@
     },
     {
       "title": "مجلس الأمن يدعو واشنطن إلى تجنب هجوم جديد على كوبا",
-      "description": "دعت دول عدة الولايات المتحدة إلى وقف عملياتها العسكرية ضد كوبا وتجنب أي تصعيد جديد، خلال اجتماع طارئ لمجلس الأمن، فيما تمسكت واشنطن بموقفها واعتبرت هافانا تهديداً عسكرياً لها.",
-      "summary": "دعت دول عدة الولايات المتحدة إلى وقف عملياتها العسكرية ضد كوبا وتجنب أي تصعيد جديد، خلال اجتماع طارئ لمجلس الأمن، فيما تمسكت واشنطن بموقفها واعتبرت هافانا تهديداً عسكرياً لها.",
+      "description": "حضّ المجتمع الدولي الولايات المتحدة الثلاثاء خلال اجتماع طارئ لمجلس الأمن على الامتناع عن شن أي هجوم جديد على كوبا، في حين أصرّت واشنطن على أن هافانا تشكل \"تهديدا عسكريا\" لها. وأمام مجلس الأمن الدولي، أثار أول تحرك عسكري أميركي ضد كوبا منذ عام 1961، إدانة واسعة النطاق. #واشنطن #كوبا #هافانا 🔔 انضم… — تغطية من مصدرين: دويتشه فيله عربية، فرانس 24 عربي.",
+      "summary": "حضّ المجتمع الدولي الولايات المتحدة الثلاثاء خلال اجتماع طارئ لمجلس الأمن على الامتناع عن شن أي هجوم جديد على كوبا، في حين أصرّت واشنطن على أن هافانا تشكل \"تهديدا عسكريا\" لها. وأمام مجلس الأمن الدولي، أثار أول تحرك عسكري أميركي ضد كوبا منذ عام 1961، إدانة واسعة النطاق. #واشنطن #كوبا #هافانا 🔔 انضم… — تغطية من مصدرين: دويتشه فيله عربية، فرانس 24 عربي.",
       "original_title": "مجلس الأمن يدعو واشنطن إلى تجنب هجوم جديد على كوبا",
-      "original_description": "دعت دول عدة الولايات المتحدة إلى وقف عملياتها العسكرية ضد كوبا وتجنب أي تصعيد جديد، خلال اجتماع طارئ لمجلس الأمن، فيما تمسكت واشنطن بموقفها واعتبرت هافانا تهديداً عسكرياً لها.",
+      "original_description": "حضّ المجتمع الدولي الولايات المتحدة الثلاثاء خلال اجتماع طارئ لمجلس الأمن على الامتناع عن شن أي هجوم جديد على كوبا، في حين أصرّت واشنطن على أن هافانا تشكل \"تهديدا عسكريا\" لها. وأمام مجلس الأمن الدولي، أثار أول تحرك عسكري أميركي ضد كوبا منذ عام 1961، إدانة واسعة النطاق. #واشنطن #كوبا #هافانا 🔔 انضم… — تغطية من مصدرين: دويتشه فيله عربية، فرانس 24 عربي.",
       "url": "https://alikhbariya.net/stories/25b5da36-e503-487d-91e3-3c0cb05e9e9c/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D9%8A%D8%AF%D8%B9%D9%88-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%A5%D9%84%D9%89-%D8%AA%D8%AC%D9%86%D8%A8-%D9%87%D8%AC%D9%88%D9%85-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7",
-      "source": "دويتشه فيله عربية",
+      "source": "alikhbariya.net",
       "published": "Tue, 29 Dec 2026 11:46:00 GMT",
       "category": "international",
       "region": "world"
@@ -5847,8 +6291,8 @@
     },
     {
       "title": "ليبيا: صدام حفتر يتولى رسميا قيادة الجيش الشرقي - كواسي",
-      "description": "ليبيا: صدام حفتر يتولى رسميا قيادة جيش كواسي الشرقي",
-      "summary": "ليبيا: صدام حفتر يتولى رسميا قيادة جيش كواسي الشرقي",
+      "description": "ليبيا: صدام حفتر يتولى رسميا مسؤولية كواسي الجيش الشرقي",
+      "summary": "ليبيا: صدام حفتر يتولى رسميا مسؤولية كواسي الجيش الشرقي",
       "original_title": "Libye : Saddam Haftar prend officiellement la tête de l'armée de l'Est - Koaci",
       "original_description": "Libye : Saddam Haftar prend officiellement la tête de l'armée de l'Est &nbsp;&nbsp; Koaci",
       "url": "https://www.koaci.com/article/2026/12/29/libye/politique/libye-saddam-haftar-prend-officiellement-la-tete-de-larmee-de-lest_204216.html",
@@ -7022,6 +7466,18 @@
       "region": "world"
     },
     {
+      "title": "أفغانستان: مقتل 4 من قوات الأمن و18 مسلحًا باشتباكات وانفجارات - أمد للإعلام",
+      "description": "أفغانستان: مقتل 4 من قوات الأمن و18 مسلحًا باشتباكات وانفجارات &nbsp;&nbsp; أمد للإعلام",
+      "summary": "أفغانستان: مقتل 4 من قوات الأمن و18 مسلحًا باشتباكات وانفجارات &nbsp;&nbsp; أمد للإعلام",
+      "original_title": "أفغانستان: مقتل 4 من قوات الأمن و18 مسلحًا باشتباكات وانفجارات - أمد للإعلام",
+      "original_description": "أفغانستان: مقتل 4 من قوات الأمن و18 مسلحًا باشتباكات وانفجارات &nbsp;&nbsp; أمد للإعلام",
+      "url": "https://amad.ps/ar/post/%D8%A7%D9%81%D8%BA%D8%A7%D9%86%D8%B3%D8%AA%D8%A7%D9%86-%D9%85%D9%82%D8%AA%D9%84-4-%D9%85%D9%86-%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%85%D9%86-%D9%8818-%D9%85%D8%B3%D9%84%D8%AD%D8%A7-%D8%A8%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%83%D8%A7%D8%AA-%D9%88%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA",
+      "source": "أمد للإعلام",
+      "published": "Tue, 29 Dec 2026 06:35:08 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "\"نفسي أرجع على بيتي ويوقف القصف\".. أمنيات أطفال غزة لعام 2027",
       "description": "علّق أطفال نازحون في خانيونس أمنياتهم لعام 2027 على جدران خيامهم، بين أحلام العودة إلى المنازل وتوقف القصف واستعادة حياة آمنة حُرموا منها بفعل الحرب.",
       "summary": "علّق أطفال نازحون في خانيونس أمنياتهم لعام 2027 على جدران خيامهم، بين أحلام العودة إلى المنازل وتوقف القصف واستعادة حياة آمنة حُرموا منها بفعل الحرب.",
@@ -7814,9 +8270,9 @@
       "region": "world"
     },
     {
-      "title": "أعمال عنف في مانيبور: مقتل 7 من الناجاس عندما نفذ مسلحون هجومًا بكمين في كامجونج؛ الحادث المميت الثاني في و - India.com",
-      "description": "أعمال عنف في مانيبور: مقتل 7 من الناجاس عندما نفذ مسلحون هجومًا بكمين في كامجونج؛ الحادث المميت الثاني في f    India.com",
-      "summary": "أعمال عنف في مانيبور: مقتل 7 من الناجاس عندما نفذ مسلحون هجومًا بكمين في كامجونج؛ الحادث المميت الثاني في f    India.com",
+      "title": "أعمال عنف في مانيبور: مقتل 7 من الناغا عندما نفذ مسلحون هجومًا بكمين في كامجونغ؛ الحادث المميت الثاني في و - India.com",
+      "description": "أعمال عنف في مانيبور: مقتل 7 من الناغا عندما نفذ مسلحون هجومًا بكمين في كامجونغ؛ الحادث المميت الثاني في f    India.com",
+      "summary": "أعمال عنف في مانيبور: مقتل 7 من الناغا عندما نفذ مسلحون هجومًا بكمين في كامجونغ؛ الحادث المميت الثاني في f    India.com",
       "original_title": "Manipur violence: 7 Nagas killed as militants carry out ambush attack in Kamjong; Second deadly incident in f - India.com",
       "original_description": "Manipur violence: 7 Nagas killed as militants carry out ambush attack in Kamjong; Second deadly incident in f &nbsp;&nbsp; India.com",
       "url": "https://www.india.com/news/india/manipur-7-nagas-killed-in-suspected-militant-ambush-in-kamjong-district-kamjong-chatric-road-second-deadly-attack-in-five-days-on-kuki-8557613",
@@ -7883,6 +8339,18 @@
       "source": "Somalia Today",
       "published": "Tue, 29 Dec 2026 01:00:47 GMT",
       "category": "rest",
+      "region": "africa"
+    },
+    {
+      "title": "\"هيومن رايتس ووتش\".. هجوم حوثي على طريق تعز (هيجة العبد) قد يشكل جريمة حرب - الساحل الغربي",
+      "description": "\"هيومن رايتس ووتش\".. هجوم حوثي على طريق تعز (هيجة العبد) قد يشكل جريمة حرب &nbsp;&nbsp; الساحل الغربي",
+      "summary": "\"هيومن رايتس ووتش\".. هجوم حوثي على طريق تعز (هيجة العبد) قد يشكل جريمة حرب &nbsp;&nbsp; الساحل الغربي",
+      "original_title": "\"هيومن رايتس ووتش\".. هجوم حوثي على طريق تعز (هيجة العبد) قد يشكل جريمة حرب - الساحل الغربي",
+      "original_description": "\"هيومن رايتس ووتش\".. هجوم حوثي على طريق تعز (هيجة العبد) قد يشكل جريمة حرب &nbsp;&nbsp; الساحل الغربي",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtY1JFLUVXNGNZTHM0bDBJY3ZNSFE0OVd6YlY1bVZaTTBuV2FFWTVpa2d5NW9JaHh6Wnd1R0JySnVTVzZKWmpmUkxUTktkb1k?oc=5",
+      "source": "الساحل الغربي",
+      "published": "Tue, 29 Dec 2026 00:54:37 GMT",
+      "category": "sahel",
       "region": "africa"
     },
     {
@@ -9231,8 +9699,8 @@
     },
     {
       "title": "ليبيا: صدام حفتر يؤدي القسم رئيسا للجيش الشرقي - آبا نيوز - وكالة الأنباء الأفريقية",
-      "description": "ليبيا: صدام حفتر يؤدي القسم رئيسا لجيش الشرق APAnews - African Press Agency",
-      "summary": "ليبيا: صدام حفتر يؤدي القسم رئيسا لجيش الشرق APAnews - African Press Agency",
+      "description": "ليبيا: صدام حفتر يؤدي اليمين رئيسا لجيش الشرق آبا نيوز - وكالة الأنباء الأفريقية",
+      "summary": "ليبيا: صدام حفتر يؤدي اليمين رئيسا لجيش الشرق آبا نيوز - وكالة الأنباء الأفريقية",
       "original_title": "Libye: Saddam Haftar prête serment comme chef de l’armée de l’Est - APAnews - Agence de Presse Africaine",
       "original_description": "Libye: Saddam Haftar prête serment comme chef de l’armée de l’Est &nbsp;&nbsp; APAnews - Agence de Presse Africaine",
       "url": "https://fr.apanews.net/society/libye-saddam-haftar-prete-serment-comme-chef-de-larmee-de-lest",
@@ -9410,18 +9878,6 @@
       "region": "world"
     },
     {
-      "title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
-      "description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "summary": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "original_title": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ - الشرق الأوسط",
-      "original_description": "مستعيناً بـ«شركة تركية»... هل ينجح صدام حفتر في توسيع نفوذه جنوباً؟ &nbsp;&nbsp; الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5298594-%D9%85%D8%B3%D8%AA%D8%B9%D9%8A%D9%86%D8%A7%D9%8B-%D8%A8%D9%80%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A9-%D9%87%D9%84-%D9%8A%D9%86%D8%AC%D8%AD-%D8%B5%D8%AF%D8%A7%D9%85-%D8%AD%D9%81%D8%AA%D8%B1-%D9%81%D9%8A-%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D9%86%D9%81%D9%88%D8%B0%D9%87-%D8%AC%D9%86%D9%88%D8%A8%D8%A7%D9%8B%D8%9F",
-      "source": "الشرق الأوسط",
-      "published": "Mon, 28 Dec 2026 18:59:59 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
       "title": "الحوثيون يعلنون مقتل شخص وإصابة 11 آخرين بغارات جوية على مدينة المخا في تعز",
       "description": "الناطق العسكري باسم الحوثيين يحيى سريع يعلن عن تنفيذ 204 غارات جوية استهدفت العاصمة اليمنية صنعاء، بالإضافة إلى 8 محافظات أخرى #الجزيرة #اليمن #صنعاء #يحيى_سريع #الحوثيون #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerac…",
       "summary": "الناطق العسكري باسم الحوثيين يحيى سريع يعلن عن تنفيذ 204 غارات جوية استهدفت العاصمة اليمنية صنعاء، بالإضافة إلى 8 محافظات أخرى #الجزيرة #اليمن #صنعاء #يحيى_سريع #الحوثيون #الأخبار ===================== تابعونا على منصات الجزيرة الرقمية ===================== ▶Facebook▶https://facebook.com/aljazeerac…",
@@ -9567,8 +10023,8 @@
     },
     {
       "title": "غينيا الاستوائية تدعو إلى الحوار بين الولايات المتحدة وكوبا وتحذر من التصعيد العسكري",
-      "description": "غينيا الاستوائية تدعو إلى الحوار بين الولايات المتحدة وكوبا وتحذر من التصعيد العسكري    دبلوماسي UG",
-      "summary": "غينيا الاستوائية تدعو إلى الحوار بين الولايات المتحدة وكوبا وتحذر من التصعيد العسكري    دبلوماسي UG",
+      "description": "غينيا الاستوائية تدعو إلى الحوار بين الولايات المتحدة وكوبا وتحذر من التصعيد العسكري    UG Diplomat",
+      "summary": "غينيا الاستوائية تدعو إلى الحوار بين الولايات المتحدة وكوبا وتحذر من التصعيد العسكري    UG Diplomat",
       "original_title": "Equatorial Guinea Calls for Dialogue Between US and Cuba, Warns Against Military Escalation - UG Diplomat",
       "original_description": "Equatorial Guinea Calls for Dialogue Between US and Cuba, Warns Against Military Escalation &nbsp;&nbsp; UG Diplomat",
       "url": "https://ugdiplomat.com/equatorial-guinea-calls-for-dialogue-between-us-and-cuba-warns-against-military-escalation",
@@ -9998,7 +10454,7 @@
       "region": "africa"
     },
     {
-      "title": "القصف الأمريكي على كوبا: ترامب يهاجم هافانا، العالم غاضب - لاكروا",
+      "title": "القصف الأمريكي على كوبا: ترامب يهاجم هافانا والعالم غاضب - لاكروا",
       "description": "القصف الأمريكي على كوبا: ترامب يهاجم هافانا، العالم غاضب من لاكروا",
       "summary": "القصف الأمريكي على كوبا: ترامب يهاجم هافانا، العالم غاضب من لاكروا",
       "original_title": "Bombardements américains sur Cuba : Trump attaque La Havane, le monde s’indigne - La Croix",
@@ -10296,18 +10752,6 @@
       "published": "Mon, 28 Dec 2026 16:59:47 GMT",
       "category": "rest",
       "region": "world"
-    },
-    {
-      "title": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري - الشرق الأوسط",
-      "description": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري &nbsp;&nbsp; الشرق الأوسط",
-      "summary": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري &nbsp;&nbsp; الشرق الأوسط",
-      "original_title": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري - الشرق الأوسط",
-      "original_description": "شرق ليبيا وتركيا... خطوات متسارعة لتعزيز التقارب العسكري &nbsp;&nbsp; الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5340550-%D8%B4%D8%B1%D9%82-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D9%88%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AE%D8%B7%D9%88%D8%A7%D8%AA-%D9%85%D8%AA%D8%B3%D8%A7%D8%B1%D8%B9%D8%A9-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A",
-      "source": "الشرق الأوسط",
-      "published": "Mon, 28 Dec 2026 16:58:19 GMT",
-      "category": "north",
-      "region": "africa"
     },
     {
       "title": "مسلحون يقتلون 8 أشخاص على الأقل في هجوم على سوق في موزمبيق يوم عيد الميلاد - بوابة الشروق",
@@ -10670,7 +11114,7 @@
       "region": "world"
     },
     {
-      "title": "الاتحاد الأفريقي يحث السودان وإثيوبيا على معالجة المخاوف الأمنية من خلال الحوار - راديو دبنقا تلفزيون أونلاين",
+      "title": "الاتحاد الأفريقي يحث السودان وإثيوبيا على معالجة المخاوف الأمنية من خلال الحوار - دبنقا راديو تي في اون لاين",
       "description": "الاتحاد الأفريقي يحث السودان وإثيوبيا على معالجة المخاوف الأمنية من خلال الحوار    راديو دبنقا راديو تي في اون لاين",
       "summary": "الاتحاد الأفريقي يحث السودان وإثيوبيا على معالجة المخاوف الأمنية من خلال الحوار    راديو دبنقا راديو تي في اون لاين",
       "original_title": "African Union urges Sudan and Ethiopia to address security concerns through dialogue - Dabanga Radio TV Online",
@@ -10839,8 +11283,8 @@
     },
     {
       "title": "تبرز كوبا كأحدث بؤرة اشتعال في التدخلات العسكرية الأمريكية المتزايدة – 24 News HD",
-      "description": "تبرز كوبا كأحدث بؤرة اشتعال في التدخلات العسكرية الأمريكية المتزايدة    24 News HD",
-      "summary": "تبرز كوبا كأحدث بؤرة اشتعال في التدخلات العسكرية الأمريكية المتزايدة    24 News HD",
+      "description": "تبرز كوبا كأحدث نقطة اشتعال في التدخلات العسكرية الأمريكية المتزايدة    24 News HD",
+      "summary": "تبرز كوبا كأحدث نقطة اشتعال في التدخلات العسكرية الأمريكية المتزايدة    24 News HD",
       "original_title": "Cuba emerges as latest flashpoint in growing US military interventions - 24 News HD",
       "original_description": "Cuba emerges as latest flashpoint in growing US military interventions &nbsp;&nbsp; 24 News HD",
       "url": "https://www.24newshd.tv/28-Dec-2026/us-military-interventions-continue-worldwide-cuba-becomes-latest-flashpoint",
@@ -10875,8 +11319,8 @@
     },
     {
       "title": "الضربات الأمريكية على كوبا: إطلاق 32 صاروخا من الولايات المتحدة وإصابة صاروخ وتدمير طائرات مسيرة هجومية.. ما نعرفه - غرب فرنسا",
-      "description": "الضربات الأمريكية على كوبا: إطلاق 32 صاروخا من الولايات المتحدة وإصابة صاروخ وتدمير طائرات هجومية بدون طيار.. ما نعرفه غرب فرنسا",
-      "summary": "الضربات الأمريكية على كوبا: إطلاق 32 صاروخا من الولايات المتحدة وإصابة صاروخ وتدمير طائرات هجومية بدون طيار.. ما نعرفه غرب فرنسا",
+      "description": "الضربات الأمريكية على كوبا: إطلاق 32 صاروخا من الولايات المتحدة وإصابة صاروخ وتدمير طائرات مسيرة هجومية.. ما نعرفه غرب فرنسا",
+      "summary": "الضربات الأمريكية على كوبا: إطلاق 32 صاروخا من الولايات المتحدة وإصابة صاروخ وتدمير طائرات مسيرة هجومية.. ما نعرفه غرب فرنسا",
       "original_title": "Frappes américaines sur Cuba : 32 missiles lancés depuis les États-Unis, un blessé, des drones d’attaque détruits… Ce que l’on sait - Ouest-France",
       "original_description": "Frappes américaines sur Cuba : 32 missiles lancés depuis les États-Unis, un blessé, des drones d’attaque détruits… Ce que l’on sait &nbsp;&nbsp; Ouest-France",
       "url": "https://www.ouest-france.fr/monde/cuba/frappes-americaines-sur-cuba-32-missiles-lances-depuis-les-etats-unis-un-blesse-des-drones-dattaque-detruits-ce-que-lon-sait-f37e5ec8-02bb-11f2-8655-5e6c9321deed",
@@ -11438,6 +11882,18 @@
       "region": "africa"
     },
     {
+      "title": "ترامب يقصف كوبا دون موافقة الكونجرس والديمقراطيون يريدون كبح جماحه",
+      "description": "Trump a bombardé Cuba sans l’aval du Congrès, les démocrates veulent le brider &nbsp;&nbsp; Courrier international",
+      "summary": "Trump a bombardé Cuba sans l’aval du Congrès, les démocrates veulent le brider &nbsp;&nbsp; Courrier international",
+      "original_title": "Trump a bombardé Cuba sans l’aval du Congrès, les démocrates veulent le brider - Courrier international",
+      "original_description": "Trump a bombardé Cuba sans l’aval du Congrès, les démocrates veulent le brider &nbsp;&nbsp; Courrier international",
+      "url": "https://www.courrierinternational.com/article/etats-unis-trump-a-bombarde-cuba-sans-l-aval-du-congres-les-democrates-veulent-le-brider_298394",
+      "source": "Courrier international",
+      "published": "Mon, 28 Dec 2026 14:01:02 GMT",
+      "category": "rest",
+      "region": "world"
+    },
+    {
       "title": "ترامب يضرب كوبا.. تحجيم القدرات العسكرية أم تمهيد لتغيير النظام؟ | #ستوديو_وان_مع_فضيلة",
       "description": "الرئيسُ الأميركي دونالد ترامب يعلنُ عن ضربة عسكرية لكوبا، طالت برنامجاً للصواريخِ والمُسيّرات. اثنتان وثلاثون قنبلة وجهتها المقاتلات الأميركية بدقة على كوبا كما يقول ترامب.في وقتٍ، تحدّثَ فيه وزير الحرب بيت هيغسيث عن أن مقاتلات إف خمسة وثلاثون هي التي أنجزت العملية، ومن دون أي مقاومة كوبية.السفير ا…",
       "summary": "الرئيسُ الأميركي دونالد ترامب يعلنُ عن ضربة عسكرية لكوبا، طالت برنامجاً للصواريخِ والمُسيّرات. اثنتان وثلاثون قنبلة وجهتها المقاتلات الأميركية بدقة على كوبا كما يقول ترامب.في وقتٍ، تحدّثَ فيه وزير الحرب بيت هيغسيث عن أن مقاتلات إف خمسة وثلاثون هي التي أنجزت العملية، ومن دون أي مقاومة كوبية.السفير ا…",
@@ -11758,7 +12214,7 @@
       "url": "https://french.ahram.org.eg/News/97729.aspx",
       "source": "Ahraminfo",
       "published": "Mon, 28 Dec 2026 12:30:55 GMT",
-      "category": "rest",
+      "category": "north",
       "region": "africa"
     },
     {
@@ -11866,282 +12322,6 @@
       "url": "https://alikhbariya.net/stories/ba54c631-481a-4e3d-83ef-2b6fce8e57b0/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%AD%D8%B3%D9%85-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D8%A8%D9%84%D8%A7%D8%BA-%D8%A7%D9%84%D9%83%D9%88%D9%86%D8%BA%D8%B1%D8%B3-%D8%A8%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7",
       "source": "سكاي نيوز عربية",
       "published": "Mon, 28 Dec 2026 12:05:30 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "قوة دفاع الاتحاد: كيف تم تشكيل أول جيش وطني لجنوب أفريقيا في عام 1912 - إنفانتر ميديا",
-      "description": "قوة دفاع الاتحاد: كيف تم تشكيل أول جيش وطني لجنوب أفريقيا في عام 1912    Envanter Medya",
-      "summary": "قوة دفاع الاتحاد: كيف تم تشكيل أول جيش وطني لجنوب أفريقيا في عام 1912    Envanter Medya",
-      "original_title": "Union Defence Force: How South Africa’s First National Army Was Formed in 1912 - Envanter Medya",
-      "original_description": "Union Defence Force: How South Africa’s First National Army Was Formed in 1912 &nbsp;&nbsp; Envanter Medya",
-      "url": "https://envantermedya.com/en/en-union-defence-force-1912",
-      "source": "Envanter Medya",
-      "published": "Mon, 28 Dec 2026 12:00:00 GMT",
-      "category": "rest",
-      "region": "africa"
-    },
-    {
-      "title": "خمسينة اقتصاد. . مصر في السودان.. وآبي أحمد يدفع الثمن! #خمسينة_اقتصاد #مصر #السيسي #جيش_مصر #الجيش_المصري #إثيوبيا - Facebook",
-      "description": "خمسينة اقتصاد. . مصر في السودان.. وآبي أحمد يدفع الثمن! #خمسينة_اقتصاد #مصر #السيسي #جيش_مصر #الجيش_المصري #إثيوبيا &nbsp;&nbsp; Facebook",
-      "summary": "خمسينة اقتصاد. . مصر في السودان.. وآبي أحمد يدفع الثمن! #خمسينة_اقتصاد #مصر #السيسي #جيش_مصر #الجيش_المصري #إثيوبيا &nbsp;&nbsp; Facebook",
-      "original_title": "خمسينة اقتصاد. . مصر في السودان.. وآبي أحمد يدفع الثمن!\n\n#خمسينة_اقتصاد\n#مصر\n#السيسي\n#جيش_مصر\n#الجيش_المصري\n#إثيوبيا - Facebook",
-      "original_description": "خمسينة اقتصاد. . مصر في السودان.. وآبي أحمد يدفع الثمن! #خمسينة_اقتصاد #مصر #السيسي #جيش_مصر #الجيش_المصري #إثيوبيا &nbsp;&nbsp; Facebook",
-      "url": "https://www.facebook.com/khamsenetektesad/videos/%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%A2%D8%A8%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D9%8A%D8%AF%D9%81%D8%B9-%D8%A7%D9%84%D8%AB%D9%85%D9%86-%D8%AE%D9%85%D8%B3%D9%8A%D9%86%D8%A9_%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%B3%D9%8A-%D8%AC%D9%8A%D8%B4_%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4_%D8%A7%D9%84%D9%85%D8%B5%D8%B1/2270619343500846",
-      "source": "Facebook",
-      "published": "Mon, 28 Dec 2026 11:57:59 GMT",
-      "category": "north",
-      "region": "africa"
-    },
-    {
-      "title": "الجيش اللبناني يرجح أن حريقا تسبب في انفجارات بالضاحية الجنوبية",
-      "description": "رجح الجيش اللبناني أن تكون الانفجارات التي هزت حي ماضي بالضاحية الجنوبية لبيروت ناجمة عن حريق نشب في أحد المباني، وذلك استنادا إلى معطياته الأولية.",
-      "summary": "رجح الجيش اللبناني أن تكون الانفجارات التي هزت حي ماضي بالضاحية الجنوبية لبيروت ناجمة عن حريق نشب في أحد المباني، وذلك استنادا إلى معطياته الأولية.",
-      "original_title": "الجيش اللبناني يرجح أن حريقا تسبب في انفجارات بالضاحية الجنوبية",
-      "original_description": "رجح الجيش اللبناني أن تكون الانفجارات التي هزت حي ماضي بالضاحية الجنوبية لبيروت ناجمة عن حريق نشب في أحد المباني، وذلك استنادا إلى معطياته الأولية.",
-      "url": "https://www.aljazeera.net/news/2026/12/28/%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d8%a7%d9%84%d9%84%d8%a8%d9%86%d8%a7%d9%86%d9%8a-%d9%8a%d8%b1%d8%ac%d8%ad-%d8%a3%d9%86-%d8%ad%d8%b1%d9%8a%d9%82%d8%a7-%d8%aa%d8%b3%d8%a8%d8%a8-%d9%81%d9%8a?traffic_source=rss",
-      "source": "aljazeera.net",
-      "published": "Mon, 28 Dec 2026 14:54:09 +0300",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "المرعاش: زيارة الفريق صدام حفتر إلى روما قد تؤسس لدور إيطالي أقوى في استقرار ليبيا - اخبار ليبيا",
-      "description": "المرعاش: زيارة الفريق صدام حفتر إلى روما قد تؤسس لدور إيطالي أقوى في استقرار ليبيا &nbsp;&nbsp; اخبار ليبيا",
-      "summary": "المرعاش: زيارة الفريق صدام حفتر إلى روما قد تؤسس لدور إيطالي أقوى في استقرار ليبيا &nbsp;&nbsp; اخبار ليبيا",
-      "original_title": "المرعاش: زيارة الفريق صدام حفتر إلى روما قد تؤسس لدور إيطالي أقوى في استقرار ليبيا - اخبار ليبيا",
-      "original_description": "المرعاش: زيارة الفريق صدام حفتر إلى روما قد تؤسس لدور إيطالي أقوى في استقرار ليبيا &nbsp;&nbsp; اخبار ليبيا",
-      "url": "https://www.libyaakhbar.com/libya-news/2934265.html",
-      "source": "اخبار ليبيا",
-      "published": "Mon, 28 Dec 2026 11:39:21 GMT",
-      "category": "north",
-      "region": "africa"
-    },
-    {
-      "title": "بعد الضربات العسكرية.. واشنطن تحظر الطيران فوق كوبا",
-      "description": "أصدرت إدارة الطيران الفيدرالية الأميركية (FAA) إشعارا للملاحين الجويين يحظر على شركات الطيران الأميركية والطيارين الأميركيين دخول المجال الجوي الكوبي، المعروف رسميا باسم منطقة معلومات الطيران في هافانا، حتى الساعة الثانية ظهرا على الأقل بتوقيت الساحل الشرقي للولايات المتحدة.",
-      "summary": "أصدرت إدارة الطيران الفيدرالية الأميركية (FAA) إشعارا للملاحين الجويين يحظر على شركات الطيران الأميركية والطيارين الأميركيين دخول المجال الجوي الكوبي، المعروف رسميا باسم منطقة معلومات الطيران في هافانا، حتى الساعة الثانية ظهرا على الأقل بتوقيت الساحل الشرقي للولايات المتحدة.",
-      "original_title": "بعد الضربات العسكرية.. واشنطن تحظر الطيران فوق كوبا",
-      "original_description": "أصدرت إدارة الطيران الفيدرالية الأميركية (FAA) إشعارا للملاحين الجويين يحظر على شركات الطيران الأميركية والطيارين الأميركيين دخول المجال الجوي الكوبي، المعروف رسميا باسم منطقة معلومات الطيران في هافانا، حتى الساعة الثانية ظهرا على الأقل بتوقيت الساحل الشرقي للولايات المتحدة.",
-      "url": "https://alikhbariya.net/stories/bae5540e-feb6-44d3-a0be-09bb987306b1/%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86-%D9%81%D9%88%D9%82-%D9%83%D9%88%D8%A8%D8%A7",
-      "source": "سكاي نيوز عربية",
-      "published": "Mon, 28 Dec 2026 11:36:31 GMT",
-      "category": "sahel",
-      "region": "africa"
-    },
-    {
-      "title": "إرهاب المستوطنين… إغلاق شارع ومهاجمة سيارات فلسطينية برام الله",
-      "description": "رام الله: أغلق مستوطنون إسرائيليون، الاثنين، الشارع الرئيسي الرابط بين مدينتي رام الله ونابلس في الضفة الغربية المحتلة، وهاجموا سيارات فلسطينية بالحجارة قرب بلدة سنجل شمالي رام الله، وفق مصادر محلية. وقالت المصادر إن عشرات المستوطنين احتشدوا على الطريق الرئيسي المحاذي لبلدة سنجل والواصل بين محافظتي…",
-      "summary": "رام الله: أغلق مستوطنون إسرائيليون، الاثنين، الشارع الرئيسي الرابط بين مدينتي رام الله ونابلس في الضفة الغربية المحتلة، وهاجموا سيارات فلسطينية بالحجارة قرب بلدة سنجل شمالي رام الله، وفق مصادر محلية. وقالت المصادر إن عشرات المستوطنين احتشدوا على الطريق الرئيسي المحاذي لبلدة سنجل والواصل بين محافظتي…",
-      "original_title": "إرهاب المستوطنين… إغلاق شارع ومهاجمة سيارات فلسطينية برام الله",
-      "original_description": "رام الله: أغلق مستوطنون إسرائيليون، الاثنين، الشارع الرئيسي الرابط بين مدينتي رام الله ونابلس في الضفة الغربية المحتلة، وهاجموا سيارات فلسطينية بالحجارة قرب بلدة سنجل شمالي رام الله، وفق مصادر محلية. وقالت المصادر إن عشرات المستوطنين احتشدوا على الطريق الرئيسي المحاذي لبلدة سنجل والواصل بين محافظتي…",
-      "url": "https://alikhbariya.net/stories/032fb047-a102-4067-baab-6ba4b6c47273/%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%88%D8%B7%D9%86%D9%8A%D9%86-%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%B4%D8%A7%D8%B1%D8%B9-%D9%88%D9%85%D9%87%D8%A7%D8%AC%D9%85%D8%A9-%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A%D8%A9-%D8%A8%D8%B1%D8%A7%D9%85-%D8%A7%D9%84%D9%84%D9%87",
-      "source": "القدس العربي",
-      "published": "Mon, 28 Dec 2026 11:35:05 GMT",
-      "category": "sahel",
-      "region": "africa"
-    },
-    {
-      "title": "حصاد عامين من الهجمات.. صور فضائية تكشف مصير 10 مواقع نووية وعسكرية في إيران",
-      "description": "من منشآت أُعيد ترميمها إلى أنفاق جديدة تشق الجبال وأخرى أُغلقت بالتراب.. صور فضائية تكشف مصير 10 مواقع نووية وعسكرية إيرانية بعد عامين من الهجمات، بينما لا يزال مصير مخزون اليورانيوم المخصب مجهولا.",
-      "summary": "من منشآت أُعيد ترميمها إلى أنفاق جديدة تشق الجبال وأخرى أُغلقت بالتراب.. صور فضائية تكشف مصير 10 مواقع نووية وعسكرية إيرانية بعد عامين من الهجمات، بينما لا يزال مصير مخزون اليورانيوم المخصب مجهولا.",
-      "original_title": "حصاد عامين من الهجمات.. صور فضائية تكشف مصير 10 مواقع نووية وعسكرية في إيران",
-      "original_description": "من منشآت أُعيد ترميمها إلى أنفاق جديدة تشق الجبال وأخرى أُغلقت بالتراب.. صور فضائية تكشف مصير 10 مواقع نووية وعسكرية إيرانية بعد عامين من الهجمات، بينما لا يزال مصير مخزون اليورانيوم المخصب مجهولا.",
-      "url": "https://www.aljazeera.net/news/2026/12/28/%d8%ad%d8%b5%d8%a7%d8%af-%d8%b9%d8%a7%d9%85%d9%8a%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%b5%d9%88%d8%b1-%d9%81%d8%b6%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d9%83%d8%b4%d9%81?traffic_source=rss",
-      "source": "aljazeera.net",
-      "published": "Mon, 28 Dec 2026 14:33:36 +0300",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "أول رد من رئيس كوبا على هجوم ترامب",
-      "description": "أعلن الرئيس الكوبي ميغيل دياز كانيل، الاثنين، أن القوات المسلحة في بلاده في كامل جاهزيتها القتالية، متوعدا بالرد بقوة على أي عدوان، ومحذرا الأميركيين من أن إدارة الرئيس دونالد ترامب تحاول جرهم إلى حرب جديدة.",
-      "summary": "أعلن الرئيس الكوبي ميغيل دياز كانيل، الاثنين، أن القوات المسلحة في بلاده في كامل جاهزيتها القتالية، متوعدا بالرد بقوة على أي عدوان، ومحذرا الأميركيين من أن إدارة الرئيس دونالد ترامب تحاول جرهم إلى حرب جديدة.",
-      "original_title": "أول رد من رئيس كوبا على هجوم ترامب",
-      "original_description": "أعلن الرئيس الكوبي ميغيل دياز كانيل، الاثنين، أن القوات المسلحة في بلاده في كامل جاهزيتها القتالية، متوعدا بالرد بقوة على أي عدوان، ومحذرا الأميركيين من أن إدارة الرئيس دونالد ترامب تحاول جرهم إلى حرب جديدة.",
-      "url": "https://alikhbariya.net/stories/ebc2905e-4148-4843-8148-4650f410efd4/%D8%A3%D9%88%D9%84-%D8%B1%D8%AF-%D9%85%D9%86-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%83%D9%88%D8%A8%D8%A7-%D8%B9%D9%84%D9%89-%D9%87%D8%AC%D9%88%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8",
-      "source": "سكاي نيوز عربية",
-      "published": "Mon, 28 Dec 2026 11:31:34 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "روسيا تحذر بولندا ورومانيا من أنهما قد يصبحان أول أهدافها في الحرب مع حلف شمال الأطلسي",
-      "description": "روسيا تحذر بولندا ورومانيا من أنهما قد يصبحان أول أهدافها في الحرب مع الناتو    UNITED24 Media",
-      "summary": "روسيا تحذر بولندا ورومانيا من أنهما قد يصبحان أول أهدافها في الحرب مع الناتو    UNITED24 Media",
-      "original_title": "Russia Warns Poland and Romania They Could Become Its First Targets in a War With NATO - UNITED24 Media",
-      "original_description": "Russia Warns Poland and Romania They Could Become Its First Targets in a War With NATO &nbsp;&nbsp; UNITED24 Media",
-      "url": "https://united24media.com/war-in-ukraine/russia-warns-poland-and-romania-they-could-become-its-first-targets-in-a-war-with-nato-25613",
-      "source": "UNITED24 Media",
-      "published": "Mon, 28 Dec 2026 11:24:34 GMT",
-      "category": "international",
-      "region": "world"
-    },
-    {
-      "title": "إيل: الناتو ينشر طائرات مراقبة رادارية فوق دول الشمال بعد التوغل الصاروخي الروسي - هلسنكي تايمز",
-      "description": "ييل: الناتو ينشر طائرات مراقبة رادارية فوق دول الشمال بعد التوغل الصاروخي الروسي    هلسنكي تايمز",
-      "summary": "ييل: الناتو ينشر طائرات مراقبة رادارية فوق دول الشمال بعد التوغل الصاروخي الروسي    هلسنكي تايمز",
-      "original_title": "Yle: Nato to deploy radar surveillance aircraft over Nordics after Russian missile incursion - Helsinki Times",
-      "original_description": "Yle: Nato to deploy radar surveillance aircraft over Nordics after Russian missile incursion &nbsp;&nbsp; Helsinki Times",
-      "url": "https://www.helsinkitimes.com/finland/finland-news/domestic/29647-yle-nato-to-deploy-radar-surveillance-aircraft-over-nordics-after-russian-missile-incursion.html",
-      "source": "Helsinki Times",
-      "published": "Mon, 28 Dec 2026 11:24:03 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "الولايات المتحدة تهاجم كوبا بضربات صاروخية دقيقة ليلاً - IntelliNews",
-      "description": "الولايات المتحدة تهاجم كوبا بضربات صاروخية دقيقة ليلاً    IntelliNews",
-      "summary": "الولايات المتحدة تهاجم كوبا بضربات صاروخية دقيقة ليلاً    IntelliNews",
-      "original_title": "The US attacks Cuba with nighttime precision missile strikes - IntelliNews",
-      "original_description": "The US attacks Cuba with nighttime precision missile strikes &nbsp;&nbsp; IntelliNews",
-      "url": "https://www.intellinews.com/the-us-attacks-cuba-with-nighttime-precision-missile-strikes",
-      "source": "IntelliNews",
-      "published": "Mon, 28 Dec 2026 11:23:47 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "من الحصار إلى القصف.. لماذا هاجم ترامب كوبا الآن؟",
-      "description": "على بعد نحو 150 كيلومترا من سواحل ولاية فلوريدا الأميركية، فتحت الولايات المتحدة جبهة عسكرية جديدة في جزيرة كوبا، بعد نحو عام من الضغوط الاقتصادية التي أرهقت الجزيرة الكاريبية، لكنها لم تنجح في إسقاط حكومتها الشيوعية.",
-      "summary": "على بعد نحو 150 كيلومترا من سواحل ولاية فلوريدا الأميركية، فتحت الولايات المتحدة جبهة عسكرية جديدة في جزيرة كوبا، بعد نحو عام من الضغوط الاقتصادية التي أرهقت الجزيرة الكاريبية، لكنها لم تنجح في إسقاط حكومتها الشيوعية.",
-      "original_title": "من الحصار إلى القصف.. لماذا هاجم ترامب كوبا الآن؟",
-      "original_description": "على بعد نحو 150 كيلومترا من سواحل ولاية فلوريدا الأميركية، فتحت الولايات المتحدة جبهة عسكرية جديدة في جزيرة كوبا، بعد نحو عام من الضغوط الاقتصادية التي أرهقت الجزيرة الكاريبية، لكنها لم تنجح في إسقاط حكومتها الشيوعية.",
-      "url": "https://alikhbariya.net/stories/38c08718-f2b6-475b-bab3-b0a8a79d9d8a/%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D8%A7%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%B5%D9%81-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%87%D8%A7%D8%AC%D9%85-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%83%D9%88%D8%A8%D8%A7-%D8%A7%D9%84%D8%A2%D9%86",
-      "source": "سكاي نيوز عربية",
-      "published": "Mon, 28 Dec 2026 11:20:05 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "الرئيس: كوبا لم تشتر أو تطور أسلحة هجومية لمهاجمة الأراضي الأمريكية ولن تفعل ذلك في المستقبل",
-      "description": "تغطية من مصدر واحد: القدس العربي.",
-      "summary": "تغطية من مصدر واحد: القدس العربي.",
-      "original_title": "الرئيس: كوبا لم تشتر أو تطور أسلحة هجومية لمهاجمة الأراضي الأمريكية ولن تفعل ذلك في المستقبل",
-      "original_description": "تغطية من مصدر واحد: القدس العربي.",
-      "url": "https://alikhbariya.net/stories/b0e5ec6e-6c40-4539-85ae-12b93c2c898d/%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3-%D9%83%D9%88%D8%A8%D8%A7-%D9%84%D9%85-%D8%AA%D8%B4%D8%AA%D8%B1-%D8%A3%D9%88-%D8%AA%D8%B7%D9%88%D8%B1-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D9%87%D8%AC%D9%88%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D9%87%D8%A7%D8%AC%D9%85%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%88%D9%84%D9%86-%D8%AA%D9%81%D8%B9%D9%84-%D8%B0%D9%84%D9%83",
-      "source": "alikhbariya.net",
-      "published": "Mon, 28 Dec 2026 11:18:40 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "الأمن الوطني يعالج 17.835 قضية جريمة سيبرانية ويوقف 721 شخصا",
-      "description": "عالجت مصالح المديرية العامة للأمن الوطني 17 ألفا و835 قضية مرتبطة بالجريمة السيبرانية والابتزاز الرقمي خلال سنة 2026، بزيادة بلغت 28 في المائة، فيما ارتفع عدد الأشخاص الموقوفين والمقدمين أمام العدالة إلى 721 شخصا، بزيادة 73 في المائة. وتلقت منصة “إبلاغ” (E-Blagh) خلال السنة نفسها 9 آلاف و862 تبليغا…",
-      "summary": "عالجت مصالح المديرية العامة للأمن الوطني 17 ألفا و835 قضية مرتبطة بالجريمة السيبرانية والابتزاز الرقمي خلال سنة 2026، بزيادة بلغت 28 في المائة، فيما ارتفع عدد الأشخاص الموقوفين والمقدمين أمام العدالة إلى 721 شخصا، بزيادة 73 في المائة. وتلقت منصة “إبلاغ” (E-Blagh) خلال السنة نفسها 9 آلاف و862 تبليغا…",
-      "original_title": "الأمن الوطني يعالج 17.835 قضية جريمة سيبرانية ويوقف 721 شخصا",
-      "original_description": "عالجت مصالح المديرية العامة للأمن الوطني 17 ألفا و835 قضية مرتبطة بالجريمة السيبرانية والابتزاز الرقمي خلال سنة 2026، بزيادة بلغت 28 في المائة، فيما ارتفع عدد الأشخاص الموقوفين والمقدمين أمام العدالة إلى 721 شخصا، بزيادة 73 في المائة. وتلقت منصة “إبلاغ” (E-Blagh) خلال السنة نفسها 9 آلاف و862 تبليغا…",
-      "url": "https://alikhbariya.net/stories/3123c77e-49e2-4e4b-87c6-bd943ff58998/%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%8A%D8%B9%D8%A7%D9%84%D8%AC-17-835-%D9%82%D8%B6%D9%8A%D8%A9-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D9%8A%D9%88%D9%82%D9%81-721-%D8%B4%D8%AE%D8%B5%D8%A7",
-      "source": "هسبريس",
-      "published": "Mon, 28 Dec 2026 11:16:20 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "روسيا تدين الهجوم الأمريكي على كوبا",
-      "description": "اتهمت وزارة الخارجية الروسية، اليوم الاثنين، الولايات المتحدة الأمريكية بانتهاك القانون الدولي، على خلفية الهجوم العسكري الذي شنته على كوبا. ووصفت الخارجية الروسية، في بيان، الضربة الأمريكية بأنها “غير مسؤولة”، معتبرة أنها تستهدف تقويض الأمن والاستقرار في منطقة أمريكا اللاتينية. وأكدت الوزارة استعد… — تغطية من مصدرين: الجزيرة نت، هسبريس.",
-      "summary": "اتهمت وزارة الخارجية الروسية، اليوم الاثنين، الولايات المتحدة الأمريكية بانتهاك القانون الدولي، على خلفية الهجوم العسكري الذي شنته على كوبا. ووصفت الخارجية الروسية، في بيان، الضربة الأمريكية بأنها “غير مسؤولة”، معتبرة أنها تستهدف تقويض الأمن والاستقرار في منطقة أمريكا اللاتينية. وأكدت الوزارة استعد… — تغطية من مصدرين: الجزيرة نت، هسبريس.",
-      "original_title": "روسيا تدين الهجوم الأمريكي على كوبا",
-      "original_description": "اتهمت وزارة الخارجية الروسية، اليوم الاثنين، الولايات المتحدة الأمريكية بانتهاك القانون الدولي، على خلفية الهجوم العسكري الذي شنته على كوبا. ووصفت الخارجية الروسية، في بيان، الضربة الأمريكية بأنها “غير مسؤولة”، معتبرة أنها تستهدف تقويض الأمن والاستقرار في منطقة أمريكا اللاتينية. وأكدت الوزارة استعد… — تغطية من مصدرين: الجزيرة نت، هسبريس.",
-      "url": "https://alikhbariya.net/stories/0e13de37-3168-42b4-b01a-fb301fe6ecb1/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D8%B9%D9%84%D9%89-%D9%83%D9%88%D8%A8%D8%A7",
-      "source": "alikhbariya.net",
-      "published": "Mon, 28 Dec 2026 11:06:22 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "روسيا تدين الضربة الأمريكية ضد كوبا وتتهم واشنطن بتقويض أمن أمريكا اللاتينية - الصحيفة",
-      "description": "روسيا تدين الضربة الأمريكية ضد كوبا وتتهم واشنطن بتقويض أمن أمريكا اللاتينية &nbsp;&nbsp; الصحيفة",
-      "summary": "روسيا تدين الضربة الأمريكية ضد كوبا وتتهم واشنطن بتقويض أمن أمريكا اللاتينية &nbsp;&nbsp; الصحيفة",
-      "original_title": "روسيا تدين الضربة الأمريكية ضد كوبا وتتهم واشنطن بتقويض أمن أمريكا اللاتينية - الصحيفة",
-      "original_description": "روسيا تدين الضربة الأمريكية ضد كوبا وتتهم واشنطن بتقويض أمن أمريكا اللاتينية &nbsp;&nbsp; الصحيفة",
-      "url": "https://www.assahifa.com/%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%AA%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D8%B6%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7-%D9%88%D8%AA",
-      "source": "الصحيفة",
-      "published": "Mon, 28 Dec 2026 10:59:35 GMT",
-      "category": "north",
-      "region": "world"
-    },
-    {
-      "title": "هجوم بـ 32 صاروخًا على الصواريخ على مدار عدة أيام: لماذا لا علاقة للقصف الأمريكي لكوبا بعملية Epic Fury التي بدأت قبل عشرة أشهر في إيران - BFM",
-      "description": "هجوم بـ 32 صاروخًا ضد الصواريخ على مدار عدة أيام: لماذا لا علاقة للقصف الأمريكي لكوبا بعملية Epic Fury التي تم إطلاقها قبل عشرة أشهر في إيران    BFM",
-      "summary": "هجوم بـ 32 صاروخًا ضد الصواريخ على مدار عدة أيام: لماذا لا علاقة للقصف الأمريكي لكوبا بعملية Epic Fury التي تم إطلاقها قبل عشرة أشهر في إيران    BFM",
-      "original_title": "Une attaque avec 32 missiles contre des salves sur plusieurs jours: pourquoi le bombardement américain sur Cuba n'a rien à voir avec l'opération Epic Fury lancée il y a dix mois jour pour jour en Iran - BFM",
-      "original_description": "Une attaque avec 32 missiles contre des salves sur plusieurs jours: pourquoi le bombardement américain sur Cuba n'a rien à voir avec l'opération Epic Fury lancée il y a dix mois jour pour jour en Iran &nbsp;&nbsp; BFM",
-      "url": "https://www.bfmtv.com/economie/entreprises/defense/une-attaque-avec-32-missiles-contre-des-salves-sur-plusieurs-jours-pourquoi-le-bombardement-americain-sur-cuba-n-a-rien-a-voir-avec-l-operation-epic-fury-lancee-il-y-a-dix-mois-jour-pour-jour-en-iran_AV-202612280252.html",
-      "source": "BFM",
-      "published": "Mon, 28 Dec 2026 10:54:42 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "بولس ينفي التفاوض على صفقة أسلحة لليبيا بـ 6 مليارات دولار - ليبيان إكسبرس",
-      "description": "بولس ينفي التفاوض على صفقة أسلحة لليبيا بقيمة 6 مليارات دولار    ليبيا إكسبريس",
-      "summary": "بولس ينفي التفاوض على صفقة أسلحة لليبيا بقيمة 6 مليارات دولار    ليبيا إكسبريس",
-      "original_title": "Boulos denies negotiating $6bn Libya arms deal - Libyan Express",
-      "original_description": "Boulos denies negotiating $6bn Libya arms deal &nbsp;&nbsp; Libyan Express",
-      "url": "https://www.libyanexpress.com/boulos-denies-negotiating-proposed-6bn-us-military-aircraft-sale-to-libya",
-      "source": "Libyan Express",
-      "published": "Mon, 28 Dec 2026 10:54:05 GMT",
-      "category": "north",
-      "region": "africa"
-    },
-    {
-      "title": "جنوب أفريقيا تدين الضربات العسكرية الأمريكية ضد كوبا - DNE Africa",
-      "description": "جنوب أفريقيا تدين الضربات العسكرية الأمريكية ضد كوبا    DNE Africa",
-      "summary": "جنوب أفريقيا تدين الضربات العسكرية الأمريكية ضد كوبا    DNE Africa",
-      "original_title": "South Africa Denounces US Military Strikes Against Cuba - DNE Africa",
-      "original_description": "South Africa Denounces US Military Strikes Against Cuba &nbsp;&nbsp; DNE Africa",
-      "url": "https://africa.dailynewsegypt.com/south-africa-denounces-us-military-strikes-against-cuba",
-      "source": "DNE Africa",
-      "published": "Mon, 28 Dec 2026 10:51:59 GMT",
-      "category": "rest",
-      "region": "africa"
-    },
-    {
-      "title": "جنوب أفريقيا تدين الضربات العسكرية الأمريكية ضد كوبا – وكالة أنباء حكومة جنوب أفريقيا",
-      "description": "جنوب أفريقيا تدين الضربات العسكرية الأمريكية ضد كوبا    وكالة أنباء حكومة جنوب أفريقيا",
-      "summary": "جنوب أفريقيا تدين الضربات العسكرية الأمريكية ضد كوبا    وكالة أنباء حكومة جنوب أفريقيا",
-      "original_title": "South Africa condemns US military strikes against Cuba - South African Government News Agency",
-      "original_description": "South Africa condemns US military strikes against Cuba &nbsp;&nbsp; South African Government News Agency",
-      "url": "https://www.sanews.gov.za/south-africa/south-africa-condemns-us-military-strikes-against-cuba",
-      "source": "South African Government News Agency",
-      "published": "Mon, 28 Dec 2026 10:51:05 GMT",
-      "category": "rest",
-      "region": "africa"
-    },
-    {
-      "title": "كوبا تنضم إلى قائمة الدول التي ضربتها القوات الأمريكية منذ يناير 2025 - ClashReport",
-      "description": "كوبا تنضم إلى قائمة الدول التي ضربتها القوات الأمريكية منذ يناير 2025    ClashReport",
-      "summary": "كوبا تنضم إلى قائمة الدول التي ضربتها القوات الأمريكية منذ يناير 2025    ClashReport",
-      "original_title": "Cuba Joins List of Countries Struck by U.S. Forces Since January 2025 - ClashReport",
-      "original_description": "Cuba Joins List of Countries Struck by U.S. Forces Since January 2025 &nbsp;&nbsp; ClashReport",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbk1pTHRhRWF3Rld1V0JISUozRXVBOHh6TVgtSDBiWkNhN2R6V0x4Q0xldWZfMzZiMWhRcm94UlFIUHhhYzMyYTE4SmhTZENBUXZvMjdxU21uUmdVTk9QZG9zZEtVYThuNnV5WWkwZnFVd0tfOTlVYkVIZmNJWnJvdUs2enpySFlPYVhvaXdYckw2dTBhMWZ1c0NISG5uZkp0Sk1wY2p2TEdLZG9WM1FrdERCeXVuOV9iekloeEliU1NVS0JaMXc?oc=5",
-      "source": "ClashReport",
-      "published": "Mon, 28 Dec 2026 10:50:00 GMT",
-      "category": "rest",
-      "region": "world"
-    },
-    {
-      "title": "عبد العاطي: ندعم جهود سوريا لمكافحة الإرهاب وترسيخ الأمن والاستقرار",
-      "description": "عقد وزير الخارجية المصري بدر عبد العاطي مؤتمراً صحفياً مشتركاً مع نظيره السوري أسعد الشيباني، عقب المباحثات الثنائية التي عقدها الوزيران بالعاصمة السورية دمشق.",
-      "summary": "عقد وزير الخارجية المصري بدر عبد العاطي مؤتمراً صحفياً مشتركاً مع نظيره السوري أسعد الشيباني، عقب المباحثات الثنائية التي عقدها الوزيران بالعاصمة السورية دمشق.",
-      "original_title": "عبد العاطي: ندعم جهود سوريا لمكافحة الإرهاب وترسيخ الأمن والاستقرار",
-      "original_description": "عقد وزير الخارجية المصري بدر عبد العاطي مؤتمراً صحفياً مشتركاً مع نظيره السوري أسعد الشيباني، عقب المباحثات الثنائية التي عقدها الوزيران بالعاصمة السورية دمشق.",
-      "url": "https://aawsat.com/node/5357687",
-      "source": "aawsat.com",
-      "published": "Mon, 28 Dec 2026 10:48:04 +0000",
-      "category": "north",
-      "region": "africa"
-    },
-    {
-      "title": "طائرة بدون طيار هجومية من نوع \"شاهد\" تحلق الآن في ليتوانيا العضو في حلف شمال الأطلسي - صنعتها شركة محلية ولم تطلقها روسيا - Euromaidan Press",
-      "description": "تحلق الآن طائرة بدون طيار هجومية من نوع \"شاهد\" في ليتوانيا العضو في حلف شمال الأطلسي - صنعتها شركة محلية، ولم تطلقها روسيا    Euromaidan Press",
-      "summary": "تحلق الآن طائرة بدون طيار هجومية من نوع \"شاهد\" في ليتوانيا العضو في حلف شمال الأطلسي - صنعتها شركة محلية، ولم تطلقها روسيا    Euromaidan Press",
-      "original_title": "A Shahed-type attack drone now flies in NATO member Lithuania—built by a local company, not launched by Russia - Euromaidan Press",
-      "original_description": "A Shahed-type attack drone now flies in NATO member Lithuania—built by a local company, not launched by Russia &nbsp;&nbsp; Euromaidan Press",
-      "url": "https://euromaidanpress.com/2026/12/28/a-shahed-type-attack-drone-now-flies-in-nato-member-lithuania-built-by-a-local-company-not-launched-by-russia",
-      "source": "Euromaidan Press",
-      "published": "Mon, 28 Dec 2026 10:43:05 GMT",
       "category": "rest",
       "region": "world"
     }
