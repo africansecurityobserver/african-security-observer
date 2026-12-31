@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T04:43+01:00",
+  "updated": "2026-12-31T14:10+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 44,
+  "count": 42,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -1194,34 +1194,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "الانتخابات المحلية في جنوب أفريقيا: الميل نحو الوسط - مؤسسة العلوم والسياسة (SWP)"
-    },
-    {
-      "center": "معهد العلاقات الدولية والاستراتيجية (IRIS)",
-      "center_short": "IRIS",
-      "title": "Readiness 2030: Are We Heading in the Right Direction?",
-      "url": "https://www.iris-france.org/readiness-2030-are-we-heading-in-the-right-direction-2/",
-      "published": "2026-12-01T09:54+01:00",
-      "date": "2026-12-01",
-      "source": "IRIS",
-      "description": "<p>On October 27, 2026, the Armament Industry European Research Group (ARES Group) hosted a seminar in Brussels on European defence funding to address a pivotal question: Are we heading in the right direction with Readiness 2030? Defence has become a priority as the EU must prepare for the possibility, however remote, of war. One year after the publication of Readiness 2030, the White Paper for European Defence and the ReArm Europe Plan, the key question is whether Member States are willing to d",
-      "center_site": "https://iris-france.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الاستعداد لعام 2030: هل نسير في الاتجاه الصحيح؟"
-    },
-    {
-      "center": "مركز الأمن الأمريكي الجديد (CNAS)",
-      "center_short": "CNAS",
-      "title": "Is NATO as Strong and United as Mark Rutte Claims? - Center for a New American Security | CNAS",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXFkSnc4Q3FNdm5KdEhUV0pFT0tVaGs1WFRDckRVUkdBN2gzRlg2UDd3Y1ZJdlVYa0RkYzlEV0RiemtpWEpGTEVIMTJGeEVrMnE4aThlbE1yUTgyLTlmVnA1SHFCMzJaXzBrZl9HSnFUem5HdF81MWlHcmpCdVdONmpJVi1RdkhPblI5dWI4bUYwVzQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-01T09:00+01:00",
-      "date": "2026-12-01",
-      "source": "Center for a New American Security | CNAS",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQcXFkSnc4Q3FNdm5KdEhUV0pFT0tVaGs1WFRDckRVUkdBN2gzRlg2UDd3Y1ZJdlVYa0RkYzlEV0RiemtpWEpGTEVIMTJGeEVrMnE4aThlbE1yUTgyLTlmVnA1SHFCMzJaXzBrZl9HSnFUem5HdF81MWlHcmpCdVdONmpJVi1RdkhPblI5dWI4bUYwVzQ?oc=5\" target=\"_blank\">Is NATO as Strong and United as Mark Rutte Claims?</a> <font color=\"#6f6f6f\">Center for a New American Security | CNAS</font>",
-      "center_site": "https://cnas.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "هل حلف شمال الأطلسي قوي وموحّد كما يدعي مارك روته؟ - مركز الأمن الأمريكي الجديد | CNAS"
     }
   ]
 }
