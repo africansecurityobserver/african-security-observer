@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 31/12/2026",
-  "generated_at": "2026-12-31T08:26:50.109397+01:00",
-  "source_fingerprint": "4763c6a40ed8e2f45b70e1e821c5a0e9e2e3253744bd3f0d19503f4067f35ce1",
-  "source_news_count": 75,
+  "generated_at": "2026-12-31T13:19:16.719765+01:00",
+  "source_fingerprint": "7068f602bfbda6342048cb95e745243124e9b018b5675fa245d4392a5bb05a2a",
+  "source_news_count": 130,
   "candidate_audit_attempt_date": "2026-12-31",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "4763c6a40ed8e2f45b70e1e821c5a0e9e2e3253744bd3f0d19503f4067f35ce1",
+  "candidate_audit_fingerprint": "7068f602bfbda6342048cb95e745243124e9b018b5675fa245d4392a5bb05a2a",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "4763c6a40ed8e2f45b70e1e821c5a0e9e2e3253744bd3f0d19503f4067f35ce1",
+  "event_enrichment_fingerprint": "7068f602bfbda6342048cb95e745243124e9b018b5675fa245d4392a5bb05a2a",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -103,7 +103,7 @@
         },
         {
           "country": "تركيا",
-          "text": "أعلنت وزارة الدفاع التركية مغادرة منظومة الصواريخ الدفاعية روسية الصنع \"إس-400\" أراضي البلاد تمهيداً لخطوات لاسخطاب مقاتلات متطورة."
+          "text": "أعلنت وزارة الدفاع التركية مغادرة منظومة الصواريخ الدفاعية روسية الصنع إس-400 أراضي البلاد تمهيداً لخطوات استئناف استقطاب مقاتلات متطورة."
         }
       ]
     },
