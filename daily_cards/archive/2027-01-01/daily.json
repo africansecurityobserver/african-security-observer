@@ -3,16 +3,16 @@
   "slot": "daily",
   "period": "00:00–23:59 (تُنشأ عند 06:00 وتُحدّث خلال اليوم)",
   "title": "الحوصلة الإخبارية ليوم 01/01/2027",
-  "generated_at": "2027-01-01T09:52:19.010015+01:00",
-  "source_fingerprint": "d611cc1a734f9284b713cf9a1a6a56971d33cb588913aca0db3cf28491766327",
-  "source_news_count": 68,
+  "generated_at": "2027-01-01T10:38:22.160055+01:00",
+  "source_fingerprint": "4d7b1fc1b55ae51146c29742be520fcf9faf27e4f2d21d9fae0e62ea8efeda81",
+  "source_news_count": 72,
   "candidate_audit_attempt_date": "2027-01-01",
   "candidate_audit_completed": true,
-  "candidate_audit_fingerprint": "d611cc1a734f9284b713cf9a1a6a56971d33cb588913aca0db3cf28491766327",
+  "candidate_audit_fingerprint": "4d7b1fc1b55ae51146c29742be520fcf9faf27e4f2d21d9fae0e62ea8efeda81",
   "candidate_audit_version": 3,
   "event_enrichment_version": 4,
   "event_enrichment_attempted": true,
-  "event_enrichment_fingerprint": "d611cc1a734f9284b713cf9a1a6a56971d33cb588913aca0db3cf28491766327",
+  "event_enrichment_fingerprint": "4d7b1fc1b55ae51146c29742be520fcf9faf27e4f2d21d9fae0e62ea8efeda81",
   "event_enrichment_completed": false,
   "event_enrichment_sources": [],
   "sections": [
@@ -84,6 +84,10 @@
         {
           "country": "لبنان",
           "text": "أصيب عدد من عناصر الجيش اللبناني وقوى الأمن الداخلي إثر مواجهات واشتباكات مع أنصار حزب الله في مناطق ببيروت تخللتها أعمال قطع طرق."
+        },
+        {
+          "country": "اليمن",
+          "text": "أعلنت جماعة الحوثي مقتل 10 أشخاص وإصابة 15 آخرين جراء غارة جوية استهدفت سكناً لعمال مصنع إسمنت عمران شمالي اليمن."
         },
         {
           "country": "اليمن",
