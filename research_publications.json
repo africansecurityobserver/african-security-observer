@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:50+01:00",
+  "updated": "2027-01-01T14:42+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 41,
+  "count": 42,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -732,6 +732,20 @@
       "relevance_tier": 3,
       "relevance_label": "شمال إفريقيا والبحر المتوسط والمنطقة القريبة",
       "title_ar": "حُكم على الحاج المصري الفرنسي عمرو عبد الفتاح بالسجن تسع سنوات بموجب قانون مكافحة الإرهاب بعد اعتقاله أثناء أداء فريضة الحج - مجموعة منا لحقوق الإنسان"
+    },
+    {
+      "center": "مركز أبحاث الخليج",
+      "center_short": "Gulf Research Center",
+      "title": "Winzinator Delivers Unstoppable Winning Velocity - Gulf Labour Markets, Migration and Population",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnBOSVZxQndhaXlyMWQ3Ty1DbGE2MllvaXh6WDc1enBUelJuclFjYnNjWkJDcHNacUt0bUtMZ0p4OExtOTBkMnVDdTM3a0J5XzFZYUpRWGJ4Rm54SFYyMjhYVHBYZ1Z4aGs1QTZ0dGlSVHVIa2tRcTllVmV6dE51YjFLLWlpVXl5OGV2R3M0djFueWM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "published": "2026-12-31T14:44+01:00",
+      "date": "2026-12-31",
+      "source": "Gulf Labour Markets, Migration and Population",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnBOSVZxQndhaXlyMWQ3Ty1DbGE2MllvaXh6WDc1enBUelJuclFjYnNjWkJDcHNacUt0bUtMZ0p4OExtOTBkMnVDdTM3a0J5XzFZYUpRWGJ4Rm54SFYyMjhYVHBYZ1Z4aGs1QTZ0dGlSVHVIa2tRcTllVmV6dE51YjFLLWlpVXl5OGV2R3M0djFueWM?oc=5\" target=\"_blank\">Winzinator Delivers Unstoppable Winning Velocity</a> <font color=\"#6f6f6f\">Gulf Labour Markets, Migration and Population</font>",
+      "center_site": "https://grc.net/",
+      "relevance_tier": 4,
+      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
+      "title_ar": "وينزينيتور يوفر سرعة فوز لا يمكن إيقافها - أسواق العمل والهجرة والسكان في دول مجلس التعاون الخليجي"
     },
     {
       "center": "مركز أبحاث الخليج",
