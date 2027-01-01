@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:56+01:00",
+  "updated": "2027-01-01T04:50+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 42,
+  "count": 41,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -1180,20 +1180,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "القوى العالمية في منطقة القرن الأفريقي: المشاركات المتطورة والآثار الأمنية - ipss-addis.org"
-    },
-    {
-      "center": "المعهد الألماني للشؤون الدولية والأمنية (SWP)",
-      "center_short": "SWP",
-      "title": "South Africa’s Local Elections: Bending Towards the Centre - Stiftung Wissenschaft und Politik (SWP)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVh3ZF9aOE1CaTdYVW5mWk9TcjVNS3JzanBEVzRPbGR2UEZodDRjOGxyaW5NMXNZUERrR3JUQnQtdzBsRmI3M2YtWkRQQTBqWWM4N2lMaDFyV1pwNFVZWUl2dEZTY2FicjFHamtYaS1JT3NnUGYyMGFzOFdEdHNkSzB6MGJQbUs4Y3Fud05jSEZJQQ?oc=5",
-      "published": "2026-12-01T23:20+01:00",
-      "date": "2026-12-01",
-      "source": "Stiftung Wissenschaft und Politik (SWP)",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVh3ZF9aOE1CaTdYVW5mWk9TcjVNS3JzanBEVzRPbGR2UEZodDRjOGxyaW5NMXNZUERrR3JUQnQtdzBsRmI3M2YtWkRQQTBqWWM4N2lMaDFyV1pwNFVZWUl2dEZTY2FicjFHamtYaS1JT3NnUGYyMGFzOFdEdHNkSzB6MGJQbUs4Y3Fud05jSEZJQQ?oc=5\" target=\"_blank\">South Africa’s Local Elections: Bending Towards the Centre</a> <font color=\"#6f6f6f\">Stiftung Wissenschaft und Politik (SWP)</font>",
-      "center_site": "https://swp-berlin.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "الانتخابات المحلية في جنوب أفريقيا: الميل نحو الوسط - مؤسسة العلوم والسياسة (SWP)"
     }
   ]
 }
