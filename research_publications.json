@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T14:42+01:00",
+  "updated": "2027-01-01T22:21+01:00",
   "window_days": 30,
   "seed_start_date": "2026-10-01",
   "center_count": 100,
@@ -605,7 +605,7 @@
       "site": "https://cmimarseille.org/"
     }
   ],
-  "count": 42,
+  "count": 41,
   "publications": [
     {
       "center": "مبادرة الإصلاح العربي",
@@ -668,8 +668,8 @@
       "center_short": "ISS Africa",
       "title": "Could bilateral ties renew West African security cooperation? - ISS Africa",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjBKUXdmb05OV1RCT2FVSWRHTTlwVW1FLUstRjVVNTA1RzRmeWlNdFdEVlNtUXQ5TGpxOHNxRVpGQjBfQkJ4RmF0d2RXdkttOUVnWjBFZ000RXVyeFhyQ2RESUlmVWxSYTd2SXJpNEY4bS00SW5wRUtwXzJuaEQ4VldCMm5YendLMVFxeHhSR3VJaWJxX3U5ZUx3bnQ2UUlHOExrUTFJNE0?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-18T16:42+01:00",
-      "date": "2026-12-18",
+      "published": "2026-12-19T09:00+01:00",
+      "date": "2026-12-19",
       "source": "ISS Africa",
       "description": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjBKUXdmb05OV1RCT2FVSWRHTTlwVW1FLUstRjVVNTA1RzRmeWlNdFdEVlNtUXQ5TGpxOHNxRVpGQjBfQkJ4RmF0d2RXdkttOUVnWjBFZ000RXVyeFhyQ2RESUlmVWxSYTd2SXJpNEY4bS00SW5wRUtwXzJuaEQ4VldCMm5YendLMVFxeHhSR3VJaWJxX3U5ZUx3bnQ2UUlHOExrUTFJNE0?oc=5\" target=\"_blank\">Could bilateral ties renew West African security cooperation?</a> <font color=\"#6f6f6f\">ISS Africa</font>",
       "center_site": "https://issafrica.org/",
@@ -1180,20 +1180,6 @@
       "relevance_tier": 4,
       "relevance_label": "قضايا عالمية قد تؤثر في تونس",
       "title_ar": "خمس طرق تغير بها الدفاع الأوروبي منذ غزو روسيا لأوكرانيا - المجلس الأطلسي"
-    },
-    {
-      "center": "مركز الدراسات الاستراتيجية في جامعة أديس أبابا",
-      "center_short": "IPSS Addis Ababa",
-      "title": "Global Powers in the Horn of Africa: Evolving Engagements and Security Implications - ipss-addis.org",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWG90Y0tlZUw5bEpPVm9EbGZ1QkNrRnhsUzY3ZGJEMzRheHp2M05nenBTcnZfLVdLMmVuTnZWOTBKaVZKajVJSzU4dDNYRVRiOUw2Q3N6YzRlX2owd3E0ekdmblBnanJ2S3hmVklxR1pZSk10SEtzYkpRU01pWEVlSDJ2TG9tVkZmLWJ4QXZxNnpVNE5sYURVOUplczZreldRd0xXUDVkV0hGeW1Dd3l2SnFn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "published": "2026-12-02T20:45+01:00",
-      "date": "2026-12-02",
-      "source": "ipss-addis.org",
-      "description": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQWG90Y0tlZUw5bEpPVm9EbGZ1QkNrRnhsUzY3ZGJEMzRheHp2M05nenBTcnZfLVdLMmVuTnZWOTBKaVZKajVJSzU4dDNYRVRiOUw2Q3N6YzRlX2owd3E0ekdmblBnanJ2S3hmVklxR1pZSk10SEtzYkpRU01pWEVlSDJ2TG9tVkZmLWJ4QXZxNnpVNE5sYURVOUplczZreldRd0xXUDVkV0hGeW1Dd3l2SnFn?oc=5\" target=\"_blank\">Global Powers in the Horn of Africa: Evolving Engagements and Security Implications</a> <font color=\"#6f6f6f\">ipss-addis.org</font>",
-      "center_site": "https://ipss-addis.org/",
-      "relevance_tier": 4,
-      "relevance_label": "قضايا عالمية قد تؤثر في تونس",
-      "title_ar": "القوى العالمية في منطقة القرن الأفريقي: المشاركات المتطورة والآثار الأمنية - ipss-addis.org"
     }
   ]
 }
