@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T09:25:23.382343+00:00",
+  "updated": "2027-01-01T10:22:57.303590+00:00",
   "items": [
     {
       "title": "أزمة كهرباء في المغرب وتونس ووساطة جزائرية بين النيجر وتشاد - النشرة المغاربية",
@@ -434,6 +434,18 @@
       "region": "world"
     },
     {
+      "title": "مسلحو الدولة الإسلامية يقطعون رأس 34 كاثوليكيًا في موزمبيق - نيويورك تايمز",
+      "description": "مسلحو الدولة الإسلامية يقطعون رأس 34 كاثوليكيًا في موزمبيق    اوقات نيويورك",
+      "summary": "مسلحو الدولة الإسلامية يقطعون رأس 34 كاثوليكيًا في موزمبيق    اوقات نيويورك",
+      "original_title": "Islamic State Militants Behead 34 Catholics in Mozambique - The New York Times",
+      "original_description": "Islamic State Militants Behead 34 Catholics in Mozambique &nbsp;&nbsp; The New York Times",
+      "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
+      "source": "The New York Times",
+      "published": "Thu, 31 Dec 2026 21:10:22 GMT",
+      "category": "rest",
+      "region": "africa"
+    },
+    {
       "title": "تقييم الجيش الوطني الشعبي لعام 2026: نتائج هامة ضد الإرهاب - www.horizons.dz",
       "description": "تقييم الجيش الوطني الشعبي لعام 2026: نتائج هامة ضد الإرهاب   www.horizons.dz",
       "summary": "تقييم الجيش الوطني الشعبي لعام 2026: نتائج هامة ضد الإرهاب   www.horizons.dz",
@@ -466,18 +478,6 @@
       "url": "https://www.theglobeandmail.com/world/article-rwanda-troops-congo-trump-peace-deal",
       "source": "The Globe and Mail",
       "published": "Thu, 31 Dec 2026 20:50:32 GMT",
-      "category": "rest",
-      "region": "africa"
-    },
-    {
-      "title": "مسلحو الدولة الإسلامية يقطعون رأس 34 كاثوليكيًا في موزمبيق - نيويورك تايمز",
-      "description": "مسلحو الدولة الإسلامية يقطعون رأس 34 كاثوليكيًا في موزمبيق    اوقات نيويورك",
-      "summary": "مسلحو الدولة الإسلامية يقطعون رأس 34 كاثوليكيًا في موزمبيق    اوقات نيويورك",
-      "original_title": "Islamic State Militants Behead 34 Catholics in Mozambique - The New York Times",
-      "original_description": "Islamic State Militants Behead 34 Catholics in Mozambique &nbsp;&nbsp; The New York Times",
-      "url": "https://www.nytimes.com/2026/12/31/world/africa/islamic-state-mozambique-church-attack.html",
-      "source": "The New York Times",
-      "published": "Thu, 31 Dec 2026 20:50:13 GMT",
       "category": "rest",
       "region": "africa"
     },
@@ -816,6 +816,18 @@
       "published": "Thu, 31 Dec 2026 18:51:26 GMT",
       "category": "rest",
       "region": "world"
+    },
+    {
+      "title": "ليبيا.. تحطم طائرة عسكرية شرق البيضاء ومصرع جميع أفرادها - صحيفة الوطن",
+      "description": "ليبيا.. تحطم طائرة عسكرية شرق البيضاء ومصرع جميع أفرادها &nbsp;&nbsp; صحيفة الوطن",
+      "summary": "ليبيا.. تحطم طائرة عسكرية شرق البيضاء ومصرع جميع أفرادها &nbsp;&nbsp; صحيفة الوطن",
+      "original_title": "ليبيا.. تحطم طائرة عسكرية شرق البيضاء ومصرع جميع أفرادها - صحيفة الوطن",
+      "original_description": "ليبيا.. تحطم طائرة عسكرية شرق البيضاء ومصرع جميع أفرادها &nbsp;&nbsp; صحيفة الوطن",
+      "url": "https://alwatannews.net/international/article/4101006/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%AD%D8%B7%D9%85-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D8%B9%D8%B3%D9%83%D8%B1%D9%8A%D8%A9-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A8%D9%8A%D8%B6%D8%A7%D8%A1-%D9%88%D9%85%D8%B5%D8%B1%D8%B9-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A3%D9%81%D8%B1%D8%A7%D8%AF%D9%87%D8%A7",
+      "source": "صحيفة الوطن",
+      "published": "Thu, 31 Dec 2026 18:38:46 GMT",
+      "category": "north",
+      "region": "africa"
     },
     {
       "title": "أخبار الشرق الأوسط: انتهاء تفويض الأمم المتحدة لحفظ السلام في لبنان | السياسة والحكومة | الأخبار – مراجعة لاس فيغاس جورنال",
@@ -1426,6 +1438,18 @@
       "url": "https://africa.dailynewsegypt.com/egypt-eritrea-rsf-sudan-border",
       "source": "DNE Africa",
       "published": "Thu, 31 Dec 2026 15:56:44 GMT",
+      "category": "north",
+      "region": "africa"
+    },
+    {
+      "title": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا - الشرق الأوسط",
+      "description": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا &nbsp;&nbsp; الشرق الأوسط",
+      "summary": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا &nbsp;&nbsp; الشرق الأوسط",
+      "original_title": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا - الشرق الأوسط",
+      "original_description": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا &nbsp;&nbsp; الشرق الأوسط",
+      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5320183-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A3%D9%85%D9%86%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%A4%D8%AC%D8%AC-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7",
+      "source": "الشرق الأوسط",
+      "published": "Thu, 31 Dec 2026 15:55:45 GMT",
       "category": "north",
       "region": "africa"
     },
@@ -5280,18 +5304,6 @@
       "published": "Wed, 30 Dec 2026 17:03:15 GMT",
       "category": "rest",
       "region": "world"
-    },
-    {
-      "title": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا - الشرق الأوسط",
-      "description": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا &nbsp;&nbsp; الشرق الأوسط",
-      "summary": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا &nbsp;&nbsp; الشرق الأوسط",
-      "original_title": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا - الشرق الأوسط",
-      "original_description": "تصعيد أمني جديد يؤجج التوترات في غرب ليبيا &nbsp;&nbsp; الشرق الأوسط",
-      "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5320183-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A3%D9%85%D9%86%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D9%8A%D8%A4%D8%AC%D8%AC-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D8%BA%D8%B1%D8%A8-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7",
-      "source": "الشرق الأوسط",
-      "published": "Wed, 30 Dec 2026 16:54:26 GMT",
-      "category": "north",
-      "region": "africa"
     },
     {
       "title": "إسرائيل.. سجال بين الحكومة والمعارضة بشأن “الانسحاب من سوريا” الحكومة الإسرائيلية تنفي إجراء محادثات بشأن الانسحاب من الأراضي السورية، وسط اتهامات من المعارضة اليمينية بالتفريط في المكاسب العسكرية، ومساع أميركية لاستئناف المفاوضات مع دمشق.",
